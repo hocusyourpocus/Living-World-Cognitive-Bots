@@ -1,0 +1,51 @@
+{
+  "A": {
+    "sha": "92095bf6e003cdc608f46c87a3a49da13ad42679c2446dd9fd52f68383102f19",
+    "actors": 100,
+    "enabled": false,
+    "probes": 233800,
+    "picked": 0,
+    "atCap": 2400,
+    "stats": null
+  },
+  "B": {
+    "sha": "150f462f54bc6d0578ee5ce5e0d746b51d3e070a34e00a93ddbf42ba2b0d56bf",
+    "actors": 100,
+    "enabled": false,
+    "probes": 233800,
+    "picked": 0,
+    "atCap": 2400,
+    "stats": {
+      "decisions": 0,
+      "changed": 0,
+      "events": 0,
+      "groups": 0,
+      "invited": 0,
+      "rejected": 0,
+      "answers": 0,
+      "errors": 0,
+      "invalid": 0,
+      "observed": 0
+    }
+  },
+  "C": {
+    "sha": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "actors": 100,
+    "enabled": true,
+    "probes": 233800,
+    "picked": 233800,
+    "atCap": 2400,
+    "stats": {
+      "decisions": 233800,
+      "changed": 0,
+      "events": 6740,
+      "groups": 0,
+      "invited": 0,
+      "rejected": 0,
+      "answers": 0,
+      "errors": 0,
+      "invalid": 0,
+      "observed": 0
+    }
+  }
+}

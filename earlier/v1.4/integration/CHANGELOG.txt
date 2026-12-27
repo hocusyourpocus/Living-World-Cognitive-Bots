@@ -1,0 +1,128 @@
+LIVING WORLD COGNITIVE BOTS 1.4 INTEGRATED
+Development changelog  |  26 December 2026
+
+BASELINE AND SCOPE
+
+The release starts with the final corrected 1.3 Social code. Six local
+JavaScript modules from the updated independent archive were adapted to
+its existing scheduler. For a 1.3 upgrade, the only changed server entry
+is local/livingworld/Autonomy11.js. The server retains the 1.3 economy
+controller, commands, client protocol and concurrent bot registry. The
+older 1.2.2 script used for independent development is excluded.
+
+The installer also supports a direct upgrade from V12.8 Bot Fixes
+Testing 1, 1.2, 1.2.1 or 1.2.2. Those paths include the earlier social,
+trade, client compatibility and stability changes needed to reach the
+same result. No external AI service, launcher change or client update
+is required. No save files are distributed.
+
+1.3 SOCIAL SYSTEMS RETAINED
+
+1  Personality. Stable individual preferences influence priorities,
+   competitiveness, willingness to trade and conversational tone.
+2  Conversation. Addressing, follow-up context, common abbreviations,
+   reply queues, speaker changes and duplicate suppression stay in place.
+3  Relationships. Cooperation, trust, friendship, rivalry and declining
+   an offer retain their existing effects. An honest refusal is neutral.
+4  Trade. Residents negotiate with nearby peers, protect needed supplies
+   and can offer limited gifts. Player trades use the existing windows,
+   balance checks, confirmation and cancellation logic.
+5  Cooperative training and races. Pairs and groups share goals.
+   Completion requires observed contributions. Group races use earned
+   XP and allow ties. No XP is awarded for merely joining.
+6  Resident approaches. Contextual greetings, invitations, personal and
+   area cooldowns, temporary pauses and opt-outs are preserved.
+7  Social memory. Contacts retain selected interests and shared events.
+   Older observations can fade. Each profile is limited to 32 contacts.
+8  Local information. First-hand experience supports recommendations
+   and a trusted contact may relay a seller tip once. Player identities
+   and private goals stay out of referrals.
+
+The previous client world-list, NPC movement packet and concurrent
+bot-cleanup fixes are retained. The existing 1.3 serialization and
+profile keys remain in use.
+
+1.4 WORLD SYSTEMS
+
+1  Goals and progression. The planner evaluates unlocked skills, current
+   supplies, safety, recent failures and observed progress. Starting
+   levels, reloads and choices alone do not count as earned progress.
+2  Supplies, Fishing and Cooking. Residents can use banked stock or fish
+   for raw food, find an appropriate range and process a catch. Fifteen
+   recipe boundaries are handled. Full inventories, burned food and
+   partner contributions have separate outcomes.
+3  Banking and inventory. Deficits take stored stock into account.
+   Purchases recheck available space, waiting orders and actual transfers.
+   Failed transfers do not count as delivered goods.
+4  Equipment. Existing level, quest and item requirements still apply.
+   Gear selection checks held and banked alternatives, ammunition,
+   affordability, slot changes and failed equip attempts.
+5  Travel and recovery. Route choices use existing movement, collision
+   and interaction handlers. Failed legs can be deferred. Pathfinding
+   budget delays are distinguished from inaccessible locations.
+6  Combat and survival. Danger memory, retreat, recovery after death and
+   equipment checks influence the next attempt. Recovery uses available
+   resources and retains cooldowns.
+7  Quest access. The scheduler checks actual quest flags at selection
+   and again on restricted actions, including resumed Runecrafting and
+   Summoning. This patch grants no quest completions.
+8  Trade and the Grand Exchange. Resident surplus, protected stock,
+   known excluded items, affordability and outstanding orders constrain
+   what is offered. The existing ledger owns coin and item settlement.
+9  Minigames. The shared volunteer pool uses availability and spotlight
+   rotation across Castle Wars, Fishing Trawler and three Pest Control
+   tiers. Interrupted objectives, eligibility, reward receipts, cooldowns
+   and daily caps are checked.
+10 Population. Session availability, absence, return, retirement and
+   replacement use persistent identities. Existing balances stay with
+   their owners. New residents follow the server's own starter policy.
+
+INTEGRATION CORRECTIONS
+
+* Retargeted all source checks and insertion points to the final 1.3
+  build. Missing or ambiguous matches stop development assembly. Kept
+  the original social and trade implementations as the single authority
+  for shared outcomes. Added world planning counters to ::botcognition.
+* Protected active teams, groups and races from conflicting plans,
+  departures and queue assignments. Rejected incompatible invitations
+  during Cooking, shopping and study trips. Cleared outdated outing
+  ownership before selecting another commitment. Ignored stale or
+  future-dated group commitments in the planning checks.
+* Prevented peer negotiation from interrupting supply trips. A pending
+  inventory action now reports that the resident is busy to a player
+  instead of passing the request to another trade handler.
+* Applied the same stock limits to the quote and the confirmation.
+  A future Firemaking or Fletching goal can reserve a sample log. An
+  active training batch protects more. This corrects unnecessary
+  one-log offers without selling materials that are still needed.
+* Corrected repeat discounting in resident supplier observations. The
+  reference price informs the next quote. The ledger still pays the
+  discounted bid. A balanced 95 gp iron quote previously fell to 67 gp.
+* Added an alternative for gold charms unavailable from the finite
+  Exchange. Eligible residents check banked charms, inventory, quest,
+  level, cash reserve and access to Pikkupstix before paying through
+  the native shop. Failed approaches have a limit and a retry delay.
+  A successful purchase can lead back to an obelisk.
+* Fixed a blocked recovery after death. A living, active artificial
+  resident with an observed death can dismiss its native summary when
+  idle. A different interface is left open. The resident still needs
+  actual inventory and the ordinary item requirements to re-equip.
+* Turning cognition off releases owned Cooking or charm routes,
+  reservations and matching orders. Unrelated routes, outstanding
+  orders, native pulses and decision counters are preserved.
+* Prevented the previous first-run migration from changing an explicit
+  500-resident target to 1,800 on an older world without profiles.
+  The host's own defaults still apply where no target is configured.
+* Preserved the independent corrections for stored tools and bait,
+  waiting at a range, full bags, unconfirmed pulse results, delayed
+  arrival, interrupted transfers, cooldown retention, route budgets,
+  quest rechecks, missed shifts and midnight reward replays.
+
+INSTALLER
+
+The five supported source paths share one verified result. Check reads
+the client and server. Install stages and verifies the replacement,
+keeps a receipt and automatic backup, and attempts to restore the prior
+server if post-swap verification fails. Restore checks both location
+and content. Previous backup records remain available. See README.txt
+for the manual restore procedure and Test-Results.txt for open work.

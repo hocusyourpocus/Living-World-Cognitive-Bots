@@ -1,0 +1,184 @@
+COGNITIVE BOTS 1.4 INTEGRATED  |  VERIFICATION SUMMARY
+26 December 2026  |  Private development build for offline testing
+
+DECISION
+
+This build is installable on the supported V12.8 Testing 1 / Client V3
+pair. It has open release checks. The full 100-resident, all-skills
+level 99 target has not been demonstrated. The integrated 12-hour run
+was deferred. No capacity measurement in this package replaces it.
+
+BUILD AND COMPARISON
+
+A was the final corrected 1.3 Social release. B kept the integrated
+adapter disabled. C enabled the new behavior. The updated independent
+input was 93,621 bytes. Builds.json records the SHA-256 hashes. All
+17,829 ordered entries were checked. Only the resident script differs
+between A and C. B and C differ by one build setting. No independent
+1.2.2 script replaced the release script.
+
+Each of the three builds passed 19 legacy regression cases, including
+dialogue, trade protection, group consent, social memory and routing.
+At every simulated population, A and B returned identical planner
+choices and final profile digests. Social counters matched across all
+three builds at a common six-hour checkpoint and in the one-hour load
+sweeps. The enabled planner wrote new state only in C.
+
+The final candidate passed the functional, native handler, launcher,
+protocol, persistence, long-term, social and planner suites. An early
+stability runner lacked its local reference class. The fixture was
+corrected and the stability suite reran successfully on the final
+candidate. The reference comparison and the integrated tests use the
+same original 1.3 baseline. Functional.txt and Integration-checks.json
+detail the controlled scenarios. The latter covers 61 targeted checks.
+
+WHAT THE BOTS ACTUALLY EARNED
+
+100 synthetic residents started at 1x XP with the host's normal quest
+policy and starter levels. Hitpoints began at 10, Herblore at 3 and
+Summoning at 4. The other skills began at 1. Each started with 500 gp
+and empty inventory and equipment. These trials used native XP and
+earned or paid inputs. The harness controlled sites, activity order,
+scheduling, retries and some game objects. The separate starter
+economies do not establish adequate supply in a crowded world. These
+actors used the resident initializer outside the town roster. The
+server classified them as "other" at the final check. Six had brief
+zero-HP samples. All 100 finished active with positive HP and no death
+flag or open death summary. See the separate registered-resident test
+for death and re-equipment.
+
+* Primary run. Each of 100 actors earned XP in all 24 skills.
+  All 100 reached 99 in both Fishing and Cooking. The remaining skills
+  in this run were checked for positive gains. Across the cohort,
+  12,320,617 fish were caught and 10,820,025 were cooked successfully.
+  The audit reconciled species, burned food, sales, purchases and XP.
+* Woodcutting, Firemaking and Mining. A separate fresh start for each
+  of the same 100 identities earned 99 in all three. Native cutting
+  supplied the logs for fires. Tools were bought from starter cash.
+* Air runes. A third set of fresh starts mined its own essence. One
+  resident reached 99 in Mining and Runecrafting. The other 99 reached
+  37 in both. The Mining 99 overlaps the second trial and counts once.
+* Overall. 501 of 2,400 distinct resident-skill pairs have demonstrated
+  level 99 across these trials. 1,899 remain open. No single save has
+  achieved all 24 skills at 99. XP from fresh starts is never combined.
+
+Construction included a paid house, room and furniture activity. The
+Runecrafting checks included paid supplies and a separate mining trial.
+A missing Hunter gain required restocking and another attempt. Each
+Summoning purchase charged the correct total of 500 gp from available
+funds. A repeatable paid route to gold charms was added to the code.
+A complete autonomous round trip is still a live acceptance check.
+
+See progression-100x24.csv for individual starts, gains, endings and
+supplemental evidence. See progression-skills.csv for coverage by skill.
+The separate 233,800 level-eligibility checks and 2,400 scripted skill
+dispatches count as decisions only. The recipe, container, starter-item
+and teamwork fixtures in Functional.txt do not count toward earned 99s.
+
+SOCIAL, MARKET AND ACTIVITY CHECKS
+
+* In one simulated day with 500 residents, all 500 exchanged messages.
+  There were 104,704 meetings, 26,207 exchanges, 2,333 completed team
+  goals and 183 timeouts. One separate ten-speaker burst received
+  1,000 of 1,000 answers without overflow or a handler fault.
+* A year of controlled contacts covered 182,500 profile-days, 456,000
+  contacts and 6,000 reloads. Peak contacts per resident remained 32.
+* The peer trade harness completed 375,000 cases. They included 250,000
+  successful paid trades, barters and gifts in total and 125,000 guard
+  cases. A separate 96-player harness closed all 256,000 attempts with
+  136,532 settlements, 119,468 declines and zero trade handler errors.
+  These are controlled transactions. Native game object checks are in
+  Native-server.json. Trade-and-chat.json includes a sample transcript.
+* The isolated order model covered 250,000 cases including cancellations,
+  unavailable stock, partial fills, replay, altered orders and restarts.
+  The balanced iron regression kept the 95 gp quote and 83 gp payout.
+  A stock shock ended at 138 gp even after supply recovered. Review
+  real prices and income over time before tuning the economy.
+* Five activity destinations ran through 500 controlled rounds. The
+  multi-year model rejected every replay of 12,169 accepted test claims.
+  No genuine tournament rewards or live match participation are claimed.
+
+LONG-TERM SIMULATION
+
+Horizon.csv and Horizon.txt cover 1, 7, 30, 90, 180, 365, 1,095 and
+1,825 days. Each scenario models 500 non-retired accounts using a
+target of 50 and the host's tenfold pool. Availability averaged 55.31
+at sampled times over five years. These were never 500 concurrent
+players in a continuously running server.
+
+The main scenario recorded 277 retirements and replacements, 1,514
+returns and 588,051 choices. All 516,608 settlements reconciled and
+rejected replay. Annual shrimp shortages caused 1,687 unmet units.
+Stock recovered within three days under the specified replenishment
+rule. The price basket stayed at 100 across the checkpoints.
+
+Median cash declined from 10,000 to 756 gp in the closed scenario.
+Ten funded outside buyers raised the alternate final median to 6,810.
+These cases omit other income and have different demand. Low cash,
+treasury concentration and rising stored history need monitoring.
+Serialized state grew from 1,094,304 to 6,716,543 bytes including
+retirees. This is retained data growth. A live heap leak assessment
+requires more evidence. Some deferred choices remained unresolved.
+
+PERFORMANCE
+
+Each build completed 633,600 controlled planner decisions across 500,
+750, 1,000, 1,250, 1,500, 1,800 and 2,000 resident records. All waves
+drained. No invalid choices or social integration errors were recorded.
+C used 117.8 microseconds of process CPU per decision versus 67.7 for
+A, an increase of 74.1% in this harness. Simulated social coverage was
+incomplete at the high end. At 2,000, 1,992 met someone and 1,640 spoke
+in an hour. See Performance.txt for rates, memory and pending lines.
+These shared-machine Node measurements exclude live clients, game tick
+processing, real pathfinding and most database costs.
+
+NATIVE SERVER, SAVES AND INSTALLER
+
+A, B and C passed 150, 150 and 181 isolated Java exercise assertions.
+All 502 controlled profiles were unchanged at the restart comparison
+in each. A synthetic player save was parsed and written. The migration
+fixture opened 1.3 data in 1.4 and then reopened it in 1.3. A forced
+JVM halt left uncommitted writes and a 30,248-byte SQLite journal.
+Recovery returned the prior committed resident and economic data and
+passed integrity checks. This checks a database transaction. A physical
+drive failure or simultaneous interruption of separate save writes
+is outside that test.
+
+An active artificial resident retained the native death summary across
+120 decisions in the earlier build. On the corrected build the first
+eligible decision closed that screen. After rest, the real item handler
+re-equipped the original sword without creating another. The test
+supplied the weapon and triggered death. A separate walker travelled
+ten tiles. Opening gate 15516 reduced a 45-point path to two points,
+and the resident crossed the opening. Native-recovery.json records
+the controlled setup and measurements. Full unscripted route coverage
+and recovery of lost gear in contested areas remain open.
+
+The Launcher 0.2.8 fixture passed 69 assertions across three states.
+It accepted 500 at 1.0 XP and rejected 501 and 1,800. No launcher GUI,
+real user login or updater was driven. Protocol testing covered 512
+movement combinations and the next frame. Registry tests covered
+400,000 concurrent operations and 60,000 snapshots.
+
+The installer checked five supported sources plus the equivalent
+development 1.3 JAR. Reinstall, wrong builds, wrong clients, damaged
+patches and backups, a locked JAR, automatic rollback after an injected
+failure and the restore chain 1.2.2 to 1.3 to 1.4 and back were checked.
+The installer preserved client, settings, save markers and prior backups.
+Each installation matched all 17,829 candidate resources and produced
+the same installed JAR. Different compression gives the QA candidate
+and the Windows installer different archive hashes.
+
+Installed server.jar SHA-256
+9DC81408AC8AF552BCBABAB97BEA387065C0E82FB4D4E2BB1C7DE51825E4D8F9
+
+An independent full-world restore verified 67 files and the database
+after damaging a disposable copy. The installed Restore.cmd rolls back
+server code only. Personal worlds and active installations were excluded.
+
+BEFORE RELEASE
+
+See reports/Release-checks.txt for the remaining 1x progression, live
+endurance, economic sustainability, Client V4 and human gameplay checks.
+The previous real-time 1.3 results belong to that version alone. No
+12-hour endurance test or public upload was started.

@@ -1,0 +1,567 @@
+# Shared dictionary. Aliases prefixed ~ are input only, ! are retired, [clan] is channel specific.
+[skill]
+attack|att|atk|attacking
+defence|def|defense|defending
+strength|str|strength training
+hitpoints|hp|hit points|health
+ranged|range|ranging|archery
+prayer|pray|praying|prayers
+magic|mage|maging|spellcasting
+cooking|cook|cooking skill|~cookin
+woodcutting|wc|wood cutting|cutting trees|~woodcutin
+fletching|fletch|bow making
+fishing|fish|~fishin|~fisshing|~fshing
+firemaking|fm|fire making|lighting fires
+crafting|craft|crafting skill
+smithing|smith|smelting|smithing skill
+mining|mine|~minin
+herblore|herb|herblaw|herby
+agility|agil|agility training
+thieving|thief|stealing|~thievingg
+slayer|slay|slaying
+farming|farm|planting
+runecrafting|rc|rune crafting|runecraft|crafting runes
+hunter|hunt|hunting
+construction|con|building houses|construct
+summoning|summon|summ|~summonin
+[activity]
+castle wars|cw|c wars|castlewars|~castle war
+pest control|pc|pest|pestcontrol
+fishing trawler|trawler|fish trawler
+clan wars|clanwars|clan battle
+fight caves|fight cave|tzaar caves
+fight pits|fight pit
+barrows|barrows runs|barrows run
+bounty hunter|bh|bounty hunting
+duel arena|dueling|duelling
+mage training arena|mta
+mage arena|the mage arena
+blast furnace|bf|blast furnace runs
+treasure trails|treasure trail|clue hunting
+pyramid plunder|pp|plundering
+agility pyramid|the agility pyramid
+brimhaven agility arena|brimhaven arena
+vinesweeper|vine sweeper
+warriors guild|warrior guild
+sorceress garden|sorceresss garden
+puro puro|puropuro
+rat pits|ratpits
+fist of guthix|fog
+great orb project|gop
+stealing creation|sc
+trouble brewing|trouble brewin
+barbarian assault|ba
+questing|doing quests|quest runs
+exploration|exploring|adventuring
+banking|visiting the bank|at the bank
+training|training skills|skilling|~trainin|~trainning
+combat|fighting|cb|cmb
+player killing|pk|pking|pvp
+monster hunting|pvm|bossing
+merchanting|merching|merch
+gathering|collecting|resource gathering
+resting|taking a break|on a break
+trading|trade|making a trade
+travelling|traveling|travel
+chatting|talking|chat
+[location]
+lumbridge|lumby|lum
+varrock|varrok|varrock city|~varok
+falador|fally|~faladorr
+camelot|cammy|camelot castle
+ardougne|ardy|ard|~ardounge
+east ardougne|east ardy|e ardy
+west ardougne|west ardy|w ardy
+draynor village|draynor|draynor town
+edgeville|edge|edgeville town
+burthorpe|burth
+taverley|tav|~taverly
+seers village|seers|seer village
+catherby|cath|~catherbee
+karamja|karamja island|~karamj
+brimhaven|brim
+port sarim|sarim
+port phasmatys|phasmatys
+rimmington|rimmy
+al kharid|alkharid|al kharid town
+barbarian village|barb village|barb
+shilo village|shilo
+yanille|~yannile
+canifis|~canafis
+wilderness|wildy|wild|wildi
+lumbridge castle|lumby castle|lum castle
+varrock palace|varrock castle
+white knights castle|fally castle|falador castle
+draynor manor|the manor
+east varrock bank|varrock east bank|east v bank
+west varrock bank|varrock west bank|west v bank
+falador east bank|east fally bank|fally east bank
+falador west bank|west fally bank|fally west bank
+draynor bank|draynor village bank
+edgeville bank|edge bank
+lumbridge bank|lumby bank|lumbridge castle bank
+catherby bank|cath bank
+grand exchange|ge|g e|the exchange
+fishing guild|fish guild|fishing guild entrance
+cooking guild|cooks guild|cook guild
+crafting guild|craft guild
+mining guild|miners guild
+ranging guild|rangers guild
+legends guild|legend guild
+champions guild|champion guild
+heroes guild|hero guild
+wizards tower|wizard tower|mage tower
+stronghold of security|security stronghold|sos
+alkharid mine|al kharid mine
+dwarven mine|dwarven mines|dwarf mine
+lumbridge swamp|lumby swamp
+draynor willows|draynor willow trees
+gnome stronghold|tree gnome stronghold|gnome
+tree gnome village|gnome village
+gnome agility course|gnome course
+blue moon inn|varrock inn
+taverley dungeon|tav dungeon|~taverly dungeon
+edgeville dungeon|edge dungeon
+brimhaven dungeon|brim dungeon
+slayer tower|the slayer tower
+slayer dungeon|slayer cave
+god wars dungeon|gwd|godwars
+warriors guild bank|warrior guild bank
+tzhaar city|tzhaar|tz haar
+zanaris|lost city
+morytania|~moritanya
+ape atoll|ape island
+waterbirth island|waterbirth
+rellekka|~relleka
+miscellania|misc
+fremennik isles|fremmy isles
+asgarnia
+misthalin|~misthlin
+kandarin|~kandrin
+karamja docks|karamja pier
+wizards guild|mages guild|magic guild
+tutorial island|tut island|tutorial
+bank|bank booth|bank chest
+furnace|smelting furnace
+anvil|smithing anvil
+altar|prayer altar
+fishing spot|fish spot|fishing spots
+lobby|waiting room|queue room
+supply shop|general store|general shop
+farm patch|farming patch|plot
+house|player owned house|poh
+[item]
+lobster|lobsters|lobs|lob|~lobz|~l0bs
+shrimp|shrimps
+crayfish|crays
+anchovy|anchovies
+sardine|sardines
+herring|herrings
+mackerel|mackerels
+cod|codfish
+pike|pikes
+trout|trouts
+salmon|salmons
+tuna|tunas
+swordfish|swordies|swordie
+bass|sea bass
+shark|sharks
+monkfish|monks
+manta ray|manta rays|mantas
+sea turtle|sea turtles
+whip|abyssal whip|abby whip|whips
+coins|coin|gp|gold pieces|gold coins|cash|money
+small fishing net|small net|net|nets
+big fishing net|big net|large fishing net
+fishing rod|rod|rods
+fly fishing rod|fly rod|fly rods
+lobster pot|lobster cage|lob pot|lob cage
+harpoon|harpoons
+fishing bait|bait|fish bait
+crayfish cage|cray cage
+feather|feathers
+knife|knives
+tinderbox|tinderboxes|tinder box
+needle|needles
+thread|threads
+bucket|buckets
+bucket of water|buckets of water|water bucket
+jug of water|jugs of water|water jug
+vial|vials
+vial of water|vials of water|water vial
+pot of flour|pots of flour|flour
+dough|bread dough
+bread|loaf of bread|loaves of bread
+cake|cakes
+pizza|pizzas
+bones|bone|normal bones
+big bones|big bone|bbones
+dragon bones|dbones|d bones
+leather|soft leather
+hard leather|hardleather
+cowhide|cowhides|cow hide
+leather gloves|gloves|leather glove
+wool|sheep wool
+ball of wool|balls of wool|wool ball
+flax|flax plants
+bow string|bow strings|bowstring|bowstrings
+logs|log|normal logs|regular logs
+oak logs|oak log|oaks
+willow logs|willow log|willows
+maple logs|maple log|maples
+teak logs|teak log|teaks
+mahogany logs|mahogany log|mahoganies
+yew logs|yew log|yews
+magic logs|magic log|mage logs|magics
+plank|planks|normal planks
+oak plank|oak planks
+teak plank|teak planks
+mahogany plank|mahogany planks
+copper ore|copper ores|copper
+tin ore|tin ores|tin
+iron ore|iron ores
+coal|coal ore
+silver ore|silver ores
+gold ore|gold ores
+mithril ore|mithril ores|mith ore
+adamantite ore|adamantite ores|addy ore
+runite ore|runite ores|rune ore
+clay|hard clay
+soft clay|wet clay
+rune essence|rune ess|essence
+pure essence|pure ess|p ess
+leather boots|boots
+shortbow|shortbows|short bow
+longbow|longbows|long bow
+arrows|arrow|ammo
+crossbow|crossbows|xbow
+bolts|bolt
+prayer potion|prayer potions|ppots|pray pot
+strength potion|strength potions|str pots
+attack potion|attack potions|att pots
+energy potion|energy potions|energy pots
+super restore|super restores|restore pots
+antipoison|antipoisons|anti poison
+pestle and mortar|mortar and pestle
+pouch|pouches
+rake|rakes
+spade|spades
+watering can|watering cans
+compost|compost bucket
+supercompost|super compost
+seed dibber|dibber
+secateurs|garden shears
+potato|potatoes
+onion|onions
+cabbage|cabbages
+tomato|tomatoes
+sweetcorn|corn
+strawberry|strawberries
+watermelon|watermelons
+charm|charms
+gold charm|gold charms
+green charm|green charms
+crimson charm|crimson charms|crims
+blue charm|blue charms
+box trap|box traps
+bird snare|bird snares
+clue scroll|clue scrolls|clue|clues
+dragon scimitar|dragon scimitars|d scim|d scimmy|dscim
+dragon dagger|dragon daggers|d dagger
+dragon bones noted|noted dragon bones
+ring of dueling|ring of duelling|dueling ring
+games necklace|games necklaces
+amulet of glory|glory|glories
+essence pouch|essence pouches
+[rune]
+air|wind
+mind
+water
+earth
+fire
+body
+cosmic
+chaos
+nature|nat
+law
+death
+blood
+soul
+astral
+[metal]
+bronze|bronz
+iron
+steel
+mithril|mith
+adamant|addy
+rune
+[gem]
+sapphire
+emerald
+ruby
+diamond
+dragonstone
+[tree]
+normal
+oak
+willow
+maple
+teak
+mahogany
+yew
+magic
+[herb]
+guam
+marrentill
+tarromin
+harralander
+ranarr
+toadflax
+irit
+avantoe
+kwuarm
+snapdragon
+cadantine
+lantadyme
+dwarf weed
+torstol
+[creature]
+cow|cows|cattle
+calf|calves
+chicken|chickens|hens
+rat|rats
+giant rat|giant rats
+sheep
+goblin|goblins|gobs
+hobgoblin|hobgoblins
+guard|guards
+man|men
+woman|women
+farmer|farmers
+master farmer|master farmers
+imp|imps
+wizard|wizards
+dark wizard|dark wizards
+skeleton|skeletons|skellies
+zombie|zombies
+scorpion|scorpions
+bear|bears
+wolf|wolves
+hill giant|hill giants
+moss giant|moss giants
+ice giant|ice giants
+fire giant|fire giants
+lesser demon|lesser demons|lessers
+greater demon|greater demons|greaters
+black demon|black demons
+abyssal demon|abyssal demons|abby demons|abbys
+green dragon|green dragons|green drags
+blue dragon|blue dragons|blue drags
+red dragon|red dragons|red drags
+black dragon|black dragons|black drags
+king black dragon|kbd
+iron dragon|iron dragons|iron drags
+steel dragon|steel dragons|steel drags
+mithril dragon|mithril dragons|mith drags
+kalphite queen|kq
+jad|tztok jad
+slayer master|slayer masters
+banker|bankers
+shopkeeper|shopkeepers|shop keeper
+fishing tutor|fish tutor
+[quest]
+cooks assistant|cook assistant
+sheep shearer|sheep shearing quest
+demon slayer|demon slayer quest
+dragon slayer|dragon slayer quest
+rune mysteries|rune mysteries quest
+druidic ritual|druidic ritual quest
+wolf whistle|wolf whistle quest
+priest in peril|priest in peril quest
+monkey madness|mm quest
+recipe for disaster|rfd
+desert treasure|dt quest
+the knights sword|knights sword quest
+gertrudes cat|gertrudes cat quest
+big chompy bird hunting|big chompy
+witchs potion|witch potion quest
+restless ghost|the restless ghost
+waterfall quest|waterfall
+vampire slayer|vampyre slayer
+ernest the chicken|ernest quest
+romeo and juliet|romeo juliet
+[talk]
+hello|hi|hey|hiya|heya|yo|sup|[clan]howdy|!hiyooo
+good morning|morning|gm
+good evening|evening
+good night|night|gn
+welcome back|wb|welcome
+goodbye|bye|cya|see ya|later
+thanks|thank you|thank u|ty|tyvm|tysm|thx|cheers
+no problem|np|no worries|anytime|youre welcome
+congratulations|congrats|grats|gz|gratz|gzz
+good luck|gl|best of luck|good luck with that
+good game|gg|well played|wp
+nice|sweet|awesome|cool|neat
+please|pls|plz|please mate
+sorry|sry|my bad|oops
+okay|ok|kk|alright
+yes|yep|yeah|yup|sure|ye
+no|nope|nah|no thanks|nty
+maybe|possibly|could be|might
+uncertain|idk|i dont know|no idea|dunno|not sure
+laugh|lol|haha|hehe|lmao|rofl
+wait|hang on|one sec|sec|gimme a sec
+away|afk|away from keyboard
+back soon|brb|be right back|back in a sec
+back|im back|here again
+friend|friends|mate|buddy|pal
+clan|cc|clan chat
+team|group|party|squad
+private message|pm|whisper|private chat
+public chat|public|local chat
+anyone|anybody|any1|any one
+someone|somebody|some1
+you|u|ya
+your|ur|yours|urs
+my|my own
+now|right now|rn|currently
+at the moment|atm|for now
+soon|in a bit|in a sec
+later on|afterwards|after that
+almost|nearly|close to
+actually|really|tbh|honestly
+by the way|btw|also
+again|once more|one more time
+same|same here|me too
+well done|good job|nice work
+thanks anyway|ty anyway|thanks though
+how are you|how are u|how r u|hru
+whats up|whats good|wassup
+where are you|where r u|where are u|wya
+lets go|lets do it|im in|count me in
+want to|wanna|want 2|fancy
+need|needs|needed|needing
+meet|meet me|meet up|meet at
+come|come over|join me|join us
+follow|follow me|follow us
+help|help me|give me a hand
+leave|leaving|heading out
+ready|all set|good to go
+busy|in a fight|occupied
+full|out of space|no room
+empty|all out|none left
+bored|boring|getting bored
+tired|worn out|exhausted
+happy|glad|pleased
+annoyed|frustrated|fed up
+fun|having fun|enjoying it
+lucky|good fortune|lucked out
+unlucky|bad luck|rough luck
+done|finished|all done
+not yet|still working on it|not done
+never mind|nvm|nevermind|forget it|cancel
+got some|got it|found some|sorted now
+almost there|nearly there|getting there
+what|wht|~wat|~wot
+why|what for|how come
+where|whereabouts|location
+how long|how much longer|long left|eta
+how many|how many left|quantity|qty
+how much|price|price check|pc|cost|price on
+which|which one|what kind
+when|what time|how soon
+[concept]
+level|levels|lvl|lvls|lv|lvs|~levl
+level up|leveled up|levelled up|just leveled
+experience|xp|exp
+experience per hour|xp per hour|xp hr|xp an hour
+total level|total lvl|skill total
+combat level|cb lvl|combat lvl
+goal|goals|target|aim
+method|methods|training method
+skill|skills|stat|stats
+quest|quests|quest list
+quest points|quest point|qp
+task|tasks|assignment
+slayer task|slayer assignment|slay task
+achievement|achievements|milestone
+world|worlds|server
+money making|making money|make money|make gp
+profit|profits|profit margin
+offer|offers|offering
+buy|buying|~buyin|wtb|buyer
+sell|selling|~sellin|wts|seller
+sold|sold out|all sold
+free|giveaway|no charge
+each|ea|per item|apiece
+amount|amounts|stack size
+cheap|cheaper|bargain
+expensive|pricey|costly
+item|items|goods
+stock|supplies|supply
+bank tab|bank tabs|tabs
+inventory|inv|inven|bag
+full inventory|full inv|full bag
+equipment|gear|loadout
+weapon|weapons|wep
+armour|armor|armour set
+food|something to eat
+raw|uncooked|unprepared
+cooked|ready to eat|prepared
+burnt|burned|burnt food
+drop|drops|loot
+rare drop|rare drops|rare loot
+death|died|dead
+respawn|respawning|spawn again
+safe|safe area|safe spot
+danger|dangerous|risky
+experience points left|xp left|xp to go
+teleport|tele|teleporting
+walk|walking|on foot
+run|running|sprint
+north|north side|up north
+south|south side|down south
+east|east side|to the east
+west|west side|to the west
+near|close by|nearby
+next to|beside|right by
+route|path|way there
+dungeon|dungeons|underground
+ladder|ladders
+door|doors|doorway
+gate|gates|entrance gate
+stairs|staircase|steps
+bridge|bridges|crossing
+harbour|harbor|dock|docks
+tree|trees|wood
+rock|rocks|ore rock
+minigame|minigames|mini game
+team invite|invitation|invite
+match|round|game round
+victory|won|win
+defeat|lost|loss
+queue|queued|queuing
+points|pts|score
+flag|flags|team flag
+trap|traps|hunting trap
+fire pit|campfire|camp fire
+cooking range|stove
+spell|spells|magic spell
+familiar|familiars|summoned familiar
+potion|potions|pots
+pickaxe|pickaxes|pick|picks
+axe|axes|hatchet|hatchets
+ore|ores|ore stack
+dagger|daggers|dag
+sword|swords|blade
+scimitar|scimitars|scim|scims|scimmy
+shield|shields
+helmet|helmets|helm|helms
+ring|rings|jewellery
+necklace|necklaces|jewelry
+amulet|amulets|ammy|ammies
+gem|gems|gemstone|gemstones
+seed|seeds
+runes|rune stones
+charcoal|char coal

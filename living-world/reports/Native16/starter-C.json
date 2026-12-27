@@ -1,0 +1,928 @@
+{
+  "mode": "C",
+  "ok": true,
+  "elapsed": 144.03,
+  "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+  "checks": [
+    "expected conversation engine",
+    "non-artificial synthetic session",
+    "four raw lobster fixture",
+    "active co-located residents",
+    "at most one native line for what is your goal?",
+    "delayed and bounded what is your goal?",
+    "longest full name matched what is your goal?",
+    "goal matches registered resident target",
+    "at most one native line for why?",
+    "delayed and bounded why?",
+    "longest full name matched why?",
+    "at most one native line for how close are you?",
+    "delayed and bounded how close are you?",
+    "longest full name matched how close are you?",
+    "native Prayer action consumed a bone and earned XP",
+    "at most one native line for what are you training?",
+    "delayed and bounded what are you training?",
+    "longest full name matched what are you training?",
+    "at most one native line for prayer lvl?",
+    "delayed and bounded prayer lvl?",
+    "longest full name matched prayer lvl?",
+    "current skill identified",
+    "skill statement matches native level",
+    "skill named before final punctuation",
+    "at most one native line for anyone selling lobs?",
+    "delayed and bounded anyone selling lobs?",
+    "at most one native line for 100",
+    "delayed and bounded 100",
+    "longest full name matched 100",
+    "at most one native line for raw btw",
+    "delayed and bounded raw btw",
+    "longest full name matched raw btw",
+    "raw correction offers only three spare lobsters",
+    "chat does not grant food or payment",
+    "at most one native line for how much?",
+    "delayed and bounded how much?",
+    "longest full name matched how much?",
+    "no stale quote",
+    "at most one native line for wanna play castle wars?",
+    "delayed and bounded wanna play castle wars?",
+    "longest full name matched wanna play castle wars?",
+    "at most one native line for ready yet?",
+    "delayed and bounded ready yet?",
+    "longest full name matched ready yet?",
+    "at most one native line for cya",
+    "delayed and bounded cya",
+    "longest full name matched cya",
+    "deferred invitation does not imply admission",
+    "wording alone admitted nobody to Castle Wars",
+    "at most one native line for Castle Wars destination only",
+    "delayed and bounded Castle Wars destination only",
+    "longest full name matched Castle Wars destination only",
+    "native waiting roster",
+    "at most one native line for Castle Wars waiting room",
+    "delayed and bounded Castle Wars waiting room",
+    "longest full name matched Castle Wars waiting room",
+    "native active roster",
+    "at most one native line for Castle Wars active roster",
+    "delayed and bounded Castle Wars active roster",
+    "longest full name matched Castle Wars active roster",
+    "no false match during travel",
+    "no false match while queued",
+    "live match identified",
+    "no game membership or tickets granted by chat",
+    "chat never opens or settles a trade",
+    "at most one native line for clan-prefixed input",
+    "no delivery clan-prefixed input",
+    "at most one native line for command input",
+    "no delivery command input",
+    "at most one native line for artificial echo",
+    "no delivery artificial echo",
+    "at most one native line for chat muted before delivery",
+    "no delivery chat muted before delivery",
+    "at most one native line for player logout",
+    "no delivery player logout",
+    "at most one native line for listener left range",
+    "no delivery listener left range",
+    "at most one native line for speaker no longer alive",
+    "no delivery speaker no longer alive",
+    "at most one native line for renamed speaker",
+    "no delivery renamed speaker",
+    "drained transient queues",
+    "no host chat integration errors",
+    "voice profile linked to resident",
+    "expected decision owner",
+    "legal native choice 0",
+    "only enabled owner saves 0",
+    "legal native choice 1",
+    "only enabled owner saves 1",
+    "legal native choice 2",
+    "only enabled owner saves 2",
+    "legal native choice 3",
+    "only enabled owner saves 3",
+    "legal native choice 4",
+    "only enabled owner saves 4",
+    "legal native choice 5",
+    "only enabled owner saves 5",
+    "legal native choice 6",
+    "only enabled owner saves 6",
+    "legal native choice 7",
+    "only enabled owner saves 7",
+    "legal native choice 8",
+    "only enabled owner saves 8",
+    "legal native choice 9",
+    "only enabled owner saves 9",
+    "legal native choice 10",
+    "only enabled owner saves 10",
+    "legal native choice 11",
+    "only enabled owner saves 11",
+    "distinct resident decisions",
+    "at most one native line for what motivates you?",
+    "delayed and bounded what motivates you?",
+    "longest full name matched what motivates you?",
+    "at most one native line for why?",
+    "delayed and bounded why?",
+    "longest full name matched why?",
+    "at most one native line for fav color?",
+    "delayed and bounded fav color?",
+    "longest full name matched fav color?",
+    "at most one native line for any setbacks?",
+    "delayed and bounded any setbacks?",
+    "longest full name matched any setbacks?",
+    "at most one native line for what did you buy last?",
+    "delayed and bounded what did you buy last?",
+    "longest full name matched what did you buy last?",
+    "native motive and voice",
+    "at most one native line for any setbacks?",
+    "delayed and bounded any setbacks?",
+    "longest full name matched any setbacks?",
+    "verified blocked training recall",
+    "at most one native line for why?",
+    "delayed and bounded why?",
+    "longest full name matched why?",
+    "at most one native line for who do you trust?",
+    "no delivery who do you trust?",
+    "no adapter faults",
+    "at most one native line for player muted after enqueue",
+    "no delivery player muted after enqueue",
+    "at most one native line for bot muted after enqueue",
+    "no delivery bot muted after enqueue",
+    "at most one native line for withdraw before reply",
+    "no delivery withdraw before reply",
+    "at most one native line for withdraw using a full sentence",
+    "no delivery withdraw using a full sentence",
+    "duplicate suppression with one authoritative line",
+    "same name different actor",
+    "at most one native line for previously targeted name reused",
+    "no delivery previously targeted name reused",
+    "post-mute and cancellation queue fully drained"
+  ],
+  "dialogue": [
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "what is your goal?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Aiming for 7 prayer.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, why?",
+      "caseName": "why?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "could use some prayer xp",
+          "afterTicks": 4
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, how close are you?",
+      "caseName": "how close are you?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "1 prayer now, still need 6 levels",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "what are you training?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Just prayer right now.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, prayer lvl?",
+      "caseName": "prayer lvl?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "i'm at 1",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "anyone selling lobs?",
+      "caseName": "anyone selling lobs?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "How many do you need?",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, 100",
+      "caseName": "100",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Did you want raw or cooked?",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, raw btw",
+      "caseName": "raw btw",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "3 raw lobs",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, how much?",
+      "caseName": "how much?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "nothing priced yet",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, wanna play castle wars?",
+      "caseName": "wanna play castle wars?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "maybe in a bit.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, ready yet?",
+      "caseName": "ready yet?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "give me a sec.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, cya",
+      "caseName": "cya",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Take care",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "Castle Wars destination only",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "planning on Castle Wars",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "Castle Wars waiting room",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "waiting for Castle Wars",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "Castle Wars active roster",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "playing Castle Wars",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "/Lab Trader, hey",
+      "caseName": "clan-prefixed input",
+      "output": []
+    },
+    {
+      "input": "::labcheck",
+      "caseName": "command input",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "artificial echo",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "chat muted before delivery",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "player logout",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "listener left range",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "speaker no longer alive",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "renamed speaker",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what motivates you?",
+      "caseName": "what motivates you?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Into exploring atm",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, why?",
+      "caseName": "why?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Just enjoy exploring",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, fav color?",
+      "caseName": "fav color?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "I like gold",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, any setbacks?",
+      "caseName": "any setbacks?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Nothing i can recall",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what did you buy last?",
+      "caseName": "what did you buy last?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Cant remember right now",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, any setbacks?",
+      "caseName": "any setbacks?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Fishing gave me trouble",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, why?",
+      "caseName": "why?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Didnt work out that time",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, who do you trust?",
+      "caseName": "who do you trust?",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "player muted after enqueue",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "bot muted after enqueue",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "withdraw before reply",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "withdraw using a full sentence",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "ten duplicate inputs",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Working on prayer",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "previously targeted name reused",
+      "output": []
+    }
+  ],
+  "scenes": [],
+  "updates": [
+    {
+      "initial": 50,
+      "warmup": 10,
+      "cpuMs": 17031.25,
+      "peakMiB": 1366.8198547363281,
+      "ms": [
+        286.199,
+        36.585,
+        215.68,
+        8.759,
+        4.886,
+        1250.019,
+        48.339,
+        9.866,
+        3.286,
+        7.776,
+        1051.095,
+        42.12,
+        13.454,
+        14.949,
+        7.539,
+        200.586,
+        4.396,
+        63.072,
+        5.421,
+        4.628,
+        90.907,
+        9.834,
+        4.989,
+        3.799,
+        3.806,
+        19.414,
+        11.704,
+        6.223,
+        3.378,
+        5.117,
+        100.497,
+        27.612,
+        7.189,
+        6.522,
+        4.473,
+        25.469,
+        29.67,
+        4.111,
+        4.761,
+        4.154,
+        82.278,
+        41.646,
+        13.883,
+        6.129,
+        10.928,
+        23.742,
+        16.171,
+        11.858,
+        7.748,
+        8.832,
+        691.772,
+        25.85,
+        10.16,
+        5.387,
+        4.095,
+        47.041,
+        2.732,
+        3.555,
+        4.487,
+        15.94,
+        260.331,
+        24.73,
+        3.344,
+        4.843,
+        6.006,
+        13.109,
+        3.491,
+        3.523,
+        3.238,
+        20.723,
+        96.195,
+        21.292,
+        11.964,
+        5.787,
+        10.925,
+        34.077,
+        3.301,
+        2.953,
+        2.912,
+        4.741,
+        50.666,
+        8.672,
+        3.169,
+        3.647,
+        3.174,
+        12.975,
+        3.141,
+        3.869,
+        3.142,
+        2.267,
+        116.013,
+        70.024,
+        7.187,
+        9.215,
+        4.51,
+        20.515,
+        2.712,
+        2.677,
+        4.38,
+        4.351,
+        23.393,
+        28.33,
+        12.126,
+        22.59,
+        8.405,
+        38.773,
+        2.662,
+        2.641,
+        3.338,
+        2.594,
+        128.587,
+        64.493,
+        75.241,
+        4.643,
+        10.028,
+        32.221,
+        5.191,
+        14.454,
+        3.839,
+        3.158,
+        67.28,
+        7.734,
+        11.099,
+        3.829,
+        29.874,
+        163.67,
+        2.419,
+        2.458,
+        1.899,
+        1.972,
+        80.155,
+        7.841,
+        3.493,
+        2.648,
+        4.12,
+        13.356,
+        2.237,
+        1.939,
+        2.219,
+        2.549,
+        25.157,
+        9.458,
+        5.718,
+        2.263,
+        2.534,
+        13.747,
+        4.076,
+        3.072,
+        2.363,
+        1.561,
+        72.215,
+        12.499,
+        3.464,
+        2.839,
+        2.881,
+        10.148,
+        3.081,
+        1.509,
+        1.877,
+        2.675,
+        211.564,
+        3.931,
+        16.19,
+        2.916,
+        1.899,
+        14.458,
+        2.708,
+        2.203,
+        2.737,
+        2.017,
+        94.976,
+        7.166,
+        4.107,
+        2.539,
+        2.282,
+        10.801,
+        2.674,
+        1.807,
+        2.288,
+        2.296,
+        26.223,
+        4.13,
+        2.674,
+        2.003,
+        5.809,
+        16.172,
+        5.295,
+        3.127,
+        1.888,
+        1.839,
+        242.415,
+        8.757,
+        5.806,
+        3.523,
+        3.897,
+        47.98,
+        3.286,
+        4.627,
+        1.584,
+        2.966
+      ],
+      "updatedActors": [
+        47,
+        47,
+        47,
+        47,
+        47,
+        46,
+        46,
+        46,
+        46,
+        46,
+        45,
+        45,
+        45,
+        45,
+        45,
+        44,
+        44,
+        44,
+        44,
+        44,
+        43,
+        43,
+        43,
+        43,
+        43,
+        42,
+        42,
+        42,
+        42,
+        42,
+        41,
+        41,
+        41,
+        41,
+        41,
+        40,
+        40,
+        40,
+        40,
+        40,
+        39,
+        39,
+        39,
+        39,
+        39,
+        38,
+        38,
+        38,
+        38,
+        38,
+        37,
+        37,
+        37,
+        37,
+        37,
+        36,
+        36,
+        36,
+        36,
+        36,
+        35,
+        35,
+        35,
+        35,
+        35,
+        34,
+        34,
+        34,
+        34,
+        34,
+        33,
+        33,
+        33,
+        33,
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        31,
+        31,
+        31,
+        31,
+        31,
+        30,
+        30,
+        30,
+        30,
+        30,
+        29,
+        29,
+        29,
+        29,
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        27,
+        27,
+        27,
+        27,
+        27,
+        26,
+        26,
+        26,
+        26,
+        26,
+        25,
+        25,
+        25,
+        25,
+        25,
+        24,
+        24,
+        24,
+        24,
+        24,
+        23,
+        23,
+        23,
+        23,
+        23,
+        22,
+        22,
+        22,
+        22,
+        22,
+        21,
+        21,
+        21,
+        21,
+        21,
+        20,
+        20,
+        20,
+        20,
+        20,
+        19,
+        19,
+        19,
+        19,
+        19,
+        18,
+        18,
+        18,
+        18,
+        18,
+        17,
+        17,
+        17,
+        17,
+        17,
+        16,
+        16,
+        16,
+        16,
+        16,
+        15,
+        15,
+        15,
+        15,
+        15,
+        14,
+        14,
+        14,
+        14,
+        14,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "finalCount": 13,
+      "errors": 0
+    }
+  ],
+  "metrics": [
+    {
+      "decisions": 12,
+      "changed": 7,
+      "events": 57,
+      "groups": 1,
+      "invited": 6,
+      "rejected": 0,
+      "answers": 7,
+      "errors": 0,
+      "invalid": 0,
+      "observed": 0
+    }
+  ],
+  "plans": [
+    [
+      10,
+      10,
+      7,
+      8,
+      14,
+      10,
+      7,
+      10,
+      10,
+      19,
+      7,
+      1
+    ]
+  ]
+}

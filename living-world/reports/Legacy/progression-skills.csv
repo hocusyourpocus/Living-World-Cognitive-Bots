@@ -1,0 +1,25 @@
+skill_id,skill,residents,start_level,start_xp,earned_any,earned_99,min_end_level,max_end_level,min_end_xp,max_end_xp,total_earned_xp,separate_wood_fire_mining_99,separate_air_altar_99,unique_actor_skill_99,pending_99,supplemental_pairs_99,max_observed_level,max_observed_xp,max_observed_actor,max_observed_trial
+0,Attack,100,1,0,100,0,1,1,12,20,1324,0,0,0,100,0,15,2416.0,Jade 1005,Attack.json
+1,Defence,100,1,0,100,0,1,1,12,24,1364,0,0,0,100,0,15,2416.0,Jade 1005,Defence.json
+2,Strength,100,1,0,100,0,1,1,12,20,1332,0,0,0,100,0,59,257356.0,Jade 1005,Strength.json
+3,Hitpoints,100,10,1154,100,0,10,10,1168.6299999999992,1179.2699999999988,2146.6199999998975,0,0,0,100,0,48,88331.51000003648,Jade 1005,Hitpoints.json
+4,Ranged,100,1,0,100,0,1,1,4,16,1268,0,0,0,100,0,1,16.0,Jade 1000,Primary
+5,Prayer,100,1,0,100,0,1,1,4.5,4.5,450.0,0,0,1,99,1,99,13034434.5,Jade 1004,Prayer.json
+6,Magic,100,1,0,100,0,1,2,5.5,89,4704.5,0,0,0,100,0,2,89.0,Jade 1029,Primary
+7,Cooking,100,1,0,100,100,99,99,20872080,20995980,2094528510,0,0,100,0,0,99,20995980.0,Jade 1006,Primary
+8,Woodcutting,100,1,0,100,0,1,1,25,25,2500,100,0,100,0,0,99,34983359.5,Jade 1000,Fletching.json
+9,Fletching,100,1,0,100,0,1,1,5,5,500,0,0,1,99,1,99,13034492.099997409,Jade 1000,Fletching.json
+10,Fishing,100,1,0,100,100,99,99,13034440,13034540,1303448970,0,0,100,0,0,99,13034540.0,Jade 1018,Primary
+11,Firemaking,100,1,0,100,0,1,1,40,40,4000,100,0,100,0,0,99,13034616.9,Jade 1000,Gathering
+12,Crafting,100,1,0,100,0,1,1,13.8,13.8,1380.0,0,0,1,99,1,99,13034455.2,Jade 1001,Metals.json
+13,Smithing,100,1,0,100,0,1,1,6.2,6.2,620.0,0,0,1,99,1,99,13034439.8,Jade 1001,Metals.json
+14,Mining,100,1,0,100,0,1,1,17.5,17.5,1750.0,100,1,100,0,0,99,37757650.0,Jade 1001,Metals.json
+15,Herblore,100,3,174,100,0,3,3,176.5,176.5,250.0,0,0,0,100,0,3,176.5,Jade 1000,Primary
+16,Agility,100,1,0,100,0,1,1,7.5,7.5,750.0,0,0,1,99,1,99,13034512.0,Jade 1003,Agility.json
+17,Thieving,100,1,0,100,0,1,1,8,8,800,0,0,1,99,1,99,13034439.0,Jade 1002,Thieving.json
+18,Slayer,100,1,0,100,0,1,1,9,15,1452,0,0,0,100,0,2,102.0,Jade 1005,Slayer.json
+19,Farming,100,1,0,100,0,1,1,4,4,400,0,0,0,100,0,1,4.0,Jade 1000,Primary
+20,Runecrafting,100,1,0,100,0,1,1,60,60,6000,0,1,1,99,0,99,13034520.0,Jade 1000,Air altar
+21,Hunter,100,1,0,100,0,1,1,34,34,3400,0,0,1,99,1,99,13034474.999975225,Jade 1004,Hunter.json
+22,Construction,100,1,0,100,0,1,1,58,58,5800,0,0,0,100,0,1,58.0,Jade 1000,Primary
+23,Summoning,100,4,276,100,0,4,4,280.8,280.8,480.0,0,0,0,100,0,4,280.8,Jade 1000,Primary

@@ -1,0 +1,215 @@
+{
+  "mode": "native Java 11 synthetic actors",
+  "artificialDeathTrigger": true,
+  "doorStallPrecondition": true,
+  "seededWeapon": 1277,
+  "open": {
+    "active": true,
+    "playing": true,
+    "steps": 10,
+    "locations": [
+      [
+        3166,
+        3488,
+        0
+      ],
+      [
+        3168,
+        3488,
+        0
+      ],
+      [
+        3170,
+        3488,
+        0
+      ],
+      [
+        3172,
+        3488,
+        0
+      ],
+      [
+        3174,
+        3488,
+        0
+      ],
+      [
+        3176,
+        3488,
+        0
+      ]
+    ],
+    "reached": true
+  },
+  "before": {
+    "active": true,
+    "loc": [
+      3184,
+      3437,
+      0
+    ],
+    "playing": true,
+    "hp": 10,
+    "status": false,
+    "eq": [
+      [
+        3,
+        1277,
+        1
+      ]
+    ],
+    "inv": []
+  },
+  "deathTile": "199/214/0",
+  "afterDeath": {
+    "active": true,
+    "loc": [
+      3184,
+      3437,
+      0
+    ],
+    "playing": true,
+    "hp": 10,
+    "status": false,
+    "eq": [],
+    "inv": [
+      [
+        0,
+        1277,
+        1
+      ]
+    ],
+    "event": 1,
+    "j": {
+      "version": 1,
+      "at": 18,
+      "edges": [],
+      "deaths": 1,
+      "retreats": 0,
+      "deadAt": 18,
+      "risks": [],
+      "hazard": "199/214/0",
+      "riskUntil": 618,
+      "restUntil": 138,
+      "phase": "respawn",
+      "before": [
+        [
+          3,
+          1277
+        ]
+      ],
+      "absent": []
+    }
+  },
+  "initialInterface": 153,
+  "autonomousDismissal": true,
+  "remainingInterface": 0,
+  "phaseAfterDismissal": "rest",
+  "refit": {
+    "active": true,
+    "loc": [
+      3182,
+      3437,
+      0
+    ],
+    "playing": true,
+    "hp": 10,
+    "status": false,
+    "eq": [
+      [
+        3,
+        1277,
+        1
+      ]
+    ],
+    "inv": [],
+    "event": 1,
+    "j": {
+      "version": 1,
+      "at": 267,
+      "edges": [],
+      "deaths": 2,
+      "retreats": 0,
+      "deadAt": 146,
+      "risks": [],
+      "hazard": "199/214/0",
+      "riskUntil": 746,
+      "restUntil": 266,
+      "phase": "ready",
+      "before": [
+        [
+          3,
+          1277
+        ]
+      ],
+      "absent": []
+    }
+  },
+  "door": {
+    "door": 15516,
+    "from": [
+      3079,
+      3500,
+      0
+    ],
+    "to": [
+      3079,
+      3501,
+      0
+    ],
+    "beforePathPoints": 45,
+    "afterPathPoints": 2,
+    "clipBefore": 32,
+    "clipAfter": 0,
+    "tries": 1,
+    "movement": {
+      "active": true,
+      "playing": true,
+      "steps": 1,
+      "locations": [
+        [
+          3079,
+          3500,
+          0
+        ],
+        [
+          3079,
+          3501,
+          0
+        ]
+      ],
+      "reached": true
+    }
+  },
+  "roster": {
+    "startupTicks": 1,
+    "activeAtStart": true,
+    "playingAtStart": true,
+    "beforeTile": [
+      3184,
+      3437,
+      0
+    ],
+    "startAge": 99,
+    "priorDeaths": 1,
+    "openAt": 4,
+    "dismissedAt": 62,
+    "restSeen": 62,
+    "skippedRest": true,
+    "readyAt": 62,
+    "finalOpen": 0,
+    "finalPhase": "ready",
+    "deaths": 2,
+    "steps": 62,
+    "endAge": 173,
+    "hp": 10,
+    "afterTile": [
+      3139,
+      3435,
+      0
+    ]
+  },
+  "elapsed": 110.95,
+  "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f"
+}

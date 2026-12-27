@@ -1,0 +1,20 @@
+--- v14
+
++++ v16
+
+@@ -382 +382 @@
+
+-  return choice ? choice.id : 0;
++if(typeof lw16!=='undefined'){choice=lw16.run('gear',choice,v,rows,choice,armour);}  return choice ? choice.id : 0;
+@@ -514 +514 @@
+
+-  if(action==='wait'){v.next=age+8;return true;}
++  if(p.absent&&p.absent.length&&action!=='wait')if(typeof lw16!=='undefined'){lw16.run('loss',null,v);}if(action==='wait'){v.next=age+8;return true;}
+@@ -959 +959 @@
+
+- var choice=LW14Skills.pick(r,last.seconds,ids,lv,base,{
++if(typeof lw16!=='undefined'){base=lw16.run('pick',base,v,ids,lv,base,info,m,safeFight20(b,r));} var choice=LW14Skills.pick(r,last.seconds,ids,lv,base,{
+@@ -1038 +1038 @@
+
+-   bag:0,bank:0,cash:Math.floor(v.w.cash),reserve:100,gather:canFish?35:null,
++   bag:0,bank:0,cash:Math.min(2147483647,Math.floor(v.w.cash)),reserve:100,gather:canFish?35:null,

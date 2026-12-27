@@ -1,0 +1,192 @@
+{
+  "method": "Captured all-skills checkpoint snapshots of the actors still missing Magic or Ranged XP. A scripted retry asked the ordinary supply and combat handlers to respond, preserving any inaccessible bank items. Each payment is matched to the before/after resident balances, cumulative purchases and shop receipts. Game handlers credited the XP at 1x. These are selected cases, not frequency estimates.",
+  "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "cases": [
+    {
+      "actor": 52,
+      "before": {
+        "name": "Jade 1052",
+        "magicXP": 0,
+        "rangedXP": 8,
+        "GP": 3234,
+        "spent": 5717,
+        "earned": 8448,
+        "shopReceived": 3217,
+        "bank": {
+          "556": 26,
+          "558": 14,
+          "1379": 1,
+          "841": 0,
+          "884": 0
+        },
+        "carriedOrEquipped": {
+          "556": 0,
+          "558": 0,
+          "1379": 0,
+          "841": 1,
+          "884": 0
+        },
+        "snapshot": "898f914b7e6ce57a492105422700b7923099463f531224cca5c4306743afcc35"
+      },
+      "after": {
+        "name": "Jade 1052",
+        "magicXP": 39.5,
+        "rangedXP": 8,
+        "GP": 2955,
+        "spent": 5996,
+        "earned": 8448,
+        "shopReceived": 3496,
+        "bank": {
+          "556": 26,
+          "558": 14,
+          "1379": 1,
+          "841": 0,
+          "884": 0
+        },
+        "carriedOrEquipped": {
+          "556": 5,
+          "558": 5,
+          "1379": 1,
+          "841": 1,
+          "884": 0
+        },
+        "snapshot": "af4f26eeea6dd3b781cf1973ee3cdc3c935d789164de646f442210e6308a8589"
+      },
+      "paid": 279,
+      "requests": [
+        {
+          "556": 10,
+          "558": 10,
+          "1379": 1
+        }
+      ],
+      "protected": {
+        "556": 26,
+        "558": 14,
+        "1379": 1
+      }
+    },
+    {
+      "actor": 57,
+      "before": {
+        "name": "Jade 1057",
+        "magicXP": 0,
+        "rangedXP": 8,
+        "GP": 3234,
+        "spent": 5717,
+        "earned": 8448,
+        "shopReceived": 3217,
+        "bank": {
+          "556": 26,
+          "558": 14,
+          "1379": 1,
+          "841": 0,
+          "884": 0
+        },
+        "carriedOrEquipped": {
+          "556": 0,
+          "558": 0,
+          "1379": 0,
+          "841": 1,
+          "884": 0
+        },
+        "snapshot": "2938f6e17271239914d1a6f7eccc77ee1f6cdf933a7d38fca2f36bb8f216e000"
+      },
+      "after": {
+        "name": "Jade 1057",
+        "magicXP": 61.5,
+        "rangedXP": 8,
+        "GP": 2955,
+        "spent": 5996,
+        "earned": 8448,
+        "shopReceived": 3496,
+        "bank": {
+          "556": 26,
+          "558": 14,
+          "1379": 1,
+          "841": 0,
+          "884": 0
+        },
+        "carriedOrEquipped": {
+          "556": 1,
+          "558": 1,
+          "1379": 1,
+          "841": 1,
+          "884": 0
+        },
+        "snapshot": "85c7396d2b4f90e9286fe703f30ef2d935660794b2acdbe4cd801646f5143cfb"
+      },
+      "paid": 279,
+      "requests": [
+        {
+          "556": 10,
+          "558": 10,
+          "1379": 1
+        }
+      ],
+      "protected": {
+        "556": 26,
+        "558": 14,
+        "1379": 1
+      }
+    },
+    {
+      "actor": 84,
+      "before": {
+        "name": "Jade 1084",
+        "magicXP": 0,
+        "rangedXP": 0,
+        "GP": 3238,
+        "spent": 5713,
+        "earned": 8448,
+        "shopReceived": 3213,
+        "bank": {
+          "556": 12,
+          "558": 0,
+          "1379": 0,
+          "841": 0,
+          "884": 0
+        },
+        "carriedOrEquipped": {
+          "556": 14,
+          "558": 14,
+          "1379": 1,
+          "841": 1,
+          "884": 0
+        },
+        "snapshot": "a5256918044a9ebaf6d734ad16546d0f2084e93ecfbdc2145db8d0fa2012c671"
+      },
+      "after": {
+        "name": "Jade 1084",
+        "magicXP": 13.5,
+        "rangedXP": 12,
+        "GP": 2374,
+        "spent": 6577,
+        "earned": 8448,
+        "shopReceived": 4077,
+        "bank": {
+          "556": 12,
+          "558": 0,
+          "1379": 0,
+          "841": 0,
+          "884": 0
+        },
+        "carriedOrEquipped": {
+          "556": 13,
+          "558": 13,
+          "1379": 1,
+          "841": 1,
+          "884": 18
+        },
+        "snapshot": "68d088cff2178b91959fb6666d334b7f933b7880d31a6b5b881de09a0622c79a"
+      },
+      "paid": 864,
+      "requests": [
+        {
+          "884": 24
+        }
+      ],
+      "protected": {}
+    }
+  ]
+}

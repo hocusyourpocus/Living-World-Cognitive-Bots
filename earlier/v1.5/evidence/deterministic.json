@@ -1,0 +1,63 @@
+[
+  {
+    "delivered": [],
+    "trace": [
+      {
+        "id": "question",
+        "state": "parsed",
+        "intent": "level",
+        "topic": "fishing",
+        "qty": 0,
+        "prep": "",
+        "subject": "self"
+      },
+      {
+        "id": "question",
+        "speaker": "mira",
+        "state": "queued",
+        "due": 1.68,
+        "intent": "level",
+        "topic": "fishing",
+        "frame": "number.subject",
+        "meaning": "level/fishing/73",
+        "support": [
+          "levels.fishing"
+        ],
+        "expires": 25
+      }
+    ],
+    "pending": 1
+  },
+  {
+    "delivered": [
+      {
+        "id": "question/mira/0",
+        "eventId": "question",
+        "speaker": "mira",
+        "recipient": "buyer",
+        "thread": "t",
+        "channel": "public",
+        "clan": null,
+        "text": "73 fishing.",
+        "at": 20,
+        "part": 0,
+        "depth": 1,
+        "meaning": "level/fishing/73",
+        "frame": "number.subject",
+        "support": [
+          "levels.fishing"
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "id": "question",
+        "state": "delivered",
+        "speaker": "mira",
+        "at": 20,
+        "part": 0
+      }
+    ],
+    "pending": 0
+  }
+]

@@ -1,0 +1,34 @@
+PASS exact private 1.2.2 resident and economy references
+Reference compile PASS | enabled=false | SHA-256 6B65F3D8E464D373EF948D795047E1FBF21C7AE05B1DAB7D86CD154D9E124427
+Reference compile PASS | enabled=true | SHA-256 87C04352A5158AEBE0DF47B2454C2AFF52F92168270EFDF0F5B122DFC18567EA
+PASS outing | two actors, bank + fishing, 15 recipe boundaries, meeting, closure, interruption, restart, cancellation, pulse evidence
+PASS skill selection | 100 modeled residents | 2400 resident/skill pairs | 233800 eligible level cases | 2400 at cap | max wait 59 choices
+PASS quest access, recency, safety, material fallback, cooldown, restart and clock rollback | no native XP claimed
+{"suite":"journey","checks":17718,"referenceHookChecks":53,"budgetCases":25000,"recoveryRuns":1024,"retreatRuns":1024,"status":"PASS"}
+PASS transformed host functions with container doubles | {"orders":5184,"faults":14,"transfers":6}
+PASS finite supplier model | 500 synthetic accounts, 365 days | {"caught":167750,"used":168420,"bought":18236,"sold":17636,"shortageMisses":14080,"recovered":17263,"snapshots":[{"day":30,"price":99,"stock":70,"missed":0,"imported":0,"treasury":503337},{"day":90,"price":99,"stock":70,"missed":0,"imported":0,"treasury":503637},{"day":120,"price":145,"stock":0,"missed":14080,"imported":600,"treasury":525707},{"day":365,"price":70,"stock":70,"missed":14080,"imported":600,"treasury":695785}]}
+PASS market | isolated order model, no live exchanges | reference hooks: pass | finite supplier: pass | {"total":250000,"filled":52124,"cancelled":85096,"expired":85690,"partial":227415,"restarts":90124,"tamperRejected":49983,"replayRejected":450325,"full":27708,"unfunded":12384,"spawned":14706,"fees":61285183,"units":1628899}
+PASS community policy | interruption, cooldown, 183 normal and 183 uneven rotations, unavailable games, clock reversal and bounded scans {"cw":81,"trawl":80,"pc":22}
+PASS community simulation | 500 initial residents, native intake policy, six samples/day, restarts and wealth checks [{"days":30,"logins":9022,"breaks":441,"away":17,"returns":4,"retirements":0,"replacements":0},{"days":90,"logins":27012,"breaks":1278,"away":61,"returns":50,"retirements":6,"replacements":6},{"days":365,"logins":109103,"breaks":4967,"away":296,"returns":284,"retirements":56,"replacements":56}]
+PASS native spotlight ledger | 20/account, 4000/world, partial grant, rejection, exception, two midnights and skipped-day replay
+PASS 1.2.2 host adapter doubles | off/on mid-match, commitments, UID reuse, CW timeout, delayed exit, goal recovery, trawler retry, clock reset, retirement, 500 rounds across five games, 300 bonus units
+PASS 1.2.2 intake function | separate newcomer identity, 500 starting GP, two daily caps
+PASS 1.2.2 staging | 4000 identical disabled choices and profile parity | 36000 enabled selections | 500 profiles reached all unlocked skills | quest recheck, team, bank deficit, exact build rejection
+PASS staged workflows | 2400 dispatches across 24 skills with controlled actions | full inventories, delayed and invalid pulses, partner wait, bank arrival, stored tools, bait and quest changes
+PASS social handoff | 10 scripted player identities | 1,000 sessions | 125 confirmed completions | 875 non-completions | no cross-credit after reload
+PASS independent capacity model | 500 records | 32000 plans | peak serialized test record 2235 bytes | no live TPS or capacity inference
+PASS independent capacity model | 750 records | 48000 plans | peak serialized test record 2235 bytes | no live TPS or capacity inference
+PASS independent capacity model | 1000 records | 64000 plans | peak serialized test record 2235 bytes | no live TPS or capacity inference
+PASS independent capacity model | 1250 records | 80000 plans | peak serialized test record 2236 bytes | no live TPS or capacity inference
+PASS independent capacity model | 1500 records | 96000 plans | peak serialized test record 2236 bytes | no live TPS or capacity inference
+PASS JS suites including private reference checks
+PASS Java 11 compilation off
+PASS Java 11 compilation on
+[2026-12-26T17:56:47-0500]: [Cache] Initializing cache...
+[2026-12-26T17:56:48-0500]: [InterfaceConfigParser] Parsed 154 interface configs.
+PASS Java recipe comparisons 15
+PASS 100 paired native inventory, fishing, cooking, and saved team credit checks | catches 386 | cooked 200 | burnt 186 | Cooking XP 6000 | Fishing XP 3860
+PASS native production | 100 detached actors | 100 leather gloves, 100 bronze bars, 500 air runes | inputs, outputs and XP verified
+PASS native containers | 174 capacity cases | 155 full round trips | interrupted stock change rolled back | stored net, full bag and 28 Cooking batch sizes
+PASS native Fishing and Cooking 1-99 | catches 123166 | cooked 108166 | burnt 15000 | Fishing XP 13034510 | Cooking XP 20946450 | rewards tried 850242 | test messages discarded 1472207 | raw {"317":1287,"321":609,"377":17121,"383":104149}
+PASS native recipe actions | all 15 recipes at level 99 with supplied inputs

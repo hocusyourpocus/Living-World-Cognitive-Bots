@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.jar
+*.class
+*.sqlite*
+*.db
+.env
+living-world/Source/Integration/B/
+living-world/Source/Integration/O/
+living-world/Source/Integration/bridge-results.json
+living-world/Source/Integration/matching.json

@@ -1,0 +1,138 @@
+{
+  "failedPilot": {
+    "script": "67a82a7ebc87ea16cb20c1d463b107cc130f82aee19a96f84a209a01f2cb94aa",
+    "trials": [
+      {
+        "seed": 19,
+        "residents": 2000,
+        "identities": 2000,
+        "streams": 1,
+        "weights": 1,
+        "primaryMotives": [
+          2000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": 83,
+        "residents": 2000,
+        "identities": 2000,
+        "streams": 1,
+        "weights": 1,
+        "primaryMotives": [
+          2000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": 271,
+        "residents": 2000,
+        "identities": 2000,
+        "streams": 1,
+        "weights": 1,
+        "primaryMotives": [
+          2000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "qualified": {
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "trials": [
+      {
+        "seed": 19,
+        "residents": 2000,
+        "identities": 2000,
+        "streams": 2000,
+        "weights": 2000,
+        "primaryMotives": [
+          161,
+          169,
+          159,
+          181,
+          166,
+          153,
+          176,
+          154,
+          169,
+          168,
+          183,
+          161
+        ]
+      },
+      {
+        "seed": 83,
+        "residents": 2000,
+        "identities": 2000,
+        "streams": 2000,
+        "weights": 2000,
+        "primaryMotives": [
+          137,
+          156,
+          171,
+          137,
+          180,
+          170,
+          171,
+          172,
+          196,
+          188,
+          160,
+          162
+        ]
+      },
+      {
+        "seed": 271,
+        "residents": 2000,
+        "identities": 2000,
+        "streams": 2000,
+        "weights": 2000,
+        "primaryMotives": [
+          171,
+          140,
+          163,
+          189,
+          164,
+          163,
+          165,
+          178,
+          172,
+          178,
+          162,
+          155
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "fish_reward_calls": 84764227,
+  "fish_caught": 12320787,
+  "fish_cooked": 10818468,
+  "fish_burnt": 1501119,
+  "raw_sharks_sold": 1200,
+  "resident_sales_gp": 844800,
+  "resident_purchases_gp": 572930,
+  "carried_coins_used": 300,
+  "ending_resident_gp": 322170,
+  "minimum_hp_zero": 5,
+  "late_active_without_death_ui": 100,
+  "jar_sha256": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "late_resupply": [
+    "RESTOCK RETRY 52 279 {\"556\":10,\"558\":10,\"1379\":1} 2955",
+    "RESTOCK RETRY 57 279 {\"556\":10,\"558\":10,\"1379\":1} 2955",
+    "RESTOCK RETRY 84 864 {\"884\":24} 2374",
+    "AMMO_RESUPPLY 201 864 24 8015"
+  ]
+}

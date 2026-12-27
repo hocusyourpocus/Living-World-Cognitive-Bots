@@ -1,0 +1,30 @@
+{
+  "version": "V3",
+  "base": "5AB31E770E65E22776BA5329398737A69E754D0FAB5A220C30F1D9533D1930E7",
+  "target": "C66C3A7FDF62AF1127FE2905426994ABB6E6CC17C12C082096137670F8152BB8",
+  "appearanceMovement": [
+    "MODEL 1277 7784889081078489629 [54, 53, 53, 54, 53, 54, 53, 53, 54, 0] [51, 52, 53, 54, 54, 54, 53, 52, 51, 0]",
+    "MODEL 1291 381583868452382645 [54, 53, 53, 54, 53, 54, 53, 53, 54, 0] [51, 52, 53, 54, 54, 54, 53, 52, 51, 0]",
+    "MODEL 1321 -4790448409404750272 [54, 53, 53, 54, 53, 54, 53, 53, 54, 0] [51, 52, 53, 54, 54, 54, 53, 52, 51, 0]",
+    "MODEL 0 -7183593054566622724 [54, 53, 53, 54, 53, 54, 53, 53, 54, 0] [51, 52, 53, 54, 54, 54, 53, 52, 51, 0]",
+    "MODEL 1277 7784889081078489629 [54, 53, 53, 54, 53, 54, 53, 53, 54, 0] [51, 52, 53, 54, 54, 54, 53, 52, 51, 0]",
+    "PASS 50 actor state checks"
+  ],
+  "private": [
+    "PASS V3 194 private client checks, including 10,000 near-cap amounts."
+  ],
+  "nativeRows": 23,
+  "checks": [
+    "PASS 50 actor state checks",
+    "PASS 2048 ordered public arrivals, actual UI refresh and paint, max row 325 of 484, max bold 321 of 512",
+    "PASS 5 native chat widgets and 3 public speech captions",
+    "PASS 4 native chat widgets and 4 public speech captions",
+    "PASS 4 native chat widgets and 4 public speech captions",
+    "PASS 4 native chat widgets and 4 public speech captions",
+    "PASS 4 native chat widgets and 4 public speech captions",
+    "PASS 4 native chat widgets and 4 public speech captions",
+    "PASS 3 native chat widgets and 3 public speech captions"
+  ],
+  "source": "D4B74A1D78D46C9DCEC820113445F8C3094162CAEE8CA5356C04302EBCC98192",
+  "trial": "357AA2ACD89A5FA3AB906D843E39A639EDBF5E89697BD7B2ABDD6FBB573BF5FB"
+}

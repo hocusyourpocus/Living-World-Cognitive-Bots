@@ -1,0 +1,350 @@
+{
+  "version": "LW15-register-r1",
+  "results": {
+    "P0.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.01 • isolation"
+    },
+    "P0.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.02 • isolation"
+    },
+    "P0.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.03 • isolation"
+    },
+    "P0.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.04 • isolation"
+    },
+    "P0.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.05 • isolation"
+    },
+    "P0.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.06 • isolation"
+    },
+    "P0.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.07 • isolation"
+    },
+    "P0.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P0.08 • isolation"
+    },
+    "P1.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.01 • lex"
+    },
+    "P1.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.02 • lex"
+    },
+    "P1.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.03 • lex"
+    },
+    "P1.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.04 • lex"
+    },
+    "P1.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.05 • lex"
+    },
+    "P1.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.06 • lex"
+    },
+    "P1.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.07 • lex"
+    },
+    "P1.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P1.08 • lex"
+    },
+    "P2.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.01 • lex"
+    },
+    "P2.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.02 • lex"
+    },
+    "P2.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.03 • lex"
+    },
+    "P2.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.04 • lex"
+    },
+    "P2.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.05 • lex"
+    },
+    "P2.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.06 • lex"
+    },
+    "P2.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.07 • lex"
+    },
+    "P2.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.08 • lex"
+    },
+    "P2.09": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P2.09 • lex"
+    },
+    "P3.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.01 • social"
+    },
+    "P5.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.01 • social"
+    },
+    "P5.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.02 • social"
+    },
+    "P5.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.03 • social"
+    },
+    "P5.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.04 • social"
+    },
+    "P5.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.05 • social"
+    },
+    "P5.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.06 • social"
+    },
+    "P5.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.07 • social"
+    },
+    "P5.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.08 • social"
+    },
+    "P5.09": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.09 • social"
+    },
+    "P5.10": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P5.10 • social"
+    },
+    "P4.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.01 • voices"
+    },
+    "P4.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.02 • voices"
+    },
+    "P4.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.03 • voices"
+    },
+    "P4.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.04 • voices"
+    },
+    "P4.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.05 • voices"
+    },
+    "P4.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.06 • voices"
+    },
+    "P4.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.07 • voices"
+    },
+    "P4.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P4.08 • voices"
+    },
+    "P6.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.01 • voices"
+    },
+    "P6.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.02 • voices"
+    },
+    "P6.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.03 • voices"
+    },
+    "P6.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.04 • voices"
+    },
+    "P6.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.05 • voices"
+    },
+    "P6.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.06 • voices"
+    },
+    "P6.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.07 • voices"
+    },
+    "P6.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P6.08 • voices"
+    },
+    "P3.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.02 • speech"
+    },
+    "P3.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.03 • speech"
+    },
+    "P3.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.04 • speech"
+    },
+    "P3.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.05 • speech"
+    },
+    "P3.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.06 • speech"
+    },
+    "P3.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.07 • speech"
+    },
+    "P3.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.08 • speech"
+    },
+    "P3.09": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P3.09 • speech"
+    },
+    "P7.01": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.01 • capacity"
+    },
+    "P7.02": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.02 • capacity"
+    },
+    "P7.03": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.03 • capacity"
+    },
+    "P7.04": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.04 • capacity"
+    },
+    "P7.05": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.05 • capacity"
+    },
+    "P7.06": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.06 • capacity"
+    },
+    "P7.07": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.07 • capacity"
+    },
+    "P7.08": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.08 • review"
+    },
+    "P7.10": {
+      "state": "Passed",
+      "build": "9c8171de4d3a9cb0",
+      "note": "results.json • checks.P7.10 • handoff"
+    }
+  }
+}

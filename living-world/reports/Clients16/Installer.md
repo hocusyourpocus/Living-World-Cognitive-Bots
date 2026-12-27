@@ -1,0 +1,30 @@
+# Installation and recovery qualification
+
+## Scope and evidence
+
+Use INSTALL.txt for the supported editions and steps. This report covers the Windows installer, isolated Java 11 installations and file recovery. Each trial starts with a fresh extraction of the frozen operational ZIP, checks its manifest and reproduces a supported archived pair in a disposable directory. Every executable file in that trial is byte-identical to its counterpart in this bundle. Additional reports and source files do not participate in patching.
+
+The ordered SHA-256 catalogs in catalogs.json cover the UTF-8 name, a zero byte and binary SHA-256 of each entry, in stream order, summed with SHA-256. The s and c prefixes stand for server and client. Hash gives the exact test input archive hash, Base the initial catalog and New the installed catalog. Recompression can change the outer file's hash. The installer supports recompression only when the complete catalog still agrees. Each changed class or script has a separate before/after digest and a verified payload or set of binary edits.
+
+The accepted developer 1.5 server has SHA-256 7131DA562F9693B730FA8E5FC5CFC4F0D1D8B416E07F6D561C70DCE32ABD80D5. The V3 JAR installed by the 1.5 patch has SHA-256 52F3C30E4A4B01CAE11BCB23674CF246D2EDE56418AB212C757597FBEE679FE1. All 17,829 ordered entries and contents compare equal. The same catalog rule relates the current build and its actual installation. All launcher routes use the original client's matching server variant. Only the V4 R2 server has an overlapping economy controller. The builder checks all shared resources and the active GP handler against the agreed code while keeping R2 admissions intact.
+
+The final C3 review also compared the enabled and pre-GP JARs with C2. Only the portal-finding function in Autonomy11.js changed. In enabled mode the object ID returned by the map API must match a requested portal. The preflight checks the complete script and the corrected function on all three installed server families. The game-side Castle Wars scenario separately checks the actual portal. Each client is byte-identical to the clean client rebuild from the previous review. All six install paths and the native and UI suites were rerun on C3.
+
+## What the matrix checks
+
+The six starting pairs are V3 and V4 R1 over 1.5, V4 R2 over 1.5, 1.4 and 1.2.2, and V3 over 1.4. For each, matrix.json records timings in seconds, the installed JAR checksums and catalog IDs, entry counts and pre/post tree fingerprints.
+
+1. The read-only compatibility check leaves the full directory tree unchanged.
+2. A two-component installation preserves the synthetic characters, inventory, progression, friends, balances, economy, plugins, settings, binary snapshot and empty directories. The complete preinstall tree survives in a sibling backup. The test compares every installed entry against the independent build output. The R2-over-1.2.2 source places existing entries in a different historical order. That route has a separate ordered fingerprint and the same entry contents as R2.
+3. A simulated play session changes a test character's pouch to 99,999,999,999,999 GP and adds a new file. Reinstallation leaves every byte and backup in place.
+4. Restoring the previous build restores the entire original tree. The start and restored fingerprints must match. The later state remains in a separate verified archive. The V3 route also checks a corrupted backup is refused, restores the saved world independently while retaining both 1.6 JARs, and tests a further data change at the full 100T cap before software restoration.
+5. The safety matrix rejects a mismatched client/server pair, an extra archive resource, damaged manifest and modified payload. It injects a controlled failure after the final rename to verify automatic restoration. A separate abrupt process exit during the directory switch is repaired by the recovery receipt. Each case checks the resulting full directory against its original file hashes.
+6. For each 1.5 client family, the JARs produced by the installer are copied without changes into an isolated native fixture and started, then restarted with the individuality JVM switch off. For V4 R2 the probe first checks that the disabled zero-cap profile rejects arrivals. It then enables a 64-slot allowance in the disposable JVM only, before creating the synthetic test actor. An earlier test attempted to create that actor while bots were disabled and correctly received a refusal. The startup tests use the game's configuration loader, world initialization and update pulse. They check the cognition and private GP commands, active money handler, world database and SQLite integrity. See the individual boot JSON files. The runtime prohibits outbound connections, listeners and external processes. The fixtures use synthetic sessions. They never open the user's character database.
+
+Matrix durations describe the particular host while other development tasks were running. They do not measure gameplay throughput.
+
+## Safety boundaries
+
+The supported rollback unit is the complete original application and saved world. The rollback operation deliberately archives a newer world before restoring the old one. Its receipt validates checksums and the original path. Keep an independent offline backup. Manual replacement of a JAR, a launcher-managed update, deletion of the sibling archive or moving newer saves into an older build bypasses these safeguards. The installer does not control other tools or files outside the selected folder. External launcher registration, nonstandard save locations, alternate Windows file streams, permissions, hard-link identity and volume damage are outside the tested byte-for-byte comparison.
+
+Automated trials invoke Patch.ps1 with explicit paths and the normal action names. Actual launcher registration, the interactive file picker and prompts, display scaling and a real power cut require separate validation. The simulated interruption tests exercise file-system recovery points. They do not model physical media failure.

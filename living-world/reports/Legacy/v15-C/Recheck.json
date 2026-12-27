@@ -1,0 +1,29 @@
+{
+  "modes": {
+    "C": {
+      "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+      "archive": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691"
+    }
+  },
+  "mode": "C",
+  "independent": {
+    "seconds": 300.97,
+    "logsha": "8a35396b76708c96c9ee424c6eec73e3574f853d2099656869ead5f47206ffac"
+  },
+  "embedded": {
+    "seconds": 33.84,
+    "logsha": "4a4dda2a5fbe595fddc509cbdfac0b113e53fb74d12aa45bf296404aec30406a"
+  },
+  "probe": {
+    "seconds": 2.09,
+    "logsha": "f4eef5c2ab0151b292bfe317c9794c4736654f09181a2b488484f14493fcb228"
+  },
+  "channels": {
+    "seconds": 1.81,
+    "logsha": "c02e3e703c47c799682e9a2264210ce68e027126b0451aad81137b59c8561523"
+  },
+  "longvoice": {
+    "seconds": 29.44,
+    "logsha": "0c4baaa7b8446724dab6ebfd583148b8074548f5fa5effc5a106c6c4378d473c"
+  }
+}

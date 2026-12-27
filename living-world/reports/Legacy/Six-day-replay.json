@@ -1,0 +1,36 @@
+{
+  "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+  "runtime": "e8b17dc74f95a982469a0646a7699c704af87285f6a69acd75347336056f39da",
+  "simulatedIdleSeconds": 518400,
+  "activeGameSeconds": 0,
+  "immediate": {
+    "counts": {
+      "loaded": 16,
+      "goals": 27,
+      "ties": 21,
+      "historyReplay": 39,
+      "wrongWorld": 16,
+      "wrongOwner": 16,
+      "wrongSchema": 16,
+      "corruptSerial": 16
+    },
+    "worldDigest": "2ac6095c609ac4bb72a055e5ac53c752f6847c630f9a4684647cfb0b1eb5d981",
+    "profileDigest": "f5385e56d266eda1d88cf67e108a025f624c4b163be66fd74b68971bbcede897",
+    "invalid": 64
+  },
+  "late": {
+    "counts": {
+      "loaded": 16,
+      "goals": 27,
+      "ties": 21,
+      "historyReplay": 39,
+      "wrongWorld": 16,
+      "wrongOwner": 16,
+      "wrongSchema": 16,
+      "corruptSerial": 16
+    },
+    "worldDigest": "2ac6095c609ac4bb72a055e5ac53c752f6847c630f9a4684647cfb0b1eb5d981",
+    "profileDigest": "f5385e56d266eda1d88cf67e108a025f624c4b163be66fd74b68971bbcede897",
+    "invalid": 64
+  }
+}

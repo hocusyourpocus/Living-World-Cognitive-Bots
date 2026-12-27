@@ -1,0 +1,266 @@
+{
+  "id": 2,
+  "name": "Jade 1002",
+  "start": {
+    "i": 2,
+    "l": [
+      1,
+      1,
+      1,
+      10,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "xp": [
+      0,
+      0,
+      0,
+      1154,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      174,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      276
+    ],
+    "cash": 500,
+    "inv": [],
+    "eq": [],
+    "loc": "[3182, 3438, 0]",
+    "rate": 1
+  },
+  "now": {
+    "i": 2,
+    "l": [
+      1,
+      1,
+      1,
+      10,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      99,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "xp": [
+      0,
+      0,
+      0,
+      1154,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      174,
+      0,
+      13034439,
+      0,
+      0,
+      0,
+      0,
+      0,
+      276
+    ],
+    "cash": 500,
+    "inv": [],
+    "eq": [],
+    "loc": "[3174, 3453, 0]",
+    "rate": 1
+  },
+  "spentCoins": 0,
+  "earned": 0,
+  "spent": 0,
+  "fish": null,
+  "bank": [
+    [
+      0,
+      995,
+      33
+    ],
+    [
+      1,
+      1957,
+      11
+    ],
+    [
+      2,
+      1942,
+      5
+    ],
+    [
+      3,
+      1550,
+      6
+    ],
+    [
+      4,
+      1982,
+      7
+    ],
+    [
+      5,
+      1965,
+      1
+    ],
+    [
+      6,
+      2309,
+      91
+    ],
+    [
+      7,
+      1891,
+      81
+    ],
+    [
+      8,
+      1901,
+      84
+    ],
+    [
+      9,
+      950,
+      747
+    ],
+    [
+      10,
+      958,
+      1052
+    ],
+    [
+      11,
+      6814,
+      1141
+    ],
+    [
+      12,
+      442,
+      6446
+    ],
+    [
+      13,
+      2007,
+      9395
+    ],
+    [
+      14,
+      1605,
+      18487
+    ],
+    [
+      15,
+      1623,
+      18521
+    ],
+    [
+      16,
+      1601,
+      18405
+    ],
+    [
+      17,
+      1603,
+      18487
+    ]
+  ],
+  "active": true,
+  "fails": [],
+  "evidence": {
+    "attempts": 14,
+    "successfulPickpockets": 11,
+    "stallAttempts": 92967,
+    "successfulStalls": 92967,
+    "stalls": "{BAKER_STALL=256, FUR_STALL=2193, GEM_STALL=73900, SILK_STALL=747, SILVER_STALL=6446, SPICE_STALL=9395, VEGETABLE_STALL=30}",
+    "products": 92967,
+    "deposits": "{442=6446, 950=747, 958=1052, 995=33, 1550=6, 1601=18405, 1603=18487, 1605=18487, 1623=18521, 1891=81, 1901=84, 1942=5, 1957=11, 1965=1, 1982=7, 2007=9395, 2309=91, 6814=1141}",
+    "earnedXP": 13034439
+  },
+  "jar_sha256": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "untouched_handlers": {
+    "content/global/skill/thieving/Stall.class": "c598902e904fc6bbd7df218c01cad6bdc4ac5b98a0a4797a702196ecc72f628c",
+    "content/global/skill/thieving/StallThiefPulse.class": "a8c0adcefe1ea9466a5aae9a4226ff79a924f539e7889a52cf77329588f4bd4b",
+    "content/global/skill/thieving/ThievingListeners$defineListeners$1.class": "933896da4b324ffd767c7a83a13f0a9dacd49423cb26a382a5cab8ce5fa1c145",
+    "content/global/skill/thieving/Pickpockets.class": "dd3e8921456a3e397157c967ca51e702ab8f2591326bbdea7c5f69139a763e00",
+    "core/game/node/entity/skill/Skills.class": "1d46201d05110e4a0a615b1a1b5744c086d7cb1f1677f7aea40612dcd2c15b17"
+  },
+  "skill_id": 17,
+  "skill": "Thieving",
+  "reconciled_xp": 13034439,
+  "test_harness_hashes": {
+    "Supplement.java": "18806aec707b3b17c6215da687c4a522e2dfc812799458c5adf7b5b44899b51e",
+    "Hunt.java": "3457bda4d4c551aa3ec1da560583f9f53653834c85f3e10a50a6a242120c3419",
+    "grow.js": "4eddd3ab9ccca3ac3f142ec8f5797652eb5ab394de916e69163d843869908902",
+    "actions.js": "1ad6f44d468b6027522e73251d0dab99934ea480a35a52ded5eb00b7ee6cf795",
+    "labhook.js": "0df541be1e83660e83894c2fc39c9ba63b243260c36e184c2931fd2578caf568",
+    "RuntimeLab.java": "2e7c758feb3abd57cd9984fc5a93aee2407272d5d2eea084c11d04563a9607c0",
+    "Earn.java": "e5ba3b06c94e2060c0b88ffe6b92be2cc6158613c5f34cc9dee7fae464f05bf3"
+  },
+  "evidence_lines": [
+    "MEN 14 2 88.0 1477",
+    "STALL VEGETABLE_STALL 0 2 88.0 1494",
+    "STALL BAKER_STALL 30 5 388.0 1730",
+    "STALL SILK_STALL 286 20 4484.0 2858",
+    "STALL FUR_STALL 1033 35 22412.0 4962",
+    "STALL SILVER_STALL 3226 50 101360.0 7766",
+    "STALL SPICE_STALL 9672 65 449444.0 10001",
+    "STALL GEM_STALL 19067 75 1210439.0 10975",
+    "STALL GEM_STALL 25000 80 2159719.0 11282",
+    "STALL GEM_STALL 50000 91 6159719.0 12840",
+    "STALL GEM_STALL 75000 96 1.0159719E7 14112",
+    "THIEF_END 92967 99 1.3034439E7 15219"
+  ]
+}

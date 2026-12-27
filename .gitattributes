@@ -1,0 +1,7 @@
+# Preserve original bytes for the archived fingerprint and replay checks.
+* -text
+living-world/reports/** linguist-generated=true
+living-world/Source/Integration/input/evidence/** linguist-generated=true
+earlier/v1.5/language/lex.js linguist-generated=true
+earlier/v1.5/Vocabulary.tsv linguist-generated=true
+earlier/v1.5/Conversation-Room.html linguist-generated=true

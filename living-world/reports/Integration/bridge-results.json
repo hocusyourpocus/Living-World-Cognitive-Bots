@@ -1,0 +1,2680 @@
+{
+  "checks": [
+    "Matched A legal skill, commitments and conversation outcomes",
+    "Matched B legal skill, commitments and conversation outcomes",
+    "Matched O legal skill, commitments and conversation outcomes",
+    "Matched C legal skill, commitments and conversation outcomes",
+    "Stable identity, across six closed days and duplicate names in separate worlds",
+    "Foreign or future records are never applied",
+    "Personal responses use the existing public mailbox",
+    "Failed activity and truthful uncertainty",
+    "Experience and repeated failure suppression",
+    "Sale never implies continued ownership",
+    "Restricted draft invalidated by intervening new stock",
+    "Personal inquiry withdrawn during speech delay",
+    "No personality speech to muted, replaced or distant actor",
+    "Directed relationship changes remain bounded and context specific",
+    "Active clock emotional response and recovery",
+    "Successful arrival, failure, retry and stop preferences",
+    "Unsafe, stale and ambiguous intents cannot commit",
+    "Training refusal and alternate partner recruitment",
+    "No extra reward on invitation or cancellation",
+    "Native trade acknowledgement gates item memory and duplicate callbacks",
+    "Known travel effort, price and bank choices stay local",
+    "No profile growth beyond declared bounds",
+    "movement only targets registered object IDs on static and layered tiles"
+  ],
+  "mode": {
+    "A": {
+      "selections": [
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        10,
+        10,
+        10,
+        14,
+        14,
+        14,
+        14,
+        14,
+        8,
+        14,
+        10,
+        8,
+        8,
+        8,
+        14,
+        8,
+        14,
+        8,
+        14,
+        10,
+        8,
+        8,
+        8,
+        8,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        10,
+        8,
+        8,
+        14,
+        10,
+        8,
+        10,
+        14,
+        10,
+        14,
+        10,
+        14,
+        14,
+        14,
+        10,
+        14,
+        14,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        7,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        10,
+        11,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        7,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0
+      ],
+      "transcripts": [
+        {
+          "i": 0,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "why?",
+          "reply": "I want to take fewer hits in combat."
+        },
+        {
+          "i": 0,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 0,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 1,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "why?",
+          "reply": "just getting my strength up"
+        },
+        {
+          "i": 1,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 1,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "mining lvl?",
+          "reply": "1"
+        },
+        {
+          "i": 2,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "why?",
+          "reply": "just getting my hitpoints up"
+        },
+        {
+          "i": 2,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 2,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "mining lvl?",
+          "reply": "1"
+        },
+        {
+          "i": 3,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "why?",
+          "reply": "trying to get better at ranged"
+        },
+        {
+          "i": 3,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 3,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 4,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "why?",
+          "reply": "could use some prayer xp"
+        },
+        {
+          "i": 4,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 4,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "mining lvl?",
+          "reply": "Lvl 1."
+        },
+        {
+          "i": 5,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "why?",
+          "reply": "just getting my magic up"
+        },
+        {
+          "i": 5,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 5,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 6,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "why?",
+          "reply": "could use some cooking xp"
+        },
+        {
+          "i": 6,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 6,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "mining lvl?",
+          "reply": "i'm at 1"
+        },
+        {
+          "i": 7,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "why?",
+          "reply": "I can use the logs for fires or bows."
+        },
+        {
+          "i": 7,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 7,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "mining lvl?",
+          "reply": "level 1"
+        },
+        {
+          "i": 8,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "why?",
+          "reply": "I need supplies for Fletching. I want to make better bows."
+        },
+        {
+          "i": 8,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 8,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 9,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "why?",
+          "reply": "I can cook my catch for food."
+        },
+        {
+          "i": 9,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 9,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "mining lvl?",
+          "reply": "Level 1."
+        }
+      ],
+      "state": "a84b3a88e90d606263a3a01b923bf494c46da98e35f611546ad9c12a039a3faf",
+      "wire": "fb0040d244fc6f9efdc9b725b225cd86428476e1357ab9d7ab8c4e7f3b41d6ff",
+      "stats": null
+    },
+    "B": {
+      "selections": [
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        10,
+        10,
+        10,
+        14,
+        14,
+        14,
+        14,
+        14,
+        8,
+        14,
+        10,
+        8,
+        8,
+        8,
+        14,
+        8,
+        14,
+        8,
+        14,
+        10,
+        8,
+        8,
+        8,
+        8,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        10,
+        8,
+        8,
+        14,
+        10,
+        8,
+        10,
+        14,
+        10,
+        14,
+        10,
+        14,
+        14,
+        14,
+        10,
+        14,
+        14,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        7,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        10,
+        11,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        7,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0
+      ],
+      "transcripts": [
+        {
+          "i": 0,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "why?",
+          "reply": "I want to take fewer hits in combat."
+        },
+        {
+          "i": 0,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 0,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 1,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "why?",
+          "reply": "just getting my strength up"
+        },
+        {
+          "i": 1,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 1,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "mining lvl?",
+          "reply": "1"
+        },
+        {
+          "i": 2,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "why?",
+          "reply": "just getting my hitpoints up"
+        },
+        {
+          "i": 2,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 2,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "mining lvl?",
+          "reply": "1"
+        },
+        {
+          "i": 3,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "why?",
+          "reply": "trying to get better at ranged"
+        },
+        {
+          "i": 3,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 3,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 4,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "why?",
+          "reply": "could use some prayer xp"
+        },
+        {
+          "i": 4,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 4,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "mining lvl?",
+          "reply": "Lvl 1."
+        },
+        {
+          "i": 5,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "why?",
+          "reply": "just getting my magic up"
+        },
+        {
+          "i": 5,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 5,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 6,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "why?",
+          "reply": "could use some cooking xp"
+        },
+        {
+          "i": 6,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 6,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "mining lvl?",
+          "reply": "i'm at 1"
+        },
+        {
+          "i": 7,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "why?",
+          "reply": "I can use the logs for fires or bows."
+        },
+        {
+          "i": 7,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 7,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "mining lvl?",
+          "reply": "level 1"
+        },
+        {
+          "i": 8,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "why?",
+          "reply": "I need supplies for Fletching. I want to make better bows."
+        },
+        {
+          "i": 8,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 8,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 9,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "why?",
+          "reply": "I can cook my catch for food."
+        },
+        {
+          "i": 9,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 9,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "mining lvl?",
+          "reply": "Level 1."
+        }
+      ],
+      "state": "a84b3a88e90d606263a3a01b923bf494c46da98e35f611546ad9c12a039a3faf",
+      "wire": "fb0040d244fc6f9efdc9b725b225cd86428476e1357ab9d7ab8c4e7f3b41d6ff",
+      "stats": {
+        "decisions": 0,
+        "changed": 0,
+        "events": 0,
+        "groups": 0,
+        "invited": 0,
+        "rejected": 0,
+        "answers": 0,
+        "errors": 0,
+        "invalid": 0,
+        "observed": 0
+      }
+    },
+    "O": {
+      "selections": [
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        10,
+        10,
+        10,
+        14,
+        14,
+        14,
+        14,
+        14,
+        8,
+        14,
+        10,
+        8,
+        8,
+        8,
+        14,
+        8,
+        14,
+        8,
+        14,
+        10,
+        8,
+        8,
+        8,
+        8,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        10,
+        8,
+        8,
+        14,
+        10,
+        8,
+        10,
+        14,
+        10,
+        14,
+        10,
+        14,
+        14,
+        14,
+        10,
+        14,
+        14,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        8,
+        9,
+        10,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        7,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        10,
+        11,
+        12,
+        14,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0,
+        7,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        0
+      ],
+      "transcripts": [
+        {
+          "i": 0,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "why?",
+          "reply": "I want to take fewer hits in combat."
+        },
+        {
+          "i": 0,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 0,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 1,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "why?",
+          "reply": "just getting my strength up"
+        },
+        {
+          "i": 1,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 1,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "mining lvl?",
+          "reply": "1"
+        },
+        {
+          "i": 2,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "why?",
+          "reply": "just getting my hitpoints up"
+        },
+        {
+          "i": 2,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 2,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "mining lvl?",
+          "reply": "1"
+        },
+        {
+          "i": 3,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "why?",
+          "reply": "trying to get better at ranged"
+        },
+        {
+          "i": 3,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 3,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 4,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "why?",
+          "reply": "could use some prayer xp"
+        },
+        {
+          "i": 4,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 4,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "mining lvl?",
+          "reply": "Lvl 1."
+        },
+        {
+          "i": 5,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "why?",
+          "reply": "just getting my magic up"
+        },
+        {
+          "i": 5,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 5,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 6,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "why?",
+          "reply": "could use some cooking xp"
+        },
+        {
+          "i": 6,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 6,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "mining lvl?",
+          "reply": "i'm at 1"
+        },
+        {
+          "i": 7,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "why?",
+          "reply": "I can use the logs for fires or bows."
+        },
+        {
+          "i": 7,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 7,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "mining lvl?",
+          "reply": "level 1"
+        },
+        {
+          "i": 8,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "why?",
+          "reply": "I need supplies for Fletching. I want to make better bows."
+        },
+        {
+          "i": 8,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 8,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 9,
+          "prompt": "what motivates you?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "any big plans?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "why?",
+          "reply": "I can cook my catch for food."
+        },
+        {
+          "i": 9,
+          "prompt": "what did you buy last?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "fav color?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "what have you learned?",
+          "reply": "I remember visiting Varrock."
+        },
+        {
+          "i": 9,
+          "prompt": "any setbacks?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "mining lvl?",
+          "reply": "Level 1."
+        }
+      ],
+      "state": "a84b3a88e90d606263a3a01b923bf494c46da98e35f611546ad9c12a039a3faf",
+      "wire": "fb0040d244fc6f9efdc9b725b225cd86428476e1357ab9d7ab8c4e7f3b41d6ff",
+      "stats": {
+        "decisions": 192,
+        "changed": 0,
+        "events": 616,
+        "groups": 0,
+        "invited": 0,
+        "rejected": 0,
+        "answers": 0,
+        "errors": 0,
+        "invalid": 0,
+        "observed": 192
+      }
+    },
+    "C": {
+      "selections": [
+        21,
+        18,
+        10,
+        8,
+        23,
+        6,
+        23,
+        14,
+        13,
+        10,
+        8,
+        7,
+        21,
+        14,
+        23,
+        20,
+        10,
+        14,
+        21,
+        18,
+        21,
+        18,
+        18,
+        1,
+        7,
+        10,
+        14,
+        14,
+        10,
+        19,
+        10,
+        8,
+        9,
+        23,
+        8,
+        10,
+        10,
+        14,
+        23,
+        18,
+        17,
+        10,
+        6,
+        10,
+        13,
+        10,
+        14,
+        10,
+        21,
+        18,
+        10,
+        8,
+        23,
+        19,
+        23,
+        14,
+        13,
+        14,
+        8,
+        7,
+        21,
+        8,
+        23,
+        20,
+        10,
+        14,
+        21,
+        18,
+        16,
+        18,
+        18,
+        1,
+        7,
+        10,
+        14,
+        14,
+        10,
+        19,
+        10,
+        11,
+        10,
+        23,
+        8,
+        10,
+        10,
+        10,
+        23,
+        18,
+        14,
+        10,
+        6,
+        10,
+        13,
+        10,
+        14,
+        10,
+        21,
+        18,
+        10,
+        8,
+        23,
+        19,
+        23,
+        14,
+        13,
+        14,
+        8,
+        7,
+        21,
+        8,
+        23,
+        20,
+        10,
+        14,
+        21,
+        18,
+        16,
+        18,
+        18,
+        14,
+        7,
+        10,
+        14,
+        14,
+        10,
+        19,
+        10,
+        11,
+        9,
+        23,
+        8,
+        10,
+        10,
+        10,
+        23,
+        18,
+        14,
+        10,
+        6,
+        10,
+        13,
+        10,
+        14,
+        10,
+        21,
+        18,
+        10,
+        8,
+        23,
+        19,
+        23,
+        14,
+        13,
+        14,
+        8,
+        7,
+        21,
+        8,
+        23,
+        20,
+        10,
+        14,
+        15,
+        18,
+        16,
+        18,
+        18,
+        14,
+        7,
+        10,
+        14,
+        14,
+        10,
+        19,
+        10,
+        11,
+        9,
+        23,
+        8,
+        10,
+        10,
+        10,
+        23,
+        0,
+        14,
+        10,
+        6,
+        10,
+        13,
+        10,
+        14,
+        10
+      ],
+      "transcripts": [
+        {
+          "i": 0,
+          "prompt": "what motivates you?",
+          "reply": "Probably exploring."
+        },
+        {
+          "i": 0,
+          "prompt": "any big plans?",
+          "reply": "Aiming for 8 magic."
+        },
+        {
+          "i": 0,
+          "prompt": "why?",
+          "reply": "Want to get that skill up."
+        },
+        {
+          "i": 0,
+          "prompt": "what did you buy last?",
+          "reply": "Nothing i remember."
+        },
+        {
+          "i": 0,
+          "prompt": "fav color?",
+          "reply": "Gold for me."
+        },
+        {
+          "i": 0,
+          "prompt": "what have you learned?",
+          "reply": "Still figuring it out."
+        },
+        {
+          "i": 0,
+          "prompt": "any setbacks?",
+          "reply": "Cant think of one."
+        },
+        {
+          "i": 0,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 0,
+          "prompt": "mining lvl?",
+          "reply": "i'm at 1"
+        },
+        {
+          "i": 1,
+          "prompt": "what motivates you?",
+          "reply": "Probably competing"
+        },
+        {
+          "i": 1,
+          "prompt": "any big plans?",
+          "reply": "Aiming for 7 slayer"
+        },
+        {
+          "i": 1,
+          "prompt": "why?",
+          "reply": "Working on my levels"
+        },
+        {
+          "i": 1,
+          "prompt": "what did you buy last?",
+          "reply": "Cant remember right now"
+        },
+        {
+          "i": 1,
+          "prompt": "fav color?",
+          "reply": "White for me"
+        },
+        {
+          "i": 1,
+          "prompt": "what have you learned?",
+          "reply": "Still figuring it out"
+        },
+        {
+          "i": 1,
+          "prompt": "any setbacks?",
+          "reply": "Cant think of one"
+        },
+        {
+          "i": 1,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 1,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 2,
+          "prompt": "what motivates you?",
+          "reply": "mostly skilling"
+        },
+        {
+          "i": 2,
+          "prompt": "any big plans?",
+          "reply": "working towards 4 fishing"
+        },
+        {
+          "i": 2,
+          "prompt": "why?",
+          "reply": "want to get that skill up"
+        },
+        {
+          "i": 2,
+          "prompt": "what did you buy last?",
+          "reply": "cant remember right now"
+        },
+        {
+          "i": 2,
+          "prompt": "fav color?",
+          "reply": "blue for me"
+        },
+        {
+          "i": 2,
+          "prompt": "what have you learned?",
+          "reply": "too soon to say"
+        },
+        {
+          "i": 2,
+          "prompt": "any setbacks?",
+          "reply": "cant think of one"
+        },
+        {
+          "i": 2,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 2,
+          "prompt": "mining lvl?",
+          "reply": "1 mining."
+        },
+        {
+          "i": 3,
+          "prompt": "what motivates you?",
+          "reply": "mostly making gp"
+        },
+        {
+          "i": 3,
+          "prompt": "any big plans?",
+          "reply": "hoping for some savings"
+        },
+        {
+          "i": 3,
+          "prompt": "why?",
+          "reply": "want some gp to spare"
+        },
+        {
+          "i": 3,
+          "prompt": "what did you buy last?",
+          "reply": "nothing i remember"
+        },
+        {
+          "i": 3,
+          "prompt": "fav color?",
+          "reply": "gold for me"
+        },
+        {
+          "i": 3,
+          "prompt": "what have you learned?",
+          "reply": "too soon to say"
+        },
+        {
+          "i": 3,
+          "prompt": "any setbacks?",
+          "reply": "cant think of one"
+        },
+        {
+          "i": 3,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 3,
+          "prompt": "mining lvl?",
+          "reply": "1 mining"
+        },
+        {
+          "i": 4,
+          "prompt": "what motivates you?",
+          "reply": "into minigames atm"
+        },
+        {
+          "i": 4,
+          "prompt": "any big plans?",
+          "reply": "hoping for a minigame round"
+        },
+        {
+          "i": 4,
+          "prompt": "why?",
+          "reply": "i like having a team"
+        },
+        {
+          "i": 4,
+          "prompt": "what did you buy last?",
+          "reply": "nothing i remember"
+        },
+        {
+          "i": 4,
+          "prompt": "fav color?",
+          "reply": "i like black"
+        },
+        {
+          "i": 4,
+          "prompt": "what have you learned?",
+          "reply": "too soon to say"
+        },
+        {
+          "i": 4,
+          "prompt": "any setbacks?",
+          "reply": "cant think of one"
+        },
+        {
+          "i": 4,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 4,
+          "prompt": "mining lvl?",
+          "reply": "I'm at 1"
+        },
+        {
+          "i": 5,
+          "prompt": "what motivates you?",
+          "reply": "probably meeting people"
+        },
+        {
+          "i": 5,
+          "prompt": "any big plans?",
+          "reply": "aiming for more time with people"
+        },
+        {
+          "i": 5,
+          "prompt": "why?",
+          "reply": "better than training alone"
+        },
+        {
+          "i": 5,
+          "prompt": "what did you buy last?",
+          "reply": "cant remember right now"
+        },
+        {
+          "i": 5,
+          "prompt": "fav color?",
+          "reply": "i like black"
+        },
+        {
+          "i": 5,
+          "prompt": "what have you learned?",
+          "reply": "still figuring it out"
+        },
+        {
+          "i": 5,
+          "prompt": "any setbacks?",
+          "reply": "nothing i can recall"
+        },
+        {
+          "i": 5,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 5,
+          "prompt": "mining lvl?",
+          "reply": "1."
+        },
+        {
+          "i": 6,
+          "prompt": "what motivates you?",
+          "reply": "Into minigames atm."
+        },
+        {
+          "i": 6,
+          "prompt": "any big plans?",
+          "reply": "Working towards a minigame round."
+        },
+        {
+          "i": 6,
+          "prompt": "why?",
+          "reply": "I like having a team."
+        },
+        {
+          "i": 6,
+          "prompt": "what did you buy last?",
+          "reply": "Nothing i remember."
+        },
+        {
+          "i": 6,
+          "prompt": "fav color?",
+          "reply": "I like black."
+        },
+        {
+          "i": 6,
+          "prompt": "what have you learned?",
+          "reply": "Still figuring it out."
+        },
+        {
+          "i": 6,
+          "prompt": "any setbacks?",
+          "reply": "Nothing i can recall."
+        },
+        {
+          "i": 6,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 6,
+          "prompt": "mining lvl?",
+          "reply": "I'm at 1."
+        },
+        {
+          "i": 7,
+          "prompt": "what motivates you?",
+          "reply": "I like finishing things."
+        },
+        {
+          "i": 7,
+          "prompt": "any big plans?",
+          "reply": "Aiming for 3 runecrafting."
+        },
+        {
+          "i": 7,
+          "prompt": "why?",
+          "reply": "Want to get that skill up."
+        },
+        {
+          "i": 7,
+          "prompt": "what did you buy last?",
+          "reply": "Nothing i remember."
+        },
+        {
+          "i": 7,
+          "prompt": "fav color?",
+          "reply": "Red for me."
+        },
+        {
+          "i": 7,
+          "prompt": "what have you learned?",
+          "reply": "Too soon to say."
+        },
+        {
+          "i": 7,
+          "prompt": "any setbacks?",
+          "reply": "Cant think of one."
+        },
+        {
+          "i": 7,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 7,
+          "prompt": "mining lvl?",
+          "reply": "1 mining."
+        },
+        {
+          "i": 8,
+          "prompt": "what motivates you?",
+          "reply": "Probably pvp."
+        },
+        {
+          "i": 8,
+          "prompt": "any big plans?",
+          "reply": "Aiming for a change of gear."
+        },
+        {
+          "i": 8,
+          "prompt": "why?",
+          "reply": "I like changing my setup."
+        },
+        {
+          "i": 8,
+          "prompt": "what did you buy last?",
+          "reply": "Cant remember right now."
+        },
+        {
+          "i": 8,
+          "prompt": "fav color?",
+          "reply": "I like red."
+        },
+        {
+          "i": 8,
+          "prompt": "what have you learned?",
+          "reply": "Too soon to say."
+        },
+        {
+          "i": 8,
+          "prompt": "any setbacks?",
+          "reply": "Cant think of one."
+        },
+        {
+          "i": 8,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 8,
+          "prompt": "mining lvl?",
+          "reply": "Level 1"
+        },
+        {
+          "i": 9,
+          "prompt": "what motivates you?",
+          "reply": "Into collecting stuff atm"
+        },
+        {
+          "i": 9,
+          "prompt": "any big plans?",
+          "reply": "Aiming for a stash of supplies"
+        },
+        {
+          "i": 9,
+          "prompt": "why?",
+          "reply": "Saves a trip later"
+        },
+        {
+          "i": 9,
+          "prompt": "what did you buy last?",
+          "reply": "Cant remember right now"
+        },
+        {
+          "i": 9,
+          "prompt": "fav color?",
+          "reply": "I like green"
+        },
+        {
+          "i": 9,
+          "prompt": "what have you learned?",
+          "reply": "Still figuring it out"
+        },
+        {
+          "i": 9,
+          "prompt": "any setbacks?",
+          "reply": "Nothing i can recall"
+        },
+        {
+          "i": 9,
+          "prompt": "who do you trust?",
+          "reply": ""
+        },
+        {
+          "i": 9,
+          "prompt": "mining lvl?",
+          "reply": "1 mining."
+        }
+      ],
+      "state": "dec770f834a18bfd69615d851aca06298703226d763d833b5a87562d6fc67b19",
+      "wire": "4ad4445a9a62576f01c5992d128bb085658242180e9d75d966e172544241c6cd",
+      "stats": {
+        "decisions": 192,
+        "changed": 159,
+        "events": 217,
+        "groups": 1,
+        "invited": 2,
+        "rejected": 0,
+        "answers": 70,
+        "errors": 0,
+        "invalid": 0,
+        "observed": 0
+      }
+    }
+  },
+  "focus": [],
+  "bytes": 7945,
+  "traces": {
+    "decisions": 1,
+    "changed": 1,
+    "events": 157,
+    "groups": 1,
+    "invited": 4,
+    "rejected": 0,
+    "answers": 12,
+    "errors": 0,
+    "invalid": 2,
+    "observed": 0
+  }
+}

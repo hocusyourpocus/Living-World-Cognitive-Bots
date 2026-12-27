@@ -1,0 +1,464 @@
+[
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 500,
+    "registered": 500,
+    "ticks": 1334,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 96,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 78,
+        "delivered": 13
+      },
+      {
+        "ticks": 76,
+        "delivered": 13
+      },
+      {
+        "ticks": 76,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1068,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 6,
+      "p95": 66,
+      "max": 78
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.04309999999986758,
+      "p95": 5.369799999999941,
+      "p99": 20.27559999999994,
+      "max": 509.289
+    },
+    "initMs": 815.3757,
+    "trafficWallMs": 2580.7965,
+    "trafficCpuMs": 1235,
+    "trafficCpuPctOfOneCore": 47.853443694611336,
+    "processWallMs": 3610.0982,
+    "processCpuMs": 1610,
+    "peakHeapMiB": 71,
+    "peakRssMiB": 131.6,
+    "stateBytes": 1367040,
+    "state": "45755bd15b3621a933c1efbe27c2ed08f052ed8b7d51e2c6feb09106fff7f7f2",
+    "transcript": "a742a7c0a1da886fa6d28c24f9cbe635c2a318d7c9d665569aa28906b86f8144"
+  },
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 750,
+    "registered": 750,
+    "ticks": 1338,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 98,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 80,
+        "delivered": 13
+      },
+      {
+        "ticks": 76,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1072,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 8,
+      "p95": 68,
+      "max": 80
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.04189999999925931,
+      "p95": 5.365799999999581,
+      "p99": 8.540100000000166,
+      "max": 32.957800000000134
+    },
+    "initMs": 183.01010000000042,
+    "trafficWallMs": 1363.3498,
+    "trafficCpuMs": 1266,
+    "trafficCpuPctOfOneCore": 92.85951411736005,
+    "processWallMs": 1631.2439000000004,
+    "processCpuMs": 1500,
+    "peakHeapMiB": 65.7,
+    "peakRssMiB": 150.8,
+    "stateBytes": 1646447,
+    "state": "3b0a5222ce6b12252cc9ff08cc1589eaba096fe6a62c2be30aab77f6c070f78a",
+    "transcript": "a60e30eab913ac59f992ef8eeff4fdc5c63e895ce9906e5860ab2c72e0bd1f3c"
+  },
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 1000,
+    "registered": 1000,
+    "ticks": 1336,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 95,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 78,
+        "delivered": 13
+      },
+      {
+        "ticks": 76,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1072,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 6,
+      "p95": 66,
+      "max": 78
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.04249999999956344,
+      "p95": 7.0604999999995925,
+      "p99": 10.189300000000003,
+      "max": 27.735200000000077
+    },
+    "initMs": 177.58200000000033,
+    "trafficWallMs": 1604.1893,
+    "trafficCpuMs": 1453,
+    "trafficCpuPctOfOneCore": 90.57534544084042,
+    "processWallMs": 1830.9129000000003,
+    "processCpuMs": 1671,
+    "peakHeapMiB": 87.3,
+    "peakRssMiB": 208.3,
+    "stateBytes": 1925093,
+    "state": "b45b9d60d2a95723cc6fbeea8d18f2951dcf42b2f5fc9100489d3e2e7b749478",
+    "transcript": "ac4c3f00c8b46e46a7b30d3acd7788d512a513e74ae0d70bee8f9c01d9a18ecf"
+  },
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 1250,
+    "registered": 1250,
+    "ticks": 1336,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 95,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 78,
+        "delivered": 13
+      },
+      {
+        "ticks": 76,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1072,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 8,
+      "p95": 66,
+      "max": 78
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.04219999999986612,
+      "p95": 8.813099999999395,
+      "p99": 17.24489999999969,
+      "max": 96.40729999999894
+    },
+    "initMs": 206.8789999999999,
+    "trafficWallMs": 2133.6911,
+    "trafficCpuMs": 1969,
+    "trafficCpuPctOfOneCore": 92.28139912098804,
+    "processWallMs": 2412.2588000000005,
+    "processCpuMs": 2171,
+    "peakHeapMiB": 87.8,
+    "peakRssMiB": 213.3,
+    "stateBytes": 2199909,
+    "state": "cdeacdd69aa220dc160d29d80feb595c413cf2404b89be8924fbcbbbcc994870",
+    "transcript": "b2d594dbaa5c779d16dad5328e4bbd80c24253ef3a59c78b12e7db5b91b49061"
+  },
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 1500,
+    "registered": 1500,
+    "ticks": 1336,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 98,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 76,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1072,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 6,
+      "p95": 66,
+      "max": 78
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.04130000000077416,
+      "p95": 11.36200000000099,
+      "p99": 38.33530000000064,
+      "max": 210.23890000000029
+    },
+    "initMs": 476.91569999999956,
+    "trafficWallMs": 3232.5102000000006,
+    "trafficCpuMs": 1797,
+    "trafficCpuPctOfOneCore": 55.59147191554104,
+    "processWallMs": 3825.523800000001,
+    "processCpuMs": 2016,
+    "peakHeapMiB": 88,
+    "peakRssMiB": 216.6,
+    "stateBytes": 2472633,
+    "state": "0cd76afc44dd69eeb1913bdab0333dce4d1c2f5550923e3a6119544a9efa0ea3",
+    "transcript": "24991f5bb66401c04bb5f49f2d71a0b61fbacc5746877cd0ab476aeee28130d7"
+  },
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 1800,
+    "registered": 1800,
+    "ticks": 1336,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 92,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 76,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1072,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 8,
+      "p95": 66,
+      "max": 78
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.041199999999662396,
+      "p95": 12.76299999999901,
+      "p99": 22.8687000000009,
+      "max": 118.81540000000132
+    },
+    "initMs": 542.0524000000005,
+    "trafficWallMs": 2672.8756999999987,
+    "trafficCpuMs": 2172,
+    "trafficCpuPctOfOneCore": 81.26079338444362,
+    "processWallMs": 3416.441200000001,
+    "processCpuMs": 2439,
+    "peakHeapMiB": 88.2,
+    "peakRssMiB": 218.8,
+    "stateBytes": 2799787,
+    "state": "35d9c1f6a4c63b202d51d13544b1390b8a9c809ca29683461e27f3f38a8f705e",
+    "transcript": "475680ac8835b511ba040ffbf1ba4f4bccc6f0fe31c7211b0292120b47763c90"
+  },
+  {
+    "mode": "C",
+    "personal": false,
+    "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+    "n": 2000,
+    "registered": 2000,
+    "ticks": 1338,
+    "offered": 144,
+    "ordinary": 72,
+    "answered": 111,
+    "uniqueLines": 98,
+    "byPlayer": {
+      "Clove": 18,
+      "Holly": 15,
+      "Dill": 15,
+      "Rose": 15,
+      "Elm": 12,
+      "Pip": 12,
+      "Rowan": 12,
+      "Wren": 12
+    },
+    "unanswered": 33,
+    "expired": 0,
+    "overflow": 33,
+    "peakPending": 13,
+    "drain": [
+      {
+        "ticks": 80,
+        "delivered": 13
+      },
+      {
+        "ticks": 78,
+        "delivered": 13
+      },
+      {
+        "ticks": 76,
+        "delivered": 13
+      }
+    ],
+    "backlogEnd": 0,
+    "errors": 0,
+    "meetings": 1072,
+    "hostSocialExchanges": 0,
+    "virtualResponseTicks": {
+      "p50": 6,
+      "p95": 68,
+      "max": 80
+    },
+    "acceleratedMsPerTick": {
+      "p50": 0.03749999999854481,
+      "p95": 14.630400000001828,
+      "p99": 26.980099999997037,
+      "max": 82.83410000000003
+    },
+    "initMs": 238.15639999999985,
+    "trafficWallMs": 2804.9933999999994,
+    "trafficCpuMs": 2016,
+    "trafficCpuPctOfOneCore": 71.87182686419156,
+    "processWallMs": 3202.7294,
+    "processCpuMs": 2234,
+    "peakHeapMiB": 99.2,
+    "peakRssMiB": 220.1,
+    "stateBytes": 3019075,
+    "state": "94e9f9f3d45079a119b26c710f6d3d7ee5dcad59f9116b4ad9e62adf0ec9385e",
+    "transcript": "4746334bb8be051b545ed2ccbf4cdf2e22bdbba7174cfa6cae5072e4d7f961f6"
+  }
+]

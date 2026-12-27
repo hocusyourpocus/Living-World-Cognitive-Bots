@@ -1,0 +1,54 @@
+[
+  {
+    "family": "harbor purchase cancellation",
+    "turns": [
+      "anyone selling lobs?",
+      "100",
+      "raw btw",
+      "nvm got some"
+    ]
+  },
+  {
+    "family": "skill subject contrast",
+    "turns": [
+      "what am i training?",
+      "what are you training?"
+    ]
+  },
+  {
+    "family": "skill correction",
+    "turns": [
+      "fishing lvl?",
+      "no i meant your cooking lvl",
+      "and fishing?"
+    ]
+  },
+  {
+    "family": "offer absence",
+    "turns": [
+      "how much?"
+    ]
+  },
+  {
+    "family": "duplicate channel",
+    "turns": [
+      "hey",
+      "lvl?"
+    ]
+  },
+  {
+    "family": "deferred captain",
+    "turns": [
+      "wanna cw?"
+    ]
+  },
+  {
+    "family": "direct skill intention",
+    "turns": [
+      "fishing lvl?",
+      "going for 99?",
+      "why 76?",
+      "how long?"
+    ]
+  }
+]

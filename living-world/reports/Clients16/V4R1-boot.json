@@ -1,0 +1,23 @@
+{
+  "server": "3973F8E59BCC735E3169320CF8A82144FE70D2559D930FA98FB4529F7F618233",
+  "client": "1CE4554A0E33EEFB0CC722F02CE96DB73915FCC52A0B3186B664BE1A7B10EF5B",
+  "pair": [
+    "PASS 3 F6 integration checks with legacy server",
+    "PASS 10 F6 integration checks with enabled server"
+  ],
+  "boots": [
+    {
+      "phase": "default",
+      "seconds": 205.281,
+      "result": "BOOT_PASS default 42 classic",
+      "integrity": "ok"
+    },
+    {
+      "phase": "off",
+      "seconds": 125.687,
+      "result": "BOOT_PASS off 44 classic",
+      "integrity": "ok"
+    }
+  ],
+  "trial": "357AA2ACD89A5FA3AB906D843E39A639EDBF5E89697BD7B2ABDD6FBB573BF5FB"
+}

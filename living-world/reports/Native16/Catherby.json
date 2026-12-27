@@ -1,0 +1,832 @@
+{
+  "mode": "C",
+  "ok": true,
+  "elapsed": 246.88,
+  "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+  "checks": [
+    "expected conversation engine",
+    "non-artificial synthetic session",
+    "four raw lobster fixture",
+    "active co-located residents",
+    "at most one native line for what is your goal?",
+    "delayed and bounded what is your goal?",
+    "longest full name matched what is your goal?",
+    "goal matches registered resident target",
+    "at most one native line for why?",
+    "delayed and bounded why?",
+    "longest full name matched why?",
+    "at most one native line for how close are you?",
+    "delayed and bounded how close are you?",
+    "longest full name matched how close are you?",
+    "native Prayer action consumed a bone and earned XP",
+    "at most one native line for what are you training?",
+    "delayed and bounded what are you training?",
+    "longest full name matched what are you training?",
+    "at most one native line for prayer lvl?",
+    "delayed and bounded prayer lvl?",
+    "longest full name matched prayer lvl?",
+    "current skill identified",
+    "skill statement matches native level",
+    "skill named before final punctuation",
+    "at most one native line for anyone selling lobs?",
+    "delayed and bounded anyone selling lobs?",
+    "at most one native line for 100",
+    "delayed and bounded 100",
+    "longest full name matched 100",
+    "at most one native line for raw btw",
+    "delayed and bounded raw btw",
+    "longest full name matched raw btw",
+    "raw correction offers only three spare lobsters",
+    "chat does not grant food or payment",
+    "at most one native line for how much?",
+    "delayed and bounded how much?",
+    "longest full name matched how much?",
+    "no stale quote",
+    "at most one native line for wanna play castle wars?",
+    "delayed and bounded wanna play castle wars?",
+    "longest full name matched wanna play castle wars?",
+    "at most one native line for ready yet?",
+    "delayed and bounded ready yet?",
+    "longest full name matched ready yet?",
+    "at most one native line for cya",
+    "delayed and bounded cya",
+    "longest full name matched cya",
+    "deferred invitation does not imply admission",
+    "wording alone admitted nobody to Castle Wars",
+    "at most one native line for Castle Wars destination only",
+    "delayed and bounded Castle Wars destination only",
+    "longest full name matched Castle Wars destination only",
+    "native waiting roster",
+    "at most one native line for Castle Wars waiting room",
+    "delayed and bounded Castle Wars waiting room",
+    "longest full name matched Castle Wars waiting room",
+    "native active roster",
+    "at most one native line for Castle Wars active roster",
+    "delayed and bounded Castle Wars active roster",
+    "longest full name matched Castle Wars active roster",
+    "no false match during travel",
+    "no false match while queued",
+    "live match identified",
+    "no game membership or tickets granted by chat",
+    "chat never opens or settles a trade",
+    "at most one native line for clan-prefixed input",
+    "no delivery clan-prefixed input",
+    "at most one native line for command input",
+    "no delivery command input",
+    "at most one native line for artificial echo",
+    "no delivery artificial echo",
+    "at most one native line for chat muted before delivery",
+    "no delivery chat muted before delivery",
+    "at most one native line for player logout",
+    "no delivery player logout",
+    "at most one native line for listener left range",
+    "no delivery listener left range",
+    "at most one native line for speaker no longer alive",
+    "no delivery speaker no longer alive",
+    "at most one native line for renamed speaker",
+    "no delivery renamed speaker",
+    "drained transient queues",
+    "no host chat integration errors",
+    "voice profile linked to resident",
+    "expected decision owner",
+    "legal native choice 0",
+    "only enabled owner saves 0",
+    "legal native choice 1",
+    "only enabled owner saves 1",
+    "legal native choice 2",
+    "only enabled owner saves 2",
+    "legal native choice 3",
+    "only enabled owner saves 3",
+    "legal native choice 4",
+    "only enabled owner saves 4",
+    "legal native choice 5",
+    "only enabled owner saves 5",
+    "legal native choice 6",
+    "only enabled owner saves 6",
+    "legal native choice 7",
+    "only enabled owner saves 7",
+    "legal native choice 8",
+    "only enabled owner saves 8",
+    "legal native choice 9",
+    "only enabled owner saves 9",
+    "legal native choice 10",
+    "only enabled owner saves 10",
+    "legal native choice 11",
+    "only enabled owner saves 11",
+    "distinct resident decisions",
+    "at most one native line for what motivates you?",
+    "delayed and bounded what motivates you?",
+    "longest full name matched what motivates you?",
+    "at most one native line for why?",
+    "delayed and bounded why?",
+    "longest full name matched why?",
+    "at most one native line for fav color?",
+    "delayed and bounded fav color?",
+    "longest full name matched fav color?",
+    "at most one native line for any setbacks?",
+    "delayed and bounded any setbacks?",
+    "longest full name matched any setbacks?",
+    "at most one native line for what did you buy last?",
+    "delayed and bounded what did you buy last?",
+    "longest full name matched what did you buy last?",
+    "native motive and voice",
+    "at most one native line for any setbacks?",
+    "delayed and bounded any setbacks?",
+    "longest full name matched any setbacks?",
+    "verified blocked training recall",
+    "at most one native line for why?",
+    "delayed and bounded why?",
+    "longest full name matched why?",
+    "at most one native line for who do you trust?",
+    "no delivery who do you trust?",
+    "no adapter faults",
+    "at most one native line for player muted after enqueue",
+    "no delivery player muted after enqueue",
+    "at most one native line for bot muted after enqueue",
+    "no delivery bot muted after enqueue",
+    "at most one native line for withdraw before reply",
+    "no delivery withdraw before reply",
+    "at most one native line for withdraw using a full sentence",
+    "no delivery withdraw using a full sentence",
+    "duplicate suppression with one authoritative line",
+    "same name different actor",
+    "at most one native line for previously targeted name reused",
+    "no delivery previously targeted name reused",
+    "post-mute and cancellation queue fully drained",
+    "fishing ready 0 0",
+    "lobster landed 0 0",
+    "fishing ready 0 1",
+    "lobster landed 0 1",
+    "fishing ready 0 2",
+    "lobster landed 0 2",
+    "fishing ready 0 3",
+    "lobster landed 0 3",
+    "fishing ready 0 4",
+    "lobster landed 0 4",
+    "fishing ready 0 5",
+    "lobster landed 0 5",
+    "fishing ready 0 6",
+    "lobster landed 0 6",
+    "fishing ready 0 7",
+    "lobster landed 0 7",
+    "native fishing XP 0",
+    "controlled ambition 11",
+    "distinct eligible proposal 0 bank-sell",
+    "proposal alone has no effect 0",
+    "fishing ready 1 0",
+    "lobster landed 1 0",
+    "fishing ready 1 1",
+    "lobster landed 1 1",
+    "fishing ready 1 2",
+    "lobster landed 1 2",
+    "fishing ready 1 3",
+    "lobster landed 1 3",
+    "fishing ready 1 4",
+    "lobster landed 1 4",
+    "fishing ready 1 5",
+    "lobster landed 1 5",
+    "fishing ready 1 6",
+    "lobster landed 1 6",
+    "fishing ready 1 7",
+    "lobster landed 1 7",
+    "native fishing XP 1",
+    "controlled ambition 1",
+    "distinct eligible proposal 1 range",
+    "proposal alone has no effect 1",
+    "fishing ready 2 0",
+    "lobster landed 2 0",
+    "fishing ready 2 1",
+    "lobster landed 2 1",
+    "fishing ready 2 2",
+    "lobster landed 2 2",
+    "fishing ready 2 3",
+    "lobster landed 2 3",
+    "fishing ready 2 4",
+    "lobster landed 2 4",
+    "fishing ready 2 5",
+    "lobster landed 2 5",
+    "fishing ready 2 6",
+    "lobster landed 2 6",
+    "fishing ready 2 7",
+    "lobster landed 2 7",
+    "native fishing XP 2",
+    "controlled ambition 3",
+    "distinct eligible proposal 2 castle-wars",
+    "proposal alone has no effect 2",
+    "at most one native line for Kit, wanna play castle wars?",
+    "delayed and bounded Kit, wanna play castle wars?",
+    "verified reply Kit wanna play castle wars?",
+    "at most one native line for Mira, wanna play castle wars?",
+    "delayed and bounded Mira, wanna play castle wars?",
+    "verified reply Mira wanna play castle wars?",
+    "Catherby bank present",
+    "adjacent to Catherby bank",
+    "approved route drives native bank visit",
+    "native banking conserved catches",
+    "failed sale preserved source",
+    "native catch settlement",
+    "paid native net purchase",
+    "confirmed native purchase and sale retained",
+    "at most one native line for Kit, what did you sell?",
+    "delayed and bounded Kit, what did you sell?",
+    "verified reply Kit what did you sell?",
+    "at most one native line for Kit, still got it?",
+    "delayed and bounded Kit, still got it?",
+    "verified reply Kit still got it?",
+    "at most one native line for Kit, what did you buy last?",
+    "delayed and bounded Kit, what did you buy last?",
+    "verified reply Kit what did you buy last?",
+    "native range permitted",
+    "Cooking start settles exactly one, interrupt preserves seven",
+    "range resumption 0",
+    "native cooking retained all inputs and outputs",
+    "autonomous native Fishing circle founded",
+    "real circle contains accepted attendees",
+    "no orphan after cancellation",
+    "off-shift leader cannot organize a queue",
+    "scheduled in-session CW candidates",
+    "native CW invitations grant no participation",
+    "no implied queue admission",
+    "Castle Wars portal on map, not nearby bank chest",
+    "Castle Wars enabled on disposable boot",
+    "pre-portal actor is still active",
+    "permitted CW setup",
+    "native autonomous portal route invoked the registered handler",
+    "registered via native Castle Wars waiting-room handler",
+    "no tickets minted by queue",
+    "cancelled queue released actor",
+    "Catherby owner clean",
+    "all scenario branches []"
+  ],
+  "dialogue": [
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "what is your goal?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Aiming for 7 prayer.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, why?",
+      "caseName": "why?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "could use some prayer xp",
+          "afterTicks": 4
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, how close are you?",
+      "caseName": "how close are you?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "1 prayer now, still need 6 levels",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "what are you training?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Just prayer right now.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, prayer lvl?",
+      "caseName": "prayer lvl?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "i'm at 1",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "anyone selling lobs?",
+      "caseName": "anyone selling lobs?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "How many do you need?",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, 100",
+      "caseName": "100",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Did you want raw or cooked?",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, raw btw",
+      "caseName": "raw btw",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "3 raw lobs",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, how much?",
+      "caseName": "how much?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "nothing priced yet",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, wanna play castle wars?",
+      "caseName": "wanna play castle wars?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "maybe in a bit.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, ready yet?",
+      "caseName": "ready yet?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "give me a sec.",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, cya",
+      "caseName": "cya",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Take care",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "Castle Wars destination only",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "planning on Castle Wars",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "Castle Wars waiting room",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "waiting for Castle Wars",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "Castle Wars active roster",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "playing Castle Wars",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "/Lab Trader, hey",
+      "caseName": "clan-prefixed input",
+      "output": []
+    },
+    {
+      "input": "::labcheck",
+      "caseName": "command input",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "artificial echo",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "chat muted before delivery",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "player logout",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "listener left range",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "speaker no longer alive",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "renamed speaker",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what motivates you?",
+      "caseName": "what motivates you?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Into meeting people atm",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, why?",
+      "caseName": "why?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Just enjoy meeting people",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, fav color?",
+      "caseName": "fav color?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "I like black",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, any setbacks?",
+      "caseName": "any setbacks?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Nothing i can recall",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what did you buy last?",
+      "caseName": "what did you buy last?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Cant remember right now",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, any setbacks?",
+      "caseName": "any setbacks?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Fishing gave me trouble",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, why?",
+      "caseName": "why?",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Didnt work out that time",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, who do you trust?",
+      "caseName": "who do you trust?",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "player muted after enqueue",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "bot muted after enqueue",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "withdraw before reply",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "withdraw using a full sentence",
+      "output": []
+    },
+    {
+      "input": "Lab Trader, what are you training?",
+      "caseName": "ten duplicate inputs",
+      "output": [
+        {
+          "speaker": "lab trader",
+          "text": "Working on prayer",
+          "afterTicks": 8
+        }
+      ]
+    },
+    {
+      "input": "Lab Trader, what is your goal?",
+      "caseName": "previously targeted name reused",
+      "output": []
+    },
+    {
+      "input": "Kit, wanna play castle wars?",
+      "caseName": "Kit, wanna play castle wars?",
+      "output": [
+        {
+          "speaker": "kit",
+          "text": "thinking of banking these fish",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Mira, wanna play castle wars?",
+      "caseName": "Mira, wanna play castle wars?",
+      "output": [
+        {
+          "speaker": "mira",
+          "text": "Might cook my fish first.",
+          "afterTicks": 4
+        }
+      ]
+    },
+    {
+      "input": "Kit, what did you sell?",
+      "caseName": "Kit, what did you sell?",
+      "output": [
+        {
+          "speaker": "kit",
+          "text": "sold raw lobster",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Kit, still got it?",
+      "caseName": "Kit, still got it?",
+      "output": [
+        {
+          "speaker": "kit",
+          "text": "dont have one now",
+          "afterTicks": 6
+        }
+      ]
+    },
+    {
+      "input": "Kit, what did you buy last?",
+      "caseName": "Kit, what did you buy last?",
+      "output": [
+        {
+          "speaker": "kit",
+          "text": "bought small fishing net",
+          "afterTicks": 6
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Kit",
+      "earned": 720,
+      "raw": 8,
+      "cash": 18000,
+      "choice": "bank-sell",
+      "held": 1
+    },
+    {
+      "name": "Mira",
+      "earned": 720,
+      "raw": 8,
+      "cash": 18000,
+      "choice": "range",
+      "held": 1
+    },
+    {
+      "name": "Rowan",
+      "earned": 720,
+      "raw": 8,
+      "cash": 18000,
+      "choice": "castle-wars",
+      "held": 1
+    },
+    {
+      "speaker": "Kit",
+      "asked": "wanna play castle wars?",
+      "reply": "thinking of banking these fish"
+    },
+    {
+      "speaker": "Mira",
+      "asked": "wanna play castle wars?",
+      "reply": "Might cook my fish first."
+    },
+    {
+      "plan": "bank-sell",
+      "at": 1,
+      "path": false,
+      "pulse": false,
+      "bankReady": false
+    },
+    {
+      "banked": 8,
+      "sold": 8,
+      "spent": 0,
+      "received": 1408,
+      "balance": 19408,
+      "remaining": 0
+    },
+    {
+      "paid": 3,
+      "item": 303,
+      "balance": 19405
+    },
+    {
+      "speaker": "Kit",
+      "asked": "what did you sell?",
+      "reply": "sold raw lobster"
+    },
+    {
+      "speaker": "Kit",
+      "asked": "still got it?",
+      "reply": "dont have one now"
+    },
+    {
+      "speaker": "Kit",
+      "asked": "what did you buy last?",
+      "reply": "bought small fishing net"
+    },
+    {
+      "cookingXP": 240,
+      "raw": 6,
+      "burnt": 0,
+      "cooked": 2
+    },
+    {
+      "made": true,
+      "eligible": 11,
+      "stats": {
+        "decisions": 12,
+        "changed": 7,
+        "events": 61,
+        "groups": 1,
+        "invited": 5,
+        "rejected": 0,
+        "answers": 12,
+        "errors": 0,
+        "invalid": 0,
+        "observed": 0
+      }
+    },
+    {
+      "at": "[2441, 3090, 0]",
+      "hp": 10,
+      "combat": 3,
+      "depart": true,
+      "eligible": true,
+      "fight": true,
+      "online": false,
+      "ready": true
+    },
+    {
+      "suitable": 20,
+      "at": 129600
+    },
+    {
+      "cw": true,
+      "invited": 9,
+      "unified": true,
+      "available": 20,
+      "stats": {
+        "decisions": 12,
+        "changed": 7,
+        "events": 70,
+        "groups": 2,
+        "invited": 14,
+        "rejected": 0,
+        "answers": 12,
+        "errors": 0,
+        "invalid": 0,
+        "observed": 0
+      }
+    },
+    {
+      "gate": 4387,
+      "touched": true,
+      "location": "null"
+    },
+    {
+      "cwEnabledOnBoot": true,
+      "handled": true,
+      "targetRoom": "null",
+      "current": "[2379, 9495, 0]"
+    },
+    {
+      "portal": 4387,
+      "directTransition": true,
+      "requestedByPortal": false,
+      "position": "[2379, 9495, 0]",
+      "queue": "wait",
+      "delta": 0
+    },
+    {
+      "afterCancel": null,
+      "place": "[2379, 9495, 0]"
+    }
+  ],
+  "updates": [
+    {
+      "initial": 15,
+      "warmup": 10,
+      "cpuMs": 31.25,
+      "peakMiB": 0,
+      "ms": [],
+      "updatedActors": [],
+      "finalCount": 15,
+      "errors": 0
+    }
+  ],
+  "metrics": [
+    {
+      "decisions": 12,
+      "changed": 7,
+      "events": 52,
+      "groups": 0,
+      "invited": 0,
+      "rejected": 0,
+      "answers": 7,
+      "errors": 0,
+      "invalid": 0,
+      "observed": 0
+    }
+  ],
+  "plans": [
+    [
+      10,
+      10,
+      7,
+      8,
+      14,
+      10,
+      7,
+      10,
+      10,
+      19,
+      7,
+      1
+    ]
+  ]
+}

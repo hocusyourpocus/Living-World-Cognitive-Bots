@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Jade 1005",
+    "skill_id": 0,
+    "skill": "Attack",
+    "start_xp": 0,
+    "end_xp": 2416,
+    "level": 15,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Attack.json",
+    "receipt": "c1200cca3bf7e778e606d73b40886d1e916bf9b2a88b5478acb3ca3eff45e3d1"
+  },
+  {
+    "name": "Jade 1005",
+    "skill_id": 1,
+    "skill": "Defence",
+    "start_xp": 0,
+    "end_xp": 2416,
+    "level": 15,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Defence.json",
+    "receipt": "46de2b81500577f52fb4fda84b7d69e0f526340df0cfd1e574efc4a68dca269f"
+  },
+  {
+    "name": "Jade 1005",
+    "skill_id": 3,
+    "skill": "Hitpoints",
+    "start_xp": 1154,
+    "end_xp": 88331.51000003648,
+    "level": 48,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Hitpoints.json",
+    "receipt": "a36f57973af9008bb22a916db584a81ff1cbb7d272be768bc7c6c6dc83c905e5"
+  },
+  {
+    "name": "Jade 1005",
+    "skill_id": 18,
+    "skill": "Slayer",
+    "start_xp": 0,
+    "end_xp": 102,
+    "level": 2,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Slayer.json",
+    "receipt": "3d02ca01038b6c5b2d4ce08d88feac9ce3cf0ac9ac645691254947ba45d75dd7"
+  },
+  {
+    "name": "Jade 1005",
+    "skill_id": 2,
+    "skill": "Strength",
+    "start_xp": 0,
+    "end_xp": 257356,
+    "level": 59,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Strength.json",
+    "receipt": "946bb06f63207990d1f97d9aea1b5014e2ba767fb647f706b8a7c76cdd0ad757"
+  }
+]

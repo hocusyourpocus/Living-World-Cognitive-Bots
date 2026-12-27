@@ -1,0 +1,99 @@
+FIVE-YEAR ECONOMY AND POPULATION TESTS
+Cognitive Bots 1.6 | Inherited policy simulations
+
+The test read the same scripts used in the integrated server archive.
+It called the resident scheduler policies, goal selection, social memory,
+minigame policy, order settlement and server economy functions. The test
+used simulated time, synthetic profiles and controlled inventory objects.
+It did not run a game server or award XP, levels or real match rewards.
+The figures are scenario outcomes. They cannot predict live server load,
+an individual player's income or the exact speed of a resident's progress.
+
+RESIDENTS AND PROGRESSION
+
+Each run started with 500 resident accounts and used the existing intake
+policy with a target of 50 to maintain 500 non-retired accounts. Sampled
+availability covered the whole pool eight times per day, without enforcing
+a simultaneous login cap. One eligible visit per day triggered a choice
+from a fixed level and item snapshot. The test supplied safety and quest
+access observations and introduced temporary supply problems. It checked
+that blocked choices observed the retry time and that choices varied.
+
+* In 1,825 days, 277 residents retired and 277 new identities entered.
+  1,514 transitions from inactive to active were observed.
+  The last snapshot had 485 active-status records and 15 inactive.
+  Average sampled availability was 55.31. After the first cold-start sample
+  the lowest reading was 35 and the highest was 81.
+* The planner made 588,051 choices. All accounts making at least 100
+  choices selected every skill. 760 of 777 identities selected all 24
+  at least once. The longest run of the same choice was 3.
+  Of 25,516 temporary blocks, 24,697 had a later choice of that skill.
+  523 remained open on non-retired profiles at the final sample.
+  The oldest had waited 35 further choices. A later selection does not
+  establish that the bot earned XP or succeeded at training.
+* Each snapshot reloaded the modeled state through JSON and verified the
+  identity, links, coin and item totals, limits and a byte-equivalent
+  round trip. This does not test a physical disk failure or Java restart.
+  Retired profiles and their balances remained in the simulation.
+  Serialized bytes rose from 1,094,304 to 6,716,543, including
+  profile history and preserved retirees. Peak contacts per resident
+  at the final check were 32. Contact opportunities were scripted.
+
+ACTIVITIES
+
+The test supplied one daily match opportunity, eligible participants,
+queue sizes, active-movement evidence and a controlled bonus wallet.
+Spotlights and admission scores came from the integrated policies.
+The activity fixture exercised all five destinations across 913
+spotlights. It checked the saved objective after each interruption.
+
+* 12,721 entries included 552 simulated interruptions.
+* The fixture accepted 12,169 verified test claims and rejected a
+  replay of each. Account and daily caps held. No in-game rewards were
+  issued. Queue reliability and genuine match outcomes need live checks.
+
+TRADE AND SUPPLY
+
+The main basket included raw shrimp, logs, iron ore, pure essence and
+bones with the host's starting quotes and target stocks. Paired residents
+requested products from the finite exchange and offered modeled surplus.
+Trade opportunities were batched once per day. The existing host price
+function ran 48 times per simulated day. The harness supplied the daily
+available products, consumption, actor inventory and trading time.
+A cash-constrained buyer could switch to modeled gathering. No player
+wallets, wages, loot income or currency injections beyond the ordinary
+500 gp starter balance were included in the primary scenario.
+
+* All 516,608 settlements rejected a duplicate. Item and currency totals
+  reconciled daily. Purchases and sales retained their intended spread.
+* The equal-weight basket index began at 100 and stayed at 100 at each
+  checkpoint. Days 91 to 120 of each year withheld all fresh shrimp.
+  1,687 units of demand went unfilled during those cuts. No modeled
+  need went unmet outside those windows. The normal target stock returned
+  within 3 days after each cut. The test allowed one extra shrimp
+  per replenishment after that supply returned until stock recovered.
+* With no outside buyers, the treasury rose from 3,000,000 gp to
+  5,133,935 gp. Living residents' median cash fell from 10,000 to
+  756 gp and 242 of 500 held less than 500 gp. Retirees kept
+  1,687,388 gp in total. This is a cash concentration risk for a
+  closed market. A stable price index does not imply healthy liquidity.
+* A separate sensitivity run started ten simulated outside buyers with
+  300,000 gp each. They sought about one extra product per 16 resident
+  visits. Their finite budgets spent 2,380,819 gp. The median ended at
+  6,810 gp and 95 residents held less than 500 gp. The two runs
+  isolate how much the results depend on other sources of demand.
+
+PRICE REGRESSION
+
+Under ten paired iron buys and sales each day, an isolated reproduction
+of the earlier supplier observation lowered the 95 gp quote to 67 gp
+in 30 days despite balanced flow. The corrected observation kept it at
+95 gp. The resident seller still received 83 gp. A separate ten-day cut
+reduced iron stock from 140 to 40 and pushed the quote to
+138 gp. After supply returned and stock recovered to 140, the quote
+ended at 138 gp. Stable stock alone did not restore the original price.
+Live demand, replenishment and cash distribution need further observation.
+
+Horizon.csv lists cumulative counts and point-in-time measurements.
+The final three columns belong only to the finite outside buyer scenario.
+The script and economy class digests are in the associated JSON records.

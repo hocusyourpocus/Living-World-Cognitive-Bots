@@ -1,0 +1,375 @@
+{
+  "version": "LW16-register-r1",
+  "results": {
+    "P0.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P0.01"
+    },
+    "P0.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P0.02"
+    },
+    "P0.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P0.03"
+    },
+    "P0.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P0.04"
+    },
+    "P0.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P0.05"
+    },
+    "P0.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P0.06"
+    },
+    "P1.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.01"
+    },
+    "P1.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.02"
+    },
+    "P1.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.03"
+    },
+    "P1.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.04"
+    },
+    "P1.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.05"
+    },
+    "P1.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.06"
+    },
+    "P1.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.07"
+    },
+    "P1.08": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P1.08"
+    },
+    "P2.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.01"
+    },
+    "P2.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.02"
+    },
+    "P2.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.03"
+    },
+    "P2.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.04"
+    },
+    "P2.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.05"
+    },
+    "P2.09": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.09"
+    },
+    "P2.10": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.10"
+    },
+    "P3.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.01"
+    },
+    "P3.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.02"
+    },
+    "P3.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.03"
+    },
+    "P3.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.04"
+    },
+    "P3.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.05"
+    },
+    "P3.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.06"
+    },
+    "P3.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.07"
+    },
+    "P3.08": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P3.08"
+    },
+    "P4.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.01"
+    },
+    "P4.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.02"
+    },
+    "P4.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.03"
+    },
+    "P4.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.04"
+    },
+    "P4.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.05"
+    },
+    "P4.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.06"
+    },
+    "P4.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P4.07"
+    },
+    "P5.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.01"
+    },
+    "P5.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.02"
+    },
+    "P5.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.03"
+    },
+    "P5.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.04"
+    },
+    "P5.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.05"
+    },
+    "P5.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.06"
+    },
+    "P5.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.07"
+    },
+    "P5.08": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.08"
+    },
+    "P5.09": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.09"
+    },
+    "P5.10": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.10"
+    },
+    "P5.11": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.11"
+    },
+    "P5.12": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P5.12"
+    },
+    "P2.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.06"
+    },
+    "P2.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.07"
+    },
+    "P2.08": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P2.08"
+    },
+    "P6.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.01"
+    },
+    "P6.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.02"
+    },
+    "P6.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.03"
+    },
+    "P6.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.04"
+    },
+    "P6.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.05"
+    },
+    "P6.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.06"
+    },
+    "P6.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.07"
+    },
+    "P6.08": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P6.08"
+    },
+    "GP.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → GP.01"
+    },
+    "GP.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → GP.02"
+    },
+    "GP.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → GP.03"
+    },
+    "GP.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → GP.04"
+    },
+    "GP.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → GP.05"
+    },
+    "GP.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → GP.06"
+    },
+    "P7.02": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.02"
+    },
+    "P7.03": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.03"
+    },
+    "P7.04": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.04"
+    },
+    "P7.06": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.06"
+    },
+    "P7.07": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.07"
+    },
+    "P7.01": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.01"
+    },
+    "P7.05": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.05"
+    },
+    "P7.09": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.09"
+    },
+    "P7.08": {
+      "state": "Passed",
+      "build": "e9da04d7e7234b52",
+      "note": "evidence/results.json → checks → P7.08"
+    }
+  }
+}

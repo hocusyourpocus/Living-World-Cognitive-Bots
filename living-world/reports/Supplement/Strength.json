@@ -1,0 +1,360 @@
+{
+  "id": 5,
+  "name": "Jade 1005",
+  "start": {
+    "i": 5,
+    "l": [
+      1,
+      1,
+      1,
+      10,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "xp": [
+      0,
+      0,
+      0,
+      1154,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      174,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      276
+    ],
+    "cash": 500,
+    "inv": [],
+    "eq": [],
+    "loc": "[3182, 3438, 0]",
+    "rate": 1
+  },
+  "now": {
+    "i": 5,
+    "l": [
+      15,
+      15,
+      59,
+      48,
+      1,
+      1,
+      1,
+      53,
+      1,
+      1,
+      52,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "xp": [
+      2416,
+      2416,
+      257356,
+      88331.51000003648,
+      0,
+      0,
+      0,
+      141900,
+      0,
+      0,
+      133890,
+      0,
+      0,
+      0,
+      0,
+      174,
+      0,
+      0,
+      102,
+      0,
+      0,
+      0,
+      0,
+      276
+    ],
+    "cash": 466,
+    "inv": [
+      [
+        0,
+        301,
+        1
+      ],
+      [
+        1,
+        303,
+        1
+      ],
+      [
+        2,
+        311,
+        1
+      ],
+      [
+        17,
+        379,
+        1
+      ],
+      [
+        18,
+        379,
+        1
+      ],
+      [
+        19,
+        379,
+        1
+      ],
+      [
+        20,
+        379,
+        1
+      ],
+      [
+        21,
+        379,
+        1
+      ],
+      [
+        22,
+        379,
+        1
+      ]
+    ],
+    "eq": [
+      [
+        3,
+        1277,
+        1
+      ]
+    ],
+    "loc": "[3234, 3296, 0]",
+    "rate": 1
+  },
+  "spentCoins": 0,
+  "earned": 0,
+  "spent": 34,
+  "fish": {
+    "caught": 3000,
+    "cooked": 2546,
+    "burnt": 454,
+    "kept": 0,
+    "tries": 11856,
+    "ms": 5198
+  },
+  "ledger": {
+    "sold": 4,
+    "bought": 0,
+    "paid": 0,
+    "received": 34,
+    "gear": 0,
+    "merchant": 0,
+    "loads": 0,
+    "events": [],
+    "fallback": 4
+  },
+  "bank": [
+    [
+      0,
+      315,
+      1234
+    ],
+    [
+      1,
+      7954,
+      93
+    ],
+    [
+      2,
+      319,
+      584
+    ],
+    [
+      3,
+      323,
+      15
+    ],
+    [
+      4,
+      379,
+      648
+    ],
+    [
+      5,
+      381,
+      346
+    ]
+  ],
+  "active": true,
+  "fails": [],
+  "evidence": {
+    "meals": 2546,
+    "ate": 74,
+    "withdrawals": 80,
+    "rests": 25,
+    "reason": "time budget",
+    "ticks": 254395,
+    "ms": 360038,
+    "clicks": 21692,
+    "kills": 21691,
+    "damage": 65258,
+    "received": 2280,
+    "hp": 45,
+    "contract": 34,
+    "remaining": 0,
+    "earnedXP": 257356,
+    "events": [
+      474,
+      476,
+      29016,
+      29966,
+      34
+    ],
+    "all_earned_XP": [
+      2416,
+      2416,
+      257356,
+      87177.51000003648,
+      102
+    ],
+    "all_skill_order": [
+      0,
+      1,
+      2,
+      3,
+      18
+    ]
+  },
+  "jar_sha256": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "credited_damage": 65547,
+  "untouched_handlers": {
+    "core/game/node/entity/npc/NPC.class": "9ee260453791650fa6463107320bb191cb774a670def8c9fa753a6e68b0389e3",
+    "core/game/node/entity/player/Player.class": "df91dba0bd16615c24b2e8e67633c906f11b981a8110ad7f9e3d7bed8aeb646d",
+    "core/game/node/entity/skill/Skills.class": "1d46201d05110e4a0a615b1a1b5744c086d7cb1f1677f7aea40612dcd2c15b17",
+    "core/game/node/entity/combat/DeathTask.class": "fa1e4148249e80867623b403e0246f950db6af309278d4fa361b48cb79bdd8a9",
+    "core/game/node/entity/combat/equipment/WeaponInterface.class": "5cdec8cbe7165ccf1a40b159ba596f331c70fe200fa70fc92452ba20daf2b615",
+    "core/game/node/entity/combat/CombatPulse.class": "b7d4ef1445d81dd30a14d615faf0b9bb7b7e7bc48ed3954d8c0b51dfb39df864",
+    "core/game/node/entity/combat/CombatSwingHandler.class": "e312521401c37659c2bb0cdf80b54f8b33456853b4d6d996d02612da57910a76",
+    "core/game/node/entity/combat/BattleState.class": "12e86383aff187f17d11f054e762b69c323788f7b33067d7ba9b43c257bd18de",
+    "core/game/node/entity/combat/MeleeSwingHandler.class": "a634ee095ec6a92d2364e81a23fe13ae402814141b485074c1c9e167aef6a6f6",
+    "core/game/bots/ScriptAPI.class": "542d6bedceefa856f98098211ce719b804946db349b608350b6990e366e22f69",
+    "content/global/skill/gather/fishing/FishingPulse.class": "7b716354c7c5e16800971800c39666947ba35185d255fc57fc735c10ffac38df",
+    "content/global/skill/cooking/StandardCookingPulse.class": "83c04ea95aeb9a8adff51f34968ca85197ba8545d3a93fc375758b08be376de2",
+    "content/global/skill/slayer/SlayerManager.class": "78ae51d3b6ccd377a00e1c81129397589a0c7773ddc54bd4007a5caa9786ba07",
+    "content/global/skill/slayer/SlayerUtils.class": "8ada84d4262f3a51f5f90ab2df1cd5ac195d96f6387bb2e38c3dae383685bb91",
+    "content/global/skill/slayer/Tasks.class": "32ea52e0b1338b0f1b79dabbec1e569d0113c4f26a19f8ce17d64dd374e388a7",
+    "content/global/skill/slayer/Master.class": "4a06dd342e935e4a57f472ed80ba4b9b0832d2badae423898e8ac71b99fdd8e4",
+    "core/game/bots/AIPlayer.class": "0b8cda38c34026cc0030e63a0d6332ef4d4b9588cbb3a68697678fcc1fcecc0d",
+    "core/game/node/item/GroundItemManager.class": "d86906564d22cb10251da43ec3a872c27093b56c66c8b9ac0b9c804c655324f8",
+    "core/api/utils/PlayerStatsCounter.class": "7e8356d6e30d47825ad344a2670808d324997d44c89b48d1c19e91e068aa660b"
+  },
+  "test_harness_hashes": {
+    "Fight.java": "c7e25a06e77b7914f31feec11369396814bc90e095ca99bf1a4dca408a432c46",
+    "grow.js": "f2b3b5832339276c0a8b5725e5faaa8a28f53eb7e46f97209ddaeedf47d5adfa",
+    "actions.js": "1ad6f44d468b6027522e73251d0dab99934ea480a35a52ded5eb00b7ee6cf795",
+    "RuntimeLab.java": "2e7c758feb3abd57cd9984fc5a93aee2407272d5d2eea084c11d04563a9607c0",
+    "Earn.java": "e5ba3b06c94e2060c0b88ffe6b92be2cc6158613c5f34cc9dee7fae464f05bf3",
+    "labhook.js": "0df541be1e83660e83894c2fc39c9ba63b243260c36e184c2931fd2578caf568"
+  },
+  "sqlite": {
+    "integrity": "ok",
+    "counts": {
+      "41": 14518,
+      "1017": 7173
+    },
+    "isolated_fixture_uid": 0,
+    "db_sha256": "62359a79cd034b73fc20f08de231c58ec15c69910b450c25906a9d86373edb16"
+  },
+  "accelerated_measurement": {
+    "wall_ms": 360038,
+    "ticks_per_s": 706.5781945239114,
+    "kills_per_s": 60.24641843360978,
+    "post_4000_ticks_per_s": 741.5375958776319,
+    "post_4000_kills_per_s": 63.88485799745313,
+    "selector": "One resident, three native NPCs, accelerated discrete ticks. Excludes server start, supply acquisition and shutdown."
+  },
+  "native_credit_ledger": {
+    "melee_xp_per_point": 4,
+    "hitpoints_xp_per_point": 1.33,
+    "slayer_xp_per_assigned_bird": 3,
+    "note": "BattleState uses credited attack damage. Separate net HP observations over a tick include regeneration and can differ."
+  },
+  "evidence_lines": [
+    "FISH {\"caught\":3000,\"cooked\":2546,\"burnt\":454,\"kept\":0,\"tries\":11856,\"ms\":5198}",
+    "SWORD 466 [[3,1277,1]]",
+    "MOB 41 Chicken [3234, 3297, 0] 3 true",
+    "MOB 41 Chicken [3234, 3293, 0] 3 true",
+    "MOB 1017 Chicken [3231, 3296, 0] 3 true",
+    "CONTRACT 34",
+    "STYLE 0 0 1 1 1",
+    "FIGHT_TICK 64 2 [3235, 3292, 0] 6 [24.0, 0.0, 0.0, 7.979999999999563, 3.0]",
+    "FIGHT_TICK 128 4 [3233, 3292, 0] 10 [40.0, 0.0, 0.0, 13.299999999999272, 9.0]",
+    "FIGHT_TICK 192 6 [3231, 3297, 0] 16 [64.0, 0.0, 0.0, 21.279999999998836, 15.0]",
+    "FIGHT_TICK 256 7 [3232, 3297, 0] 20 [80.0, 0.0, 0.0, 26.599999999998545, 18.0]",
+    "STYLE 2 294 2 1 1",
+    "FIGHT_TICK 320 8 [3231, 3297, 0] 24 [88.0, 0.0, 8.0, 31.919999999998254, 21.0]",
+    "FIGHT_TICK 384 9 [3233, 3297, 0] 25 [88.0, 0.0, 16.0, 34.57999999999811, 24.0]",
+    "FIGHT_TICK 448 9 [3233, 3297, 0] 28 [88.0, 0.0, 28.0, 38.56999999999789, 24.0]",
+    "FIGHT_TICK 512 10 [3234, 3297, 0] 29 [88.0, 0.0, 32.0, 39.89999999999782, 27.0]",
+    "STYLE 1 772 2 1 2",
+    "STYLE 0 1084 2 2 2",
+    "STYLE 2 1906 5 2 2",
+    "STYLE 1 2508 5 2 5",
+    "STYLE 2 3440 5 5 5",
+    "COMBAT_RESULT 0 {\"meals\":2546,\"ate\":35,\"withdrawals\":40,\"rests\":23,\"reason\":\"running\",\"ticks\":4000,\"ms\":22368,\"clicks\":120,\"kills\":119,\"damage\":376,\"received\":138,\"hp\":11,\"contract\":34,\"remaining\":0,\"earnedXP\":[388,392,740,505.399999999981,102],\"events\":[97,98,147,342,34]}",
+    "STYLE 0 6832 5 5 15",
+    "STYLE 1 9840 15 5 15",
+    "STYLE 2 12854 15 15 15",
+    "COMBAT_RESULT 1 {\"meals\":2546,\"ate\":73,\"withdrawals\":80,\"rests\":25,\"reason\":\"running\",\"ticks\":68000,\"ms\":124205,\"clicks\":5127,\"kills\":5126,\"damage\":15474,\"received\":851,\"hp\":30,\"contract\":34,\"remaining\":0,\"earnedXP\":[2416,2416,57356,20677.5100000015,102],\"events\":[474,476,7128,8078,34]}",
+    "COMBAT_RESULT 2 {\"meals\":2546,\"ate\":74,\"withdrawals\":80,\"rests\":25,\"reason\":\"running\",\"ticks\":132000,\"ms\":208836,\"clicks\":10739,\"kills\":10738,\"damage\":32353,\"received\":1376,\"hp\":37,\"contract\":34,\"remaining\":0,\"earnedXP\":[2416,2416,125112,43206.38000000671,102],\"events\":[474,476,14724,15674,34]}",
+    "COMBAT_RESULT 3 {\"meals\":2546,\"ate\":74,\"withdrawals\":80,\"rests\":25,\"reason\":\"running\",\"ticks\":196000,\"ms\":293814,\"clicks\":16480,\"kills\":16479,\"damage\":49619,\"received\":1838,\"hp\":40,\"contract\":34,\"remaining\":0,\"earnedXP\":[2416,2416,194492,66275.23000000903,102],\"events\":[474,476,22213,23163,34]}",
+    "COMBAT_RESULT 4 {\"meals\":2546,\"ate\":74,\"withdrawals\":80,\"rests\":25,\"reason\":\"time budget\",\"ticks\":254395,\"ms\":360038,\"clicks\":21692,\"kills\":21691,\"damage\":65258,\"received\":2280,\"hp\":45,\"contract\":34,\"remaining\":0,\"earnedXP\":[2416,2416,257356,87177.51000003648,102],\"events\":[474,476,29016,29966,34]}"
+  ],
+  "skill_id": 2,
+  "skill": "Strength",
+  "level_99": false,
+  "reconciled_xp": 257356,
+  "earnedXP": 257356
+}

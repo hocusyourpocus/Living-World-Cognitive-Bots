@@ -1,0 +1,10 @@
+var v=setup(0),b=v.b;
+expect(v.base.rate===1&&v.base.inv.length===0&&v.base.eq.length===0&&v.base.cash===500,'untouched');
+fund(v,{1351:1,946:1});
+expect(!v.r11.want12&&v.r11.spent>0&&v.w.cash===500-v.r11.spent,'starter debit');
+place([v],3174,3453);
+var evidence=JSON.parse(String(J('Fletching').run(b,300000)));
+var z=snapshot(v);
+z.evidence=evidence;
+print('FLETCH_END',z.now.l[8],z.now.l[9],JSON.stringify(evidence));
+writeCase('fletch.json',z);

@@ -1,0 +1,104 @@
+{
+  "id": "LW16-qualification-r1",
+  "seeds": [
+    19,
+    83,
+    271
+  ],
+  "tiers": [
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1800,
+    2000
+  ],
+  "conditions": [
+    "ordinary",
+    "crowded",
+    "interrupted"
+  ],
+  "policies": [
+    "personal",
+    "uniform",
+    "random"
+  ],
+  "days": [
+    30,
+    90,
+    365,
+    1095
+  ],
+  "development": [
+    "Catherby",
+    "route-drill",
+    "supply-drill",
+    "control-selection"
+  ],
+  "validation": [
+    "island-rotation",
+    "cross-season",
+    "population-bottleneck"
+  ],
+  "review": [
+    "apprentices",
+    "stalls",
+    "retreats",
+    "favours",
+    "parties",
+    "homecoming"
+  ],
+  "limits": {
+    "workers": 1,
+    "priority": "below normal",
+    "logicalCpuTarget": 1,
+    "freeMiB": 4096,
+    "processMiB": 640,
+    "heapMiB": 256,
+    "batch": 2048,
+    "tierSeconds": 60,
+    "drainSeconds": 10,
+    "maxSerializedBytes": 16384
+  },
+  "thresholds": {
+    "preference": 0.15,
+    "memory": 0.15,
+    "irrelevant": 0.05,
+    "resume": 0.9,
+    "emotion": 0.15,
+    "recovered": 0.05,
+    "repeat": 0.6,
+    "learning": 0.2,
+    "recognition": 0.45,
+    "improvement": 0.1,
+    "loss": 0.2,
+    "human": 0.65,
+    "perSetting": 0.5
+  },
+  "start": {
+    "schema": 1,
+    "revision": 1,
+    "tick": 1,
+    "hp": 75,
+    "available": 23000,
+    "reserve": 5000,
+    "food": 8,
+    "foodMin": 2,
+    "ammo": 200,
+    "ammoMin": 10,
+    "sessionEnd": 7200,
+    "safeBoundary": true
+  },
+  "workloads": {
+    "profiles": 10000,
+    "pairsPerMotive": 1000,
+    "goals": 100000,
+    "moods": 500000,
+    "observations": 1000000,
+    "decisions": 5000000,
+    "identification": 1000,
+    "cycles": 10000
+  },
+  "comparison": "Match by smallest squared distance on activity and route frequencies, average trip length, switch and company rates. Resolve ties by shuffled anonymous slot. Select stronger control on separate training scenes by recognition rate."
+}

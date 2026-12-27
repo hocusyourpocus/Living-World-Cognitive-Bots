@@ -1,0 +1,2816 @@
+[
+  {
+    "load": 500,
+    "seed": 19,
+    "observed": 500,
+    "processed": 1246,
+    "delivered": 1176,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 280,
+    "profileBytes": 743,
+    "elapsedMs": 197.443,
+    "processCpuMs": 203,
+    "sampledPeakRssMiB": 262.914,
+    "retainedHeapMiB": 29.193,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 2.826,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 32,
+        "delivered": 32,
+        "dropped": 0,
+        "peak": 2,
+        "events": 32,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 135.2,
+          "p95": 260.7,
+          "p99": 260.7
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 7.799,
+        "eventsPerSecond": 4103.09,
+        "retained": {
+          "pending": 0,
+          "threads": 32,
+          "speakers": 32,
+          "seen": 32
+        }
+      },
+      "gathering": {
+        "drafts": 144,
+        "delivered": 144,
+        "dropped": 0,
+        "peak": 9,
+        "events": 144,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 92.933,
+          "p95": 159.322,
+          "p99": 159.322
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 18.057,
+        "eventsPerSecond": 7974.879,
+        "retained": {
+          "pending": 0,
+          "threads": 144,
+          "speakers": 144,
+          "seen": 144
+        }
+      },
+      "crowded": {
+        "drafts": 500,
+        "delivered": 500,
+        "dropped": 0,
+        "peak": 32,
+        "events": 500,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 112.306,
+          "p95": 276.128,
+          "p99": 276.128
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 78.317,
+        "eventsPerSecond": 6384.302,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 500,
+          "seen": 500
+        }
+      },
+      "burst": {
+        "drafts": 532,
+        "delivered": 500,
+        "dropped": 32,
+        "peak": 64,
+        "events": 570,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 103.002,
+          "p95": 161.819,
+          "p99": 161.819
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 75.185,
+        "eventsPerSecond": 7581.269,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 468,
+          "seen": 570
+        }
+      }
+    }
+  },
+  {
+    "load": 500,
+    "seed": 83,
+    "observed": 500,
+    "processed": 1246,
+    "delivered": 1176,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 280,
+    "profileBytes": 743,
+    "elapsedMs": 181.093,
+    "processCpuMs": 188,
+    "sampledPeakRssMiB": 262.195,
+    "retainedHeapMiB": 30.01,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 2.374,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 32,
+        "delivered": 32,
+        "dropped": 0,
+        "peak": 2,
+        "events": 32,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 100.35,
+          "p95": 572.65,
+          "p99": 572.65
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 7.295,
+        "eventsPerSecond": 4386.386,
+        "retained": {
+          "pending": 0,
+          "threads": 32,
+          "speakers": 32,
+          "seen": 32
+        }
+      },
+      "gathering": {
+        "drafts": 144,
+        "delivered": 144,
+        "dropped": 0,
+        "peak": 9,
+        "events": 144,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 86.489,
+          "p95": 151.089,
+          "p99": 151.089
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 17.623,
+        "eventsPerSecond": 8171.047,
+        "retained": {
+          "pending": 0,
+          "threads": 144,
+          "speakers": 144,
+          "seen": 144
+        }
+      },
+      "crowded": {
+        "drafts": 500,
+        "delivered": 500,
+        "dropped": 0,
+        "peak": 32,
+        "events": 500,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 107.113,
+          "p95": 192.547,
+          "p99": 192.547
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 74.395,
+        "eventsPerSecond": 6720.864,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 500,
+          "seen": 500
+        }
+      },
+      "burst": {
+        "drafts": 532,
+        "delivered": 500,
+        "dropped": 32,
+        "peak": 64,
+        "events": 570,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 90,
+          "p95": 213.634,
+          "p99": 213.634
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 67.019,
+        "eventsPerSecond": 8505.114,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 468,
+          "seen": 570
+        }
+      }
+    }
+  },
+  {
+    "load": 500,
+    "seed": 271,
+    "observed": 500,
+    "processed": 1246,
+    "delivered": 1176,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 280,
+    "profileBytes": 744,
+    "elapsedMs": 158.477,
+    "processCpuMs": 172,
+    "sampledPeakRssMiB": 262.855,
+    "retainedHeapMiB": 33.676,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 2.426,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 32,
+        "delivered": 32,
+        "dropped": 0,
+        "peak": 2,
+        "events": 32,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 140.55,
+          "p95": 271.25,
+          "p99": 271.25
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 7.164,
+        "eventsPerSecond": 4466.529,
+        "retained": {
+          "pending": 0,
+          "threads": 32,
+          "speakers": 32,
+          "seen": 32
+        }
+      },
+      "gathering": {
+        "drafts": 144,
+        "delivered": 144,
+        "dropped": 0,
+        "peak": 9,
+        "events": 144,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 67.189,
+          "p95": 143.067,
+          "p99": 143.067
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 14.471,
+        "eventsPerSecond": 9951.211,
+        "retained": {
+          "pending": 0,
+          "threads": 144,
+          "speakers": 144,
+          "seen": 144
+        }
+      },
+      "crowded": {
+        "drafts": 500,
+        "delivered": 500,
+        "dropped": 0,
+        "peak": 32,
+        "events": 500,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 84.644,
+          "p95": 123.316,
+          "p99": 123.316
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 60.039,
+        "eventsPerSecond": 8327.879,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 500,
+          "seen": 500
+        }
+      },
+      "burst": {
+        "drafts": 532,
+        "delivered": 500,
+        "dropped": 32,
+        "peak": 64,
+        "events": 570,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 80.147,
+          "p95": 129.147,
+          "p99": 129.147
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 62.083,
+        "eventsPerSecond": 9181.257,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 468,
+          "seen": 570
+        }
+      }
+    }
+  },
+  {
+    "load": 750,
+    "seed": 19,
+    "observed": 750,
+    "processed": 1834,
+    "delivered": 1764,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 420,
+    "profileBytes": 745,
+    "elapsedMs": 359.491,
+    "processCpuMs": 282,
+    "sampledPeakRssMiB": 263.863,
+    "retainedHeapMiB": 30.986,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 4.009,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 48,
+        "delivered": 48,
+        "dropped": 0,
+        "peak": 2,
+        "events": 48,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 141,
+          "p95": 279.55,
+          "p99": 497.4
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 10.475,
+        "eventsPerSecond": 4582.339,
+        "retained": {
+          "pending": 0,
+          "threads": 48,
+          "speakers": 48,
+          "seen": 48
+        }
+      },
+      "gathering": {
+        "drafts": 216,
+        "delivered": 216,
+        "dropped": 0,
+        "peak": 9,
+        "events": 216,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 88.667,
+          "p95": 131.956,
+          "p99": 666.833
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 29.697,
+        "eventsPerSecond": 7273.535,
+        "retained": {
+          "pending": 0,
+          "threads": 216,
+          "speakers": 216,
+          "seen": 216
+        }
+      },
+      "crowded": {
+        "drafts": 750,
+        "delivered": 750,
+        "dropped": 0,
+        "peak": 32,
+        "events": 750,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 100.3,
+          "p95": 159.384,
+          "p99": 272.753
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 116.215,
+        "eventsPerSecond": 6453.556,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 750
+        }
+      },
+      "burst": {
+        "drafts": 782,
+        "delivered": 750,
+        "dropped": 32,
+        "peak": 64,
+        "events": 820,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 114.109,
+          "p95": 486.172,
+          "p99": 830.822
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 180.536,
+        "eventsPerSecond": 4542.033,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 820
+        }
+      }
+    }
+  },
+  {
+    "load": 750,
+    "seed": 83,
+    "observed": 750,
+    "processed": 1834,
+    "delivered": 1764,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 420,
+    "profileBytes": 744,
+    "elapsedMs": 296.127,
+    "processCpuMs": 266,
+    "sampledPeakRssMiB": 263.871,
+    "retainedHeapMiB": 30.398,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 3.988,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 48,
+        "delivered": 48,
+        "dropped": 0,
+        "peak": 2,
+        "events": 48,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 138.45,
+          "p95": 262.2,
+          "p99": 312.2
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 9.741,
+        "eventsPerSecond": 4927.727,
+        "retained": {
+          "pending": 0,
+          "threads": 48,
+          "speakers": 48,
+          "seen": 48
+        }
+      },
+      "gathering": {
+        "drafts": 216,
+        "delivered": 216,
+        "dropped": 0,
+        "peak": 9,
+        "events": 216,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 102.589,
+          "p95": 144.489,
+          "p99": 191.222
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 29.501,
+        "eventsPerSecond": 7321.761,
+        "retained": {
+          "pending": 0,
+          "threads": 216,
+          "speakers": 216,
+          "seen": 216
+        }
+      },
+      "crowded": {
+        "drafts": 750,
+        "delivered": 750,
+        "dropped": 0,
+        "peak": 32,
+        "events": 750,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 95.087,
+          "p95": 131.7,
+          "p99": 184.75
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 103.552,
+        "eventsPerSecond": 7242.71,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 750
+        }
+      },
+      "burst": {
+        "drafts": 782,
+        "delivered": 750,
+        "dropped": 32,
+        "peak": 64,
+        "events": 820,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 104.791,
+          "p95": 231.5,
+          "p99": 310.747
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 130.158,
+        "eventsPerSecond": 6300.045,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 820
+        }
+      }
+    }
+  },
+  {
+    "load": 750,
+    "seed": 271,
+    "observed": 750,
+    "processed": 1834,
+    "delivered": 1764,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 420,
+    "profileBytes": 745,
+    "elapsedMs": 279.079,
+    "processCpuMs": 281,
+    "sampledPeakRssMiB": 265.297,
+    "retainedHeapMiB": 38.425,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 4.082,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 48,
+        "delivered": 48,
+        "dropped": 0,
+        "peak": 2,
+        "events": 48,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 94.85,
+          "p95": 152.95,
+          "p99": 262.3
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 7.057,
+        "eventsPerSecond": 6802.046,
+        "retained": {
+          "pending": 0,
+          "threads": 48,
+          "speakers": 48,
+          "seen": 48
+        }
+      },
+      "gathering": {
+        "drafts": 216,
+        "delivered": 216,
+        "dropped": 0,
+        "peak": 9,
+        "events": 216,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 84.789,
+          "p95": 105.911,
+          "p99": 237.478
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 24.997,
+        "eventsPerSecond": 8640.899,
+        "retained": {
+          "pending": 0,
+          "threads": 216,
+          "speakers": 216,
+          "seen": 216
+        }
+      },
+      "crowded": {
+        "drafts": 750,
+        "delivered": 750,
+        "dropped": 0,
+        "peak": 32,
+        "events": 750,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 96.284,
+          "p95": 151.912,
+          "p99": 165.913
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 107.034,
+        "eventsPerSecond": 7007.093,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 750
+        }
+      },
+      "burst": {
+        "drafts": 782,
+        "delivered": 750,
+        "dropped": 32,
+        "peak": 64,
+        "events": 820,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 106.919,
+          "p95": 127.444,
+          "p99": 157.428
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 115.215,
+        "eventsPerSecond": 7117.141,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 820
+        }
+      }
+    }
+  },
+  {
+    "load": 1000,
+    "seed": 19,
+    "observed": 1000,
+    "processed": 2421,
+    "delivered": 2351,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 555,
+    "profileBytes": 745,
+    "elapsedMs": 370.886,
+    "processCpuMs": 343,
+    "sampledPeakRssMiB": 265.418,
+    "retainedHeapMiB": 28.426,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 4.216,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 64,
+        "delivered": 64,
+        "dropped": 0,
+        "peak": 2,
+        "events": 64,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 128.95,
+          "p95": 215.95,
+          "p99": 284.25
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 12.613,
+        "eventsPerSecond": 5074.331,
+        "retained": {
+          "pending": 0,
+          "threads": 64,
+          "speakers": 64,
+          "seen": 64
+        }
+      },
+      "gathering": {
+        "drafts": 287,
+        "delivered": 287,
+        "dropped": 0,
+        "peak": 9,
+        "events": 287,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 93.456,
+          "p95": 152.2,
+          "p99": 197.022
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 34.218,
+        "eventsPerSecond": 8387.472,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 287,
+          "seen": 287
+        }
+      },
+      "crowded": {
+        "drafts": 1000,
+        "delivered": 1000,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1000,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 99.156,
+          "p95": 166.291,
+          "p99": 627.575
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 162.132,
+        "eventsPerSecond": 6167.81,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1000
+        }
+      },
+      "burst": {
+        "drafts": 1032,
+        "delivered": 1000,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1070,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 74.775,
+          "p95": 142.928,
+          "p99": 184.82
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 134.629,
+        "eventsPerSecond": 7947.768,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1070
+        }
+      }
+    }
+  },
+  {
+    "load": 1000,
+    "seed": 83,
+    "observed": 1000,
+    "processed": 2421,
+    "delivered": 2351,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 555,
+    "profileBytes": 744,
+    "elapsedMs": 359.871,
+    "processCpuMs": 422,
+    "sampledPeakRssMiB": 266.23,
+    "retainedHeapMiB": 27.897,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 4.436,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 64,
+        "delivered": 64,
+        "dropped": 0,
+        "peak": 2,
+        "events": 64,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 97.85,
+          "p95": 185.85,
+          "p99": 242.95
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 9.869,
+        "eventsPerSecond": 6485.15,
+        "retained": {
+          "pending": 0,
+          "threads": 64,
+          "speakers": 64,
+          "seen": 64
+        }
+      },
+      "gathering": {
+        "drafts": 287,
+        "delivered": 287,
+        "dropped": 0,
+        "peak": 9,
+        "events": 287,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 101.711,
+          "p95": 135.878,
+          "p99": 140.178
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 38.66,
+        "eventsPerSecond": 7423.694,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 287,
+          "seen": 287
+        }
+      },
+      "crowded": {
+        "drafts": 1000,
+        "delivered": 1000,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1000,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 88.603,
+          "p95": 127.944,
+          "p99": 159.784
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 132.315,
+        "eventsPerSecond": 7557.739,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1000
+        }
+      },
+      "burst": {
+        "drafts": 1032,
+        "delivered": 1000,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1070,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 91.916,
+          "p95": 141.356,
+          "p99": 193.113
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 147.385,
+        "eventsPerSecond": 7259.878,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1070
+        }
+      }
+    }
+  },
+  {
+    "load": 1000,
+    "seed": 271,
+    "observed": 1000,
+    "processed": 2421,
+    "delivered": 2351,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 555,
+    "profileBytes": 745,
+    "elapsedMs": 483.087,
+    "processCpuMs": 422,
+    "sampledPeakRssMiB": 266.355,
+    "retainedHeapMiB": 43.007,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 6.856,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 64,
+        "delivered": 64,
+        "dropped": 0,
+        "peak": 2,
+        "events": 64,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 148.7,
+          "p95": 491,
+          "p99": 3479.4
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 22.571,
+        "eventsPerSecond": 2835.459,
+        "retained": {
+          "pending": 0,
+          "threads": 64,
+          "speakers": 64,
+          "seen": 64
+        }
+      },
+      "gathering": {
+        "drafts": 287,
+        "delivered": 287,
+        "dropped": 0,
+        "peak": 9,
+        "events": 287,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 107.778,
+          "p95": 148.567,
+          "p99": 162.489
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 41.708,
+        "eventsPerSecond": 6881.207,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 287,
+          "seen": 287
+        }
+      },
+      "crowded": {
+        "drafts": 1000,
+        "delivered": 1000,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1000,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 107.834,
+          "p95": 321.694,
+          "p99": 497.131
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 194.92,
+        "eventsPerSecond": 5130.323,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1000
+        }
+      },
+      "burst": {
+        "drafts": 1032,
+        "delivered": 1000,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1070,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 106.162,
+          "p95": 211.459,
+          "p99": 216
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 192.072,
+        "eventsPerSecond": 5570.828,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1070
+        }
+      }
+    }
+  },
+  {
+    "load": 1250,
+    "seed": 19,
+    "observed": 1250,
+    "processed": 3003,
+    "delivered": 2933,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 695,
+    "profileBytes": 745,
+    "elapsedMs": 1128.898,
+    "processCpuMs": 531,
+    "sampledPeakRssMiB": 266.359,
+    "retainedHeapMiB": 32.339,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 6.362,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 80,
+        "delivered": 80,
+        "dropped": 0,
+        "peak": 2,
+        "events": 80,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 131.3,
+          "p95": 191.3,
+          "p99": 339.5
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 16.068,
+        "eventsPerSecond": 4978.933,
+        "retained": {
+          "pending": 0,
+          "threads": 80,
+          "speakers": 80,
+          "seen": 80
+        }
+      },
+      "gathering": {
+        "drafts": 353,
+        "delivered": 353,
+        "dropped": 0,
+        "peak": 9,
+        "events": 353,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 104.956,
+          "p95": 241.778,
+          "p99": 898.578
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 55.802,
+        "eventsPerSecond": 6325.938,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 353,
+          "seen": 353
+        }
+      },
+      "crowded": {
+        "drafts": 1250,
+        "delivered": 1250,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1250,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 118.287,
+          "p95": 839.181,
+          "p99": 2012.369
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 414.876,
+        "eventsPerSecond": 3012.946,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1250
+        }
+      },
+      "burst": {
+        "drafts": 1282,
+        "delivered": 1250,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1320,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 102.003,
+          "p95": 666.881,
+          "p99": 5595.038
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 583.138,
+        "eventsPerSecond": 2263.617,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1320
+        }
+      }
+    }
+  },
+  {
+    "load": 1250,
+    "seed": 83,
+    "observed": 1250,
+    "processed": 3003,
+    "delivered": 2933,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 695,
+    "profileBytes": 746,
+    "elapsedMs": 581.723,
+    "processCpuMs": 687,
+    "sampledPeakRssMiB": 273.605,
+    "retainedHeapMiB": 33.127,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 7.794,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 80,
+        "delivered": 80,
+        "dropped": 0,
+        "peak": 2,
+        "events": 80,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 134.4,
+          "p95": 228.8,
+          "p99": 356.5
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 16.237,
+        "eventsPerSecond": 4927.019,
+        "retained": {
+          "pending": 0,
+          "threads": 80,
+          "speakers": 80,
+          "seen": 80
+        }
+      },
+      "gathering": {
+        "drafts": 353,
+        "delivered": 353,
+        "dropped": 0,
+        "peak": 9,
+        "events": 353,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 117.867,
+          "p95": 180.2,
+          "p99": 556.889
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 60.424,
+        "eventsPerSecond": 5842.04,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 353,
+          "seen": 353
+        }
+      },
+      "crowded": {
+        "drafts": 1250,
+        "delivered": 1250,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1250,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 107.331,
+          "p95": 236.344,
+          "p99": 522.1
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 226.944,
+        "eventsPerSecond": 5507.962,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1250
+        }
+      },
+      "burst": {
+        "drafts": 1282,
+        "delivered": 1250,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1320,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 107.056,
+          "p95": 227.75,
+          "p99": 419.853
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 232.609,
+        "eventsPerSecond": 5674.754,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1320
+        }
+      }
+    }
+  },
+  {
+    "load": 1250,
+    "seed": 271,
+    "observed": 1250,
+    "processed": 3003,
+    "delivered": 2933,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 695,
+    "profileBytes": 747,
+    "elapsedMs": 626.237,
+    "processCpuMs": 594,
+    "sampledPeakRssMiB": 266.492,
+    "retainedHeapMiB": 32.59,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 6.081,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 80,
+        "delivered": 80,
+        "dropped": 0,
+        "peak": 2,
+        "events": 80,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 163.2,
+          "p95": 410.25,
+          "p99": 1235.45
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 27.643,
+        "eventsPerSecond": 2894.021,
+        "retained": {
+          "pending": 0,
+          "threads": 80,
+          "speakers": 80,
+          "seen": 80
+        }
+      },
+      "gathering": {
+        "drafts": 353,
+        "delivered": 353,
+        "dropped": 0,
+        "peak": 9,
+        "events": 353,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 109.267,
+          "p95": 308.511,
+          "p99": 769.75
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 62.351,
+        "eventsPerSecond": 5661.479,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 353,
+          "seen": 353
+        }
+      },
+      "crowded": {
+        "drafts": 1250,
+        "delivered": 1250,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1250,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 137.666,
+          "p95": 232.597,
+          "p99": 402.85
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 262.244,
+        "eventsPerSecond": 4766.548,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1250
+        }
+      },
+      "burst": {
+        "drafts": 1282,
+        "delivered": 1250,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1320,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 97.959,
+          "p95": 228.413,
+          "p99": 342.75
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 229.416,
+        "eventsPerSecond": 5753.737,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1320
+        }
+      }
+    }
+  },
+  {
+    "load": 1500,
+    "seed": 19,
+    "observed": 1500,
+    "processed": 3587,
+    "delivered": 3517,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 835,
+    "profileBytes": 745,
+    "elapsedMs": 645.348,
+    "processCpuMs": 641,
+    "sampledPeakRssMiB": 266.5,
+    "retainedHeapMiB": 54.009,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 7.232,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 94,
+        "delivered": 94,
+        "dropped": 0,
+        "peak": 2,
+        "events": 94,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 75.35,
+          "p95": 141.15,
+          "p99": 230.45
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 11.022,
+        "eventsPerSecond": 8528.63,
+        "retained": {
+          "pending": 0,
+          "threads": 94,
+          "speakers": 94,
+          "seen": 94
+        }
+      },
+      "gathering": {
+        "drafts": 423,
+        "delivered": 423,
+        "dropped": 0,
+        "peak": 9,
+        "events": 423,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 110.667,
+          "p95": 309.244,
+          "p99": 817.333
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 73.759,
+        "eventsPerSecond": 5734.878,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 423,
+          "seen": 423
+        }
+      },
+      "crowded": {
+        "drafts": 1500,
+        "delivered": 1500,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1500,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 104.575,
+          "p95": 173.803,
+          "p99": 670.131
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 261.039,
+        "eventsPerSecond": 5746.263,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1500
+        }
+      },
+      "burst": {
+        "drafts": 1532,
+        "delivered": 1500,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1570,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 109.816,
+          "p95": 148.55,
+          "p99": 243.631
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 250.203,
+        "eventsPerSecond": 6274.91,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1570
+        }
+      }
+    }
+  },
+  {
+    "load": 1500,
+    "seed": 83,
+    "observed": 1500,
+    "processed": 3587,
+    "delivered": 3517,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 835,
+    "profileBytes": 746,
+    "elapsedMs": 655.763,
+    "processCpuMs": 625,
+    "sampledPeakRssMiB": 266.637,
+    "retainedHeapMiB": 53.922,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 9.101,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 94,
+        "delivered": 94,
+        "dropped": 0,
+        "peak": 2,
+        "events": 94,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 122.15,
+          "p95": 262.2,
+          "p99": 391.2
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 18.476,
+        "eventsPerSecond": 5087.654,
+        "retained": {
+          "pending": 0,
+          "threads": 94,
+          "speakers": 94,
+          "seen": 94
+        }
+      },
+      "gathering": {
+        "drafts": 423,
+        "delivered": 423,
+        "dropped": 0,
+        "peak": 9,
+        "events": 423,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 118.589,
+          "p95": 238.233,
+          "p99": 269.156
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 72.317,
+        "eventsPerSecond": 5849.239,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 423,
+          "seen": 423
+        }
+      },
+      "crowded": {
+        "drafts": 1500,
+        "delivered": 1500,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1500,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 109.725,
+          "p95": 223.328,
+          "p99": 242.044
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 262.633,
+        "eventsPerSecond": 5711.401,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1500
+        }
+      },
+      "burst": {
+        "drafts": 1532,
+        "delivered": 1500,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1570,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 97.678,
+          "p95": 252.844,
+          "p99": 402.403
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 251.829,
+        "eventsPerSecond": 6234.399,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1570
+        }
+      }
+    }
+  },
+  {
+    "load": 1500,
+    "seed": 271,
+    "observed": 1500,
+    "processed": 3587,
+    "delivered": 3517,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 835,
+    "profileBytes": 747,
+    "elapsedMs": 602.822,
+    "processCpuMs": 547,
+    "sampledPeakRssMiB": 266.641,
+    "retainedHeapMiB": 85.463,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 9.332,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 94,
+        "delivered": 94,
+        "dropped": 0,
+        "peak": 2,
+        "events": 94,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 119.35,
+          "p95": 307.45,
+          "p99": 631.45
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 19.394,
+        "eventsPerSecond": 4846.86,
+        "retained": {
+          "pending": 0,
+          "threads": 94,
+          "speakers": 94,
+          "seen": 94
+        }
+      },
+      "gathering": {
+        "drafts": 423,
+        "delivered": 423,
+        "dropped": 0,
+        "peak": 9,
+        "events": 423,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 97.422,
+          "p95": 124.233,
+          "p99": 247.033
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 57.373,
+        "eventsPerSecond": 7372.78,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 423,
+          "seen": 423
+        }
+      },
+      "crowded": {
+        "drafts": 1500,
+        "delivered": 1500,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1500,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 99.141,
+          "p95": 149.591,
+          "p99": 281.35
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 235.857,
+        "eventsPerSecond": 6359.794,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1500
+        }
+      },
+      "burst": {
+        "drafts": 1532,
+        "delivered": 1500,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1570,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 98.997,
+          "p95": 138.047,
+          "p99": 210.625
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 233.549,
+        "eventsPerSecond": 6722.347,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1570
+        }
+      }
+    }
+  },
+  {
+    "load": 1800,
+    "seed": 19,
+    "observed": 1800,
+    "processed": 4296,
+    "delivered": 4226,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 1000,
+    "profileBytes": 746,
+    "elapsedMs": 686.614,
+    "processCpuMs": 688,
+    "sampledPeakRssMiB": 266.32,
+    "retainedHeapMiB": 46.379,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 8.603,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 114,
+        "delivered": 114,
+        "dropped": 0,
+        "peak": 2,
+        "events": 114,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 117.2,
+          "p95": 194.5,
+          "p99": 975
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 21.771,
+        "eventsPerSecond": 5236.324,
+        "retained": {
+          "pending": 0,
+          "threads": 114,
+          "speakers": 114,
+          "seen": 114
+        }
+      },
+      "gathering": {
+        "drafts": 512,
+        "delivered": 512,
+        "dropped": 0,
+        "peak": 9,
+        "events": 512,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 98.422,
+          "p95": 163.756,
+          "p99": 266.5
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 73.332,
+        "eventsPerSecond": 6981.907,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 512
+        }
+      },
+      "crowded": {
+        "drafts": 1800,
+        "delivered": 1800,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1800,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 90.313,
+          "p95": 229.134,
+          "p99": 345.081
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 268.262,
+        "eventsPerSecond": 6709.848,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1800
+        }
+      },
+      "burst": {
+        "drafts": 1832,
+        "delivered": 1800,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1870,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 89.075,
+          "p95": 159.697,
+          "p99": 179.041
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 266.681,
+        "eventsPerSecond": 7012.128,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1870
+        }
+      }
+    }
+  },
+  {
+    "load": 1800,
+    "seed": 83,
+    "observed": 1800,
+    "processed": 4296,
+    "delivered": 4226,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 1000,
+    "profileBytes": 746,
+    "elapsedMs": 814.55,
+    "processCpuMs": 719,
+    "sampledPeakRssMiB": 266.453,
+    "retainedHeapMiB": 47.096,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 6.656,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 114,
+        "delivered": 114,
+        "dropped": 0,
+        "peak": 2,
+        "events": 114,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 111.35,
+          "p95": 215.05,
+          "p99": 517.75
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 19.522,
+        "eventsPerSecond": 5839.416,
+        "retained": {
+          "pending": 0,
+          "threads": 114,
+          "speakers": 114,
+          "seen": 114
+        }
+      },
+      "gathering": {
+        "drafts": 512,
+        "delivered": 512,
+        "dropped": 0,
+        "peak": 9,
+        "events": 512,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 99.311,
+          "p95": 595.411,
+          "p99": 2050.856
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 140.093,
+        "eventsPerSecond": 3654.705,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 512
+        }
+      },
+      "crowded": {
+        "drafts": 1800,
+        "delivered": 1800,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1800,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 103.784,
+          "p95": 246.728,
+          "p99": 379.309
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 310.659,
+        "eventsPerSecond": 5794.14,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1800
+        }
+      },
+      "burst": {
+        "drafts": 1832,
+        "delivered": 1800,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1870,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 89.922,
+          "p95": 197.188,
+          "p99": 298.338
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 283.747,
+        "eventsPerSecond": 6590.369,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1870
+        }
+      }
+    }
+  },
+  {
+    "load": 1800,
+    "seed": 271,
+    "observed": 1800,
+    "processed": 4296,
+    "delivered": 4226,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 1000,
+    "profileBytes": 747,
+    "elapsedMs": 663.502,
+    "processCpuMs": 641,
+    "sampledPeakRssMiB": 266.461,
+    "retainedHeapMiB": 47.684,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 10.409,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 114,
+        "delivered": 114,
+        "dropped": 0,
+        "peak": 2,
+        "events": 114,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 111.05,
+          "p95": 170.7,
+          "p99": 270.35
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 18.107,
+        "eventsPerSecond": 6295.942,
+        "retained": {
+          "pending": 0,
+          "threads": 114,
+          "speakers": 114,
+          "seen": 114
+        }
+      },
+      "gathering": {
+        "drafts": 512,
+        "delivered": 512,
+        "dropped": 0,
+        "peak": 9,
+        "events": 512,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 87.033,
+          "p95": 125.544,
+          "p99": 148.422
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 60.794,
+        "eventsPerSecond": 8421.884,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 512
+        }
+      },
+      "crowded": {
+        "drafts": 1800,
+        "delivered": 1800,
+        "dropped": 0,
+        "peak": 32,
+        "events": 1800,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 100.238,
+          "p95": 143.309,
+          "p99": 178.519
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 266.495,
+        "eventsPerSecond": 6754.351,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1800
+        }
+      },
+      "burst": {
+        "drafts": 1832,
+        "delivered": 1800,
+        "dropped": 32,
+        "peak": 64,
+        "events": 1870,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 100.091,
+          "p95": 147.378,
+          "p99": 180.15
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 265.726,
+        "eventsPerSecond": 7037.319,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 1870
+        }
+      }
+    }
+  },
+  {
+    "load": 2000,
+    "seed": 19,
+    "observed": 2000,
+    "processed": 4763,
+    "delivered": 4693,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 1115,
+    "profileBytes": 746,
+    "elapsedMs": 625.108,
+    "processCpuMs": 657,
+    "sampledPeakRssMiB": 266.535,
+    "retainedHeapMiB": 63.164,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 8,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 126,
+        "delivered": 126,
+        "dropped": 0,
+        "peak": 2,
+        "events": 126,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 114,
+          "p95": 217.15,
+          "p99": 313.75
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 20.642,
+        "eventsPerSecond": 6104.178,
+        "retained": {
+          "pending": 0,
+          "threads": 126,
+          "speakers": 126,
+          "seen": 126
+        }
+      },
+      "gathering": {
+        "drafts": 567,
+        "delivered": 567,
+        "dropped": 0,
+        "peak": 9,
+        "events": 567,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 90.411,
+          "p95": 126.411,
+          "p99": 254.622
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 71.72,
+        "eventsPerSecond": 7905.8,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 567
+        }
+      },
+      "crowded": {
+        "drafts": 2000,
+        "delivered": 2000,
+        "dropped": 0,
+        "peak": 32,
+        "events": 2000,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 88.706,
+          "p95": 111.588,
+          "p99": 162.556
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 257.793,
+        "eventsPerSecond": 7758.166,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 2000
+        }
+      },
+      "burst": {
+        "drafts": 2032,
+        "delivered": 2000,
+        "dropped": 32,
+        "peak": 64,
+        "events": 2070,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 66.45,
+          "p95": 94.466,
+          "p99": 196.466
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 220.555,
+        "eventsPerSecond": 9385.397,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 2048
+        }
+      }
+    }
+  },
+  {
+    "load": 2000,
+    "seed": 83,
+    "observed": 2000,
+    "processed": 4763,
+    "delivered": 4693,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 1110,
+    "profileBytes": 746,
+    "elapsedMs": 956.205,
+    "processCpuMs": 780,
+    "sampledPeakRssMiB": 266.535,
+    "retainedHeapMiB": 64.119,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 8.586,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 126,
+        "delivered": 126,
+        "dropped": 0,
+        "peak": 2,
+        "events": 126,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 87.1,
+          "p95": 164.55,
+          "p99": 306.45
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 16.648,
+        "eventsPerSecond": 7568.295,
+        "retained": {
+          "pending": 0,
+          "threads": 126,
+          "speakers": 126,
+          "seen": 126
+        }
+      },
+      "gathering": {
+        "drafts": 567,
+        "delivered": 567,
+        "dropped": 0,
+        "peak": 9,
+        "events": 567,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 93.256,
+          "p95": 138.056,
+          "p99": 191.067
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 75.569,
+        "eventsPerSecond": 7503.077,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 567
+        }
+      },
+      "crowded": {
+        "drafts": 2000,
+        "delivered": 2000,
+        "dropped": 0,
+        "peak": 32,
+        "events": 2000,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 105.622,
+          "p95": 255.806,
+          "p99": 3613.494
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 467.752,
+        "eventsPerSecond": 4275.774,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 2000
+        }
+      },
+      "burst": {
+        "drafts": 2032,
+        "delivered": 2000,
+        "dropped": 32,
+        "peak": 64,
+        "events": 2070,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 101.1,
+          "p95": 192.75,
+          "p99": 373.825
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 341.027,
+        "eventsPerSecond": 6069.894,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 2048
+        }
+      }
+    }
+  },
+  {
+    "load": 2000,
+    "seed": 271,
+    "observed": 2000,
+    "processed": 4763,
+    "delivered": 4693,
+    "dropped": 70,
+    "stale": 0,
+    "expired": 32,
+    "unaccounted": 0,
+    "peak": 64,
+    "reloads": 1115,
+    "profileBytes": 747,
+    "elapsedMs": 881.907,
+    "processCpuMs": 750,
+    "sampledPeakRssMiB": 266.441,
+    "retainedHeapMiB": 64.472,
+    "meters": {
+      "idle": {
+        "drafts": 0,
+        "delivered": 0,
+        "dropped": 0,
+        "peak": 0,
+        "events": 0,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "drainedByVirtualSeconds": 0,
+        "elapsedMs": 8.741,
+        "eventsPerSecond": 0,
+        "retained": {
+          "pending": 0,
+          "threads": 0,
+          "speakers": 0,
+          "seen": 0
+        }
+      },
+      "ordinary": {
+        "drafts": 126,
+        "delivered": 126,
+        "dropped": 0,
+        "peak": 2,
+        "events": 126,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 126.35,
+          "p95": 313.3,
+          "p99": 426.35
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 23.705,
+        "eventsPerSecond": 5315.267,
+        "retained": {
+          "pending": 0,
+          "threads": 126,
+          "speakers": 126,
+          "seen": 126
+        }
+      },
+      "gathering": {
+        "drafts": 567,
+        "delivered": 567,
+        "dropped": 0,
+        "peak": 9,
+        "events": 567,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 95.2,
+          "p95": 138.433,
+          "p99": 210.856
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 78.25,
+        "eventsPerSecond": 7245.96,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 567
+        }
+      },
+      "crowded": {
+        "drafts": 2000,
+        "delivered": 2000,
+        "dropped": 0,
+        "peak": 32,
+        "events": 2000,
+        "causes": {},
+        "normalizedRequestMicroseconds": {
+          "p50": 111.091,
+          "p95": 233.656,
+          "p99": 950.378
+        },
+        "drainedByVirtualSeconds": 20,
+        "elapsedMs": 385.827,
+        "eventsPerSecond": 5183.672,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 2000
+        }
+      },
+      "burst": {
+        "drafts": 2032,
+        "delivered": 2000,
+        "dropped": 32,
+        "peak": 64,
+        "events": 2070,
+        "causes": {
+          "capacity": 38,
+          "no-eligible-reply": 38,
+          "expired": 32
+        },
+        "normalizedRequestMicroseconds": {
+          "p50": 94.138,
+          "p95": 161.1,
+          "p99": 291.578
+        },
+        "drainedByVirtualSeconds": 26,
+        "elapsedMs": 331.406,
+        "eventsPerSecond": 6246.106,
+        "retained": {
+          "pending": 0,
+          "threads": 256,
+          "speakers": 512,
+          "seen": 2048
+        }
+      }
+    }
+  }
+]

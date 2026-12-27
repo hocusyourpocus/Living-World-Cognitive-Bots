@@ -1,0 +1,150 @@
+{
+  "forms": 36000,
+  "concepts": 3360,
+  "rows": [
+    [
+      "who wants to do soul wars?",
+      "invite/self/soul wars//0/",
+      "invite/requested",
+      "maybe in a bit"
+    ],
+    [
+      "what level do i need for fly fishing?",
+      "requirement/self///0/",
+      "uncertain/requirement",
+      "not sure about that"
+    ],
+    [
+      "where can i find goblins?",
+      "sighting/self/goblin//0/",
+      "seen/goblin/lumbridge",
+      "last saw one near lumbridge"
+    ],
+    [
+      "u still there?",
+      "presence/self///0/",
+      "social/here",
+      "yeah i'm here"
+    ],
+    [
+      "any advice on fly fishing?",
+      "actionAdvice/self/fly fishing//0/",
+      "tip/fly fishing/feather",
+      "try feathers"
+    ],
+    [
+      "are you on dragon slayer?",
+      "quest/self/dragon slayer//0/",
+      "quest/rune mysteries",
+      "no, i'm doing rune mysteries"
+    ],
+    [
+      "hey are you training magic?",
+      "training/self/magic//0/",
+      "activity/fishing",
+      "just fishing right now"
+    ],
+    [
+      "pc rune scim",
+      "price/self/rune scimitar//0/",
+      "price/rune scimitar//19033",
+      "it's 19033 each"
+    ],
+    [
+      "wtb 3 rune 2h swords",
+      "buy/self/rune 2h sword//3/",
+      "stock/rune 2h sword/3",
+      "3 if that works"
+    ],
+    [
+      "just got a level",
+      "recognize/self///0/",
+      "social/encourage",
+      "nice one!"
+    ],
+    [
+      "brb",
+      "pause/self///0/",
+      "social/pause/",
+      "take your time"
+    ],
+    [
+      "see u later",
+      "farewell/self///0/",
+      "social/farewell/",
+      "take care"
+    ],
+    [
+      "sell me a rune scim",
+      "buy/self/rune scimitar//0/",
+      "stock/rune scimitar/2",
+      "i've got 2 spare"
+    ],
+    [
+      "how high are you aiming in fishing?",
+      "goal/self/fishing//0/",
+      "goal/fishing/76",
+      "aiming for 76"
+    ],
+    [
+      "pc?",
+      "clarify/self///0/activity",
+      "ask/activity",
+      "what are you doing?"
+    ],
+    [
+      "selling lobsters?",
+      "buy/self/lobster//0/",
+      "ask/quantity",
+      "how many do you need?"
+    ],
+    [
+      "selling lobsters",
+      "sell/self/lobster//0/",
+      "decline-buy",
+      "not buying right now"
+    ],
+    [
+      "im back",
+      "welcome/self///0/",
+      "social/welcome/",
+      "wb"
+    ],
+    [
+      "how do i get to draynor bank?",
+      "directions/self/draynor bank//0/",
+      "near/draynor bank/draynor market",
+      "it's near draynor market"
+    ],
+    [
+      "working on your cooking?",
+      "training/self/cooking//0/",
+      "activity/fishing",
+      "training fishing"
+    ],
+    [
+      "what are you grinding?",
+      "training/self/fishing//0/",
+      "activity/fishing",
+      "training fishing"
+    ],
+    [
+      "ignore my last message",
+      "cancel/self///0/",
+      "",
+      ""
+    ],
+    [
+      "which way to draynor bank?",
+      "directions/self/draynor bank//0/",
+      "near/draynor bank/draynor market",
+      "it's near draynor market"
+    ],
+    [
+      "what level are you in wc?",
+      "level/self/woodcutting//0/",
+      "level/woodcutting/44",
+      "44 woodcutting"
+    ]
+  ]
+}

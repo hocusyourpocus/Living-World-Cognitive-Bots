@@ -1,0 +1,19 @@
+Feature,System,Behavior,Evidence,Method
+1.3.1,Personality,"Traits, priorities and tone after reloads","v13-test-dialogue, year, dialogue-routing",Deterministic players and profiles
+1.3.2,Conversation,"Addressed replies, speaker isolation, preference and goal recall, follow-ups, queue budgets","v11-test-router, soakchat-single, soakchat-burst, v13-burst, dialogue-routing, direct dispatch",Controller and scheduler with scripted input
+1.3.3,Relationships,"Returning friends and rivals, trust after cooperation, fair refusals","v12-test-peers, v12-test-prior, year, social",Deterministic players and profiles
+1.3.4,Trade,"Negotiated lots, collateral, rejection, withdrawal and single settlement","v12-test-trading, trade-review-regression, soaktrade-boundaries, peer-ledger, player-ledger",Native policies with controlled containers and escrow
+1.3.5,Cooperative training and races,"Teams, invitations, races, group commitments, verified individual contributions and ties","v12-test-team, v13-group-test, social, social handoff, 61 edge checks","Observed XP doubles, separate native handler checks"
+1.3.6,Resident approaches,"Crowded room greetings, opt-outs, pending speech, priority and area cooldowns","soakchat, dialogue-routing, social, crowd scheduler",Synthetic proximity and player availability
+1.3.7,Social memory,"Per-contact information, expiry, 32-contact bounds and reload behavior","year, v13-test-dialogue, v13-group-test, social",Serialized scripted state
+1.3.8,Local information,"First-hand information, contact privacy and remembered seller tips","v13-group-test, v12-test-peers, peer-ledger, v13-test-dialogue",Controlled player and peer events
+1.4.1,Goals and progression,"24 skill eligibility, caps, quest changes, stale goals and unlocked choices","skills, workflows, integration, injected selection waves",Selection and dispatch only. Earned progression recorded separately.
+1.4.2,"Supplies, Fishing and Cooking","Shared outings, interruption, level rules, 15 recipes, partner evidence, full inventories and burns","outing, workflows, Java native handlers",Controlled fixtures and detached game skill actions
+1.4.3,Banking and inventory,"Banked deficits, retries, transfer failure, slot and reserve accounting","workflows, integration, Java container actions, edge",Controlled inventory and actual detached containers
+1.4.4,Equipment,"Requirements, affordability, bank and held alternatives, equip failure","journey, Java handlers, edge",Controlled choices and equipment containers
+1.4.5,Travel and recovery,"Failed legs, deferred path budgets, route fallback and interrupted goals","journey, edge",Controlled location and path observations
+1.4.6,Combat and survival,"Retreat, danger memory, death summary, delayed UI, respawn and equipment","journey, edge","Synthetic hazard and UI state, separate native smoke"
+1.4.7,Quest access,"Restricted training, resumption, quest changes, order revalidation","skills, integration, workflows, edge, planning",No quest unlock rewards inferred
+1.4.8,Trade and Grand Exchange,"Order lifecycle, receipts, repricing, supplies protected from sale, ledger conservation","market, edge, peer-ledger, player-ledger, horizon","Finite economic models, controlled orders and peer offers"
+1.4.9,Minigames,"Spotlight, five games or tiers, interruption, reward caps, reload and clock changes","community, integration, edge",Controlled participants and ledger
+1.4.10,Population,"Absences, returns, caps, newcomers, retirements and wealth ownership","community, horizon",Modelled careers and independent economy scenarios

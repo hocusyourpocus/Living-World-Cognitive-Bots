@@ -1,0 +1,5 @@
+ purse27.handler=new Bridge()
+ var Probe16=Java.extend(J('kotlin.jvm.functions.Function2'),{invoke:function(p,args){purse27.command(p,args);return UNIT}})
+ var Claims16=Java.extend(J('kotlin.jvm.functions.Function2'),{invoke:function(p,args){purse27.claims(p);return UNIT}})
+ if(!mapping.get('gp16'))mapping.register(new Cmd('gp16',J(cmd+'Privilege').STANDARD,'::gp16','Private pouch inspector.',new Probe16()))
+ if(!mapping.get('claimcoins'))mapping.register(new Cmd('claimcoins',J(cmd+'Privilege').STANDARD,'::claimcoins','Claim previously deferred awards.',new Claims16()))

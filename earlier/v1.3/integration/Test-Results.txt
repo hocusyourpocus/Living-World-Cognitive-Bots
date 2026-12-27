@@ -1,0 +1,217 @@
+LIVING WORLD  /  COGNITIVE BOTS 1.3
+Windows release checks  |  V12.8 Bot Fixes Testing 1  |  Client V3
+
+LIVE WORLD AND CLIENT
+
+An isolated game server and one Client V3 ran on local loopback. A script
+controlled the client through login, travel, nearby public chat and status
+commands. The private test database used synthetic accounts, a population
+target of 500 and overlapping activity windows. Sampling began when 500
+distinct artificial actors were present. The count includes temporary
+actors and can vary as residents enter and leave.
+
+Elapsed time on original timer           7,202.1 seconds
+Time between first and last samples      7,203.1 seconds
+Game ticks after first 500                11,820
+Population samples                        1,436
+Range of active artificial actors         485 to 508
+Mean active artificial actors             499.8
+Samples with duplicate bot IDs            0
+Samples with the test player online       1,436
+Observed server heap in use, peak         1,546 MiB
+Largest interval between samples          7.296 seconds
+Adjacent samples with unchanged tick      1
+Client disconnects                        0
+
+The revised endurance requirement was two consecutive hours. The same
+run continued from the first 500-actor reading without a timer reset.
+The longer 12-hour test was deferred. All times below are real minutes.
+Heap columns use MiB. P10 shows the lower tenth percentile of samples.
+
+  Minutes    Mean bots      ms/tick      Heap P10    Median       Peak
+    0 -  15        498.7       605.70        1169       1289       1463
+   15 -  30        500.0       603.29        1228       1328       1511
+   30 -  45        500.0       603.96        1275       1352       1504
+   45 -  60        500.0       606.19        1303       1369       1530
+   60 -  75        500.0       607.77        1290       1356       1537
+   75 -  90        500.0       615.60        1301       1366       1543
+   90 - 105        500.0       606.45        1298       1352       1543
+  105 - 120        500.0       627.97        1313       1384       1546
+
+The last 15 minutes included a second load test. Ticks averaged 628 ms
+in that window, up from 606 ms in the first. The samples showed no
+lasting stall or clear sign of an unbounded leak during the two hours.
+One sample repeated tick 8,789 after 7.296 seconds. The next showed
+8,794. A delayed Prayer conversation appeared
+in the client transcript. The game and client recovered without a reset.
+The measurements do not establish the cause of that pause or rule out
+a slower leak over longer sessions.
+
+PUBLIC CHAT
+
+Main script inputs                         163
+Immediate client echoes                    132
+Replies from intended resident in window   131
+Inputs without an immediate echo           31
+Those replayed successfully                31
+Delayed original replies verified later    1
+Unanswered when resident left view         1
+Resident names addressed by main script    36
+
+I counted a reply only when the in-game transcript contained the player's
+outgoing line followed by speech from the addressed resident. Some
+scripted keystrokes did not appear as sent chat. Those prompts were
+retried during quiet intervals, using another nearby resident if needed.
+The original attempts and the retries were logged separately. The replies
+were checked for attribution. The counts alone cannot establish that every
+phrase sounded natural. Bot conversations advanced across the run.
+A greeting preference request expired when the target left view. No
+reply was shown from the absent resident. In a follow-up
+with the same resident the requested setting changed and could be read
+back. The delayed Prayer conversation was also successfully repeated.
+
+The first live trial caught two silent replies. Residents now understand
+the present-tense question "What am I training?" and respond to a request
+for a price when they have just said they have nothing spare. Both fixes
+were checked again in the game engine and live chat.
+
+Final server counters from the local client
+
+  Player replies 175 | expired 1 | queue full 0
+  Remembered trades 1 | integration errors 0
+  Meetings 6702 | exchanges 2867 | races 8 | results 0
+  Peer sales 0 | swaps 0 | gifts 0 | errors 0
+  Groups 0 | started 0 | goals or races completed 0
+  Teams | active 2 | started 12 | peer teams 10 | completed 0
+  Greetings 19 | answers 0 | follow-ups 0
+  Direct trades | opened 1 | rejected 0 | errors 0
+  Cognitive bots 1.3 | ON | decisions 46156 | route choices 2846
+
+In the 500-target run, no duplicate IDs, positive social error counters or
+active-run exception matches were found in the recorded logs. The
+server's normal shutdown interrupts are outside that log check.
+
+ADDITIONAL 1,800-BOT LOAD CHECK
+
+A separate local world used the identical server candidate. The original
+500-target world continued uninterrupted. No launcher limit was changed.
+The temporary test world's resident target and advanced bot configuration
+were set to 1,800. These counts include temporary actors during turnover.
+From the first roster sample to at least 1,800 distinct bots took 356.8 seconds.
+A short load check followed.
+
+Post-target sampling span                283.2 seconds
+Live actor range                         1,775 to 1,806
+Mean active count                        1,797.3
+Samples at exactly 1,800                 46 of 57
+Final consecutive 1,800-ID readings      46 over 227.6 seconds
+Mean tick in that final interval         620.2 ms
+Samples with client present              57 of 57
+Mean interval per game tick              623.8 ms
+Sampled server heap peak                 2,044 MiB
+Immediate player echoes and replies      23 and 23
+Player probe attempts                    23
+Client disconnects                       0
+Log exception matches                    0
+
+During startup 3 snapshots differed in total actors and distinct
+IDs (232/231, 471/470, 1582/1580). These samples read the active roster
+during spawning. The cause was not established. After first reaching
+the target there were 0 such mismatches. A parallel
+name check confirmed in 43 snapshots that there were 1,800 distinct names
+and IDs simultaneously. A separate
+controlled Java test registered 1,800 distinct actors. Over 6,000
+social ticks it recorded 1,701 conversations, 50 player replies
+and zero social errors. Its simulated hour excludes unrelated game work.
+
+The launcher still accepts up to 500 bots. Keep that limit for everyday
+use until a longer test establishes stability at 1,800.
+
+CONTROLLED TESTS
+
+* Java 11 ran 500 real AIPlayer actors for 144,000 social ticks, one
+  accelerated day. All 144 population checks found 500. All 500 actors
+  took part. 90,767 meetings, 42,557 completed exchanges,
+  1,200 direct goal replies and zero social integration errors. This test
+  supplied positions and XP events, with ordinary world turnover paused.
+* Thirty simulated days with 500 resident actors and ten scripted player
+  actors covered 3,299,592 meetings, 1,187,936 conversations,
+  33,935 group starts, 8,643 group races and
+  17,513 completed group goals or races. All residents took
+  both conversational roles. The 32-contact limit held. Ticks, movement
+  and progress were supplied by the harness.
+* A separate simulated year exercised 500 social profiles, 456,000
+  scripted interactions and 6,000 JSON reloads. All 500 retained their
+  recurring friend and rival. 615 focused social checks passed.
+* Ten simultaneous scripted players submitted 100 bursts in a crowd of
+  500. All 1,000 addressed replies reached the right speaker and listener.
+  A different four-player test kept 64 replies and interests separate
+  while addressing the same trainee. These used simulated player objects.
+* The assembled dialogue passed 486 checks after updating its previous
+  version's source comparison. All 14 regression suites passed. The 18
+  new group and local-chat cases include interrupted invitations, race
+  ties, stale tips, same-area limits and speaker changes.
+* In the real engine, 74 interaction checks, 30 peer-trade checks and
+  19 group checks passed. Three server restart tests verified saved
+  results, contacts, combined progress, greeting preferences and trading.
+  The earlier test expected immediate friendship after two joint goals.
+  This resident was an acquaintance at that point and became a friend
+  after a third shared goal. Both stages were checked in the updated test.
+
+TRADING
+
+The two-hour run recorded 12 pair starts and eight races. None recorded
+a finish. The same run did not record any spontaneous
+groups of three or more, bot sales, swaps or gifts. The
+separate group and trading scenarios below established behavior under
+controlled conditions. Frequency in an ordinary world needs more study.
+
+* In the live client with 500 active bots, Cedar 1091 offered three logs
+  for 118 gp and accepted 116 gp after bargaining. Both native trade
+  screens showed three logs. The test player started with 5,000 gp.
+  The saved inventory shows three logs and 4,884 gp. The seller recalled
+  the trade in conversation and retained the completed trade timestamp.
+* A separate Java market test placed 500 AIPlayer actors at the Exchange
+  and seeded stock, cash, demand and availability once. With other world
+  updates paused, the release scheduler selected its own partners for
+  4,000 social ticks (40 simulated minutes). There were 44 proposals,
+  23 counteroffers, 19 cash trades, 17 swaps and eight refusals.
+  All 72 participants who changed inventory had matching trade memories.
+  At nine checks the aggregate balances remained 106,800 gp, 1,000 logs
+  and 83 pure essence. No gifts occurred in that scenario.
+* A separate engine fixture completed a three-log purchase for 109 gp after bargaining,
+  a three-log barter for one pure essence, and a trusted one-item gift.
+  A low bid was rejected and a stale proposal expired. Inventory, coins,
+  gift limits, surplus and memory were checked again after restart.
+* With simulated inventories and the release trade logic, 150,000 paid
+  exchanges, 50,000 swaps, 50,000 gifts and 125,000 negative scenarios
+  checked balances, ownership, reserves, interruptions, stale prices,
+  capacity, player priority and repeated transfers. Zero ledger errors.
+* A second 500-resident simulation with 96 player actors opened and
+  closed 256,000 player trades. 136,532 settled and 119,468 ended without
+  transfer. All 16,000 extra requests at capacity received a busy reply.
+  Test inventories were reset between scenarios. Stress counts describe
+  controlled cases and are separate from spontaneous trading in the game.
+
+STABILITY AND INSTALLATION
+
+* On 1.2.2 the V3 decoder reproduced the empty tick-zero world list and
+  the gnpov1 failure. With 1.3 the list loaded and 512 movement, mask and
+  neighbor combinations decoded correctly including follow-up frames.
+* The bot registry passed 400,000 concurrent update cycles and 60,000
+  snapshot checks. Of 500 mixed pulse entries, the sweep stopped exactly
+  the 250 expected and retained the remaining 250.
+* Launcher 0.2.8 build 2 passed 69 offline compatibility assertions on
+  the original, replaced and restored server. Its own methods accepted
+  500 bots at 1.0 XP, rejected 501 and 1,800, and left ten other fixture
+  files unchanged. This used synthetic metadata and the bundled runtime.
+  GitHub delivery and automatic launcher updates were outside this test.
+* The Windows installer passed on disposable copies of Testing 1,
+  1.2, 1.2.1 and 1.2.2. All 17,829 installed entries matched
+  the release candidate. Repeat installation, exact backup restoration
+  and refusal of modified archives, payloads or backups were verified.
+  Server-only restoration keeps subsequent gameplay saves.
+
+This patch contains the social script changes, chat dispatch changes,
+three server stability fixes and the new bot registry helper. It contains
+no user world, test harness, game server or client archive.

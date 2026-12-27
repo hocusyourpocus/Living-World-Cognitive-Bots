@@ -1,0 +1,84 @@
+{
+  "A": {
+    "server": "7131da562f9693b730fa8e5fc5cfc4f0d1d8b416e07f6d561c70dce32abd80d5",
+    "script": "92095bf6e003cdc608f46c87a3a49da13ad42679c2446dd9fd52f68383102f19",
+    "localEconomy": "96624307e25e5b70b8a3a637ff3b39d026555c1c41614701d103b6268a189612",
+    "controller": "cc6dbfe2fbe684e6ca292ee1b0c201c7469d8826d20548e55a7fa823348593f8",
+    "entries": 17829
+  },
+  "B": {
+    "server": "9b7c709d84c291c656226fdf797eca9f5fedf4dfeb666579e5b6d52774732e36",
+    "script": "f777f7ae27a67d9c88f9664f360f8f81b2c660e3f0c985e41a8cd7d0e55afdf7",
+    "localEconomy": "2b3a6b7dbfed49448253ff13b37725d496b3db90784b5255ad55a860628f385e",
+    "controller": "764ffaeca1cbffae8bd98893815b90db683d10bc9e010d6ffc5f747946135002",
+    "entries": 17830,
+    "modules": {
+      "gp.js": "378d571a9545b5f2b7cd919466b96b770d5756cf6e8fcb161ae6880cec0cc800",
+      "groups.js": "75e04ddd25299673c09c3b2a95daafbbc64c75bd08f860a0eaad37e73d0c179a",
+      "history.js": "eda6c0860ab8015f7dc5d1bb090940112b42773cd974f87bd9e5182a588ef1b4",
+      "mind.js": "e346638b38e8e52fc8073619d0d81d28d62b32f276f5f66642c116afedd687d8"
+    },
+    "normalized": "8890be1d7c73ba0560e5088e1b741d76f2071a0b9e6229d5191b25a47f179a2d",
+    "changed": {
+      "core/game/node/entity/player/link/request/trade/TradeModule.class": "33194b56984a563de0606f73f53a452be5550f3a3f0dbd5e46b809fe1d663e19",
+      "core/game/container/Container.class": "092dd22131ec1814fe7a0119a44e53a159ff553c1362b7d9fbf41428d23ba2a7",
+      "content/global/handlers/iface/ge/StockMarket.class": "6ab650d8ad548d3467e171db96c6f59c62f970c43f826c6b42a3086ab0a50f01",
+      "content/global/handlers/iface/ge/StockMarket$Companion.class": "230680f63786d154bfb25178c0b33e237d65560ef959155810971577fff0c626",
+      "core/game/ge/GrandExchange$Companion.class": "b780fa9cd3e28cefd603b770e282087483ecdde16d164168a486afc109f44f4c",
+      "core/game/system/command/sets/LocalEconomy.class": "2b3a6b7dbfed49448253ff13b37725d496b3db90784b5255ad55a860628f385e",
+      "core/game/system/MoneyPouch.class": "338f3f25478cf28ad79e7b42f9d715c4af0c46ba9dd26b325f007a7a77a85e81",
+      "local/livingworld/Autonomy11.js": "f777f7ae27a67d9c88f9664f360f8f81b2c660e3f0c985e41a8cd7d0e55afdf7",
+      "core/game/system/MoneyPouch$Request.class": "c31a433f46b11529abb39ed080fe423a0bde586c55e6a495d369db46374b1051"
+    }
+  },
+  "O": {
+    "server": "fa642596370601ab1157430152244a27b1d1bccefcad06668c6261e7117edaef",
+    "script": "0c6d190f249195827666f501f24fc03172aaf35a3268b136e329ddcc2ab1c880",
+    "localEconomy": "2b3a6b7dbfed49448253ff13b37725d496b3db90784b5255ad55a860628f385e",
+    "controller": "764ffaeca1cbffae8bd98893815b90db683d10bc9e010d6ffc5f747946135002",
+    "entries": 17830,
+    "modules": {
+      "gp.js": "378d571a9545b5f2b7cd919466b96b770d5756cf6e8fcb161ae6880cec0cc800",
+      "groups.js": "75e04ddd25299673c09c3b2a95daafbbc64c75bd08f860a0eaad37e73d0c179a",
+      "history.js": "eda6c0860ab8015f7dc5d1bb090940112b42773cd974f87bd9e5182a588ef1b4",
+      "mind.js": "e346638b38e8e52fc8073619d0d81d28d62b32f276f5f66642c116afedd687d8"
+    },
+    "normalized": "8890be1d7c73ba0560e5088e1b741d76f2071a0b9e6229d5191b25a47f179a2d",
+    "changed": {
+      "core/game/node/entity/player/link/request/trade/TradeModule.class": "33194b56984a563de0606f73f53a452be5550f3a3f0dbd5e46b809fe1d663e19",
+      "core/game/container/Container.class": "092dd22131ec1814fe7a0119a44e53a159ff553c1362b7d9fbf41428d23ba2a7",
+      "content/global/handlers/iface/ge/StockMarket.class": "6ab650d8ad548d3467e171db96c6f59c62f970c43f826c6b42a3086ab0a50f01",
+      "content/global/handlers/iface/ge/StockMarket$Companion.class": "230680f63786d154bfb25178c0b33e237d65560ef959155810971577fff0c626",
+      "core/game/ge/GrandExchange$Companion.class": "b780fa9cd3e28cefd603b770e282087483ecdde16d164168a486afc109f44f4c",
+      "core/game/system/command/sets/LocalEconomy.class": "2b3a6b7dbfed49448253ff13b37725d496b3db90784b5255ad55a860628f385e",
+      "core/game/system/MoneyPouch.class": "338f3f25478cf28ad79e7b42f9d715c4af0c46ba9dd26b325f007a7a77a85e81",
+      "local/livingworld/Autonomy11.js": "0c6d190f249195827666f501f24fc03172aaf35a3268b136e329ddcc2ab1c880",
+      "core/game/system/MoneyPouch$Request.class": "c31a433f46b11529abb39ed080fe423a0bde586c55e6a495d369db46374b1051"
+    }
+  },
+  "C": {
+    "server": "54b305e6b84e70961686deaa10512884b659e0def276bfcfbf0d54f20484c02b",
+    "script": "8890be1d7c73ba0560e5088e1b741d76f2071a0b9e6229d5191b25a47f179a2d",
+    "localEconomy": "2b3a6b7dbfed49448253ff13b37725d496b3db90784b5255ad55a860628f385e",
+    "controller": "764ffaeca1cbffae8bd98893815b90db683d10bc9e010d6ffc5f747946135002",
+    "entries": 17830,
+    "modules": {
+      "gp.js": "378d571a9545b5f2b7cd919466b96b770d5756cf6e8fcb161ae6880cec0cc800",
+      "groups.js": "75e04ddd25299673c09c3b2a95daafbbc64c75bd08f860a0eaad37e73d0c179a",
+      "history.js": "eda6c0860ab8015f7dc5d1bb090940112b42773cd974f87bd9e5182a588ef1b4",
+      "mind.js": "e346638b38e8e52fc8073619d0d81d28d62b32f276f5f66642c116afedd687d8"
+    },
+    "normalized": "8890be1d7c73ba0560e5088e1b741d76f2071a0b9e6229d5191b25a47f179a2d",
+    "changed": {
+      "core/game/node/entity/player/link/request/trade/TradeModule.class": "33194b56984a563de0606f73f53a452be5550f3a3f0dbd5e46b809fe1d663e19",
+      "core/game/container/Container.class": "092dd22131ec1814fe7a0119a44e53a159ff553c1362b7d9fbf41428d23ba2a7",
+      "content/global/handlers/iface/ge/StockMarket.class": "6ab650d8ad548d3467e171db96c6f59c62f970c43f826c6b42a3086ab0a50f01",
+      "content/global/handlers/iface/ge/StockMarket$Companion.class": "230680f63786d154bfb25178c0b33e237d65560ef959155810971577fff0c626",
+      "core/game/ge/GrandExchange$Companion.class": "b780fa9cd3e28cefd603b770e282087483ecdde16d164168a486afc109f44f4c",
+      "core/game/system/command/sets/LocalEconomy.class": "2b3a6b7dbfed49448253ff13b37725d496b3db90784b5255ad55a860628f385e",
+      "core/game/system/MoneyPouch.class": "338f3f25478cf28ad79e7b42f9d715c4af0c46ba9dd26b325f007a7a77a85e81",
+      "local/livingworld/Autonomy11.js": "8890be1d7c73ba0560e5088e1b741d76f2071a0b9e6229d5191b25a47f179a2d",
+      "core/game/system/MoneyPouch$Request.class": "c31a433f46b11529abb39ed080fe423a0bde586c55e6a495d369db46374b1051"
+    }
+  }
+}

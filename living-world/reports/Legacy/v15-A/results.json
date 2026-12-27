@@ -1,0 +1,1969 @@
+{
+  "version": 1,
+  "build": "9c8171de4d3a9cb03b5fd750f48c4e58a4c1a1a30542e928e18f011d6d6c0dba",
+  "mode": "all",
+  "engine": "v24.24.0",
+  "checks": {
+    "P0.01": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "emptyStart": true,
+        "audit": [
+          [
+            "write",
+            "sample.json"
+          ],
+          [
+            "read",
+            "sample.json"
+          ]
+        ],
+        "rejectedPaths": [
+          "../fake-project",
+          "../fake-launcher",
+          "../fake-save",
+          "../other-log",
+          "../integration/output",
+          "bad/path",
+          "bad\\path",
+          "<private-run>/isolation/forbidden"
+        ],
+        "mode": "In-memory core, directory-scoped runner"
+      }
+    },
+    "P0.02": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "unavailable": [
+          "Date",
+          "process",
+          "require",
+          "fetch",
+          "XMLHttpRequest",
+          "WebSocket",
+          "setTimeout",
+          "setInterval",
+          "performance",
+          "Java",
+          "Packages",
+          "Deno",
+          "Buffer",
+          "Math.random"
+        ],
+        "clock": "virtual",
+        "runtimeInputs": [
+          "language/lex.js",
+          "core/voice.js",
+          "core/adapt.js",
+          "core/parse.js",
+          "core/speech.js",
+          "core/chat.js"
+        ]
+      }
+    },
+    "P0.03": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "equalBytes": true,
+        "sha256": "657bd57e7c9bb3f2ebfc4fc7a67b5e1a1298a72cea235c94fe8254b300d5cca3"
+      }
+    },
+    "P0.04": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "before": "5b56d920798486296d7b957837fc90acc4267c692548591e077c6274107c7092",
+        "after": "5b56d920798486296d7b957837fc90acc4267c692548591e077c6274107c7092",
+        "samples": [
+          "Not sure about that",
+          "maybe in a bit."
+        ]
+      }
+    },
+    "P0.05": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "missing": [
+          "not sure about that",
+          "i don't have an offer right now.",
+          "heya"
+        ],
+        "unsupported": "rejected"
+      }
+    },
+    "P0.06": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "stop": {
+          "outcome": "paused",
+          "at": 1,
+          "emitted": 125
+        },
+        "resumed": {
+          "outcome": "complete",
+          "at": 4,
+          "emitted": 500
+        },
+        "uninterrupted": {
+          "outcome": "complete",
+          "at": 4,
+          "emitted": 500
+        },
+        "sha256": "d8b3f4f3c9465fc1e712a492ae8ca58e328d4b3bf771a4ec2646844eea06f722"
+      }
+    },
+    "P0.07": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "seal": {
+          "holdout.json": "5f8fccf8e5d969f6a1dc0f61c29d7202718812c4181a19877a8e3ab79c7b895a",
+          "pilot.json": "3e214ec3216d9f30f03eb465929af780582e2d2a39bb1cbf7d9cd7075aff319f",
+          "control.js": "866998dbbde9ce66e482d4782c20c42d2e3d4b0dba1bf74ecccceaece5c6efad",
+          "rules.json": "49e5a2cf22e8258a5b46e599b55ce98274d611fac7ef12a13138537acf6886b5"
+        },
+        "changedCopiesRejected": 4,
+        "comparison": "synthetic template"
+      }
+    },
+    "P0.08": {
+      "suite": "isolation",
+      "status": "Passed",
+      "metrics": {
+        "counts": {
+          "Skilling": 20,
+          "Trading": 20,
+          "Combat": 20,
+          "Minigames": 20,
+          "Friends": 20,
+          "Crowds": 20
+        },
+        "total": 120,
+        "heldOutFamilies": 24,
+        "minimumNormalizedEditDistance": 0.38095238095238093,
+        "overlap": 0
+      }
+    },
+    "P1.01": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "meanings": [
+          "buy/self/lobster//0/",
+          "buy/self/lobster/raw/0/",
+          "buy/self/lobster/cooked/0/"
+        ],
+        "item377": {
+          "topic": "lobster",
+          "prep": "raw"
+        },
+        "item379": {
+          "topic": "lobster",
+          "prep": "cooked"
+        }
+      }
+    },
+    "P1.02": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "wc": "woodcutting",
+        "cw": "castle wars",
+        "pc": [
+          "clarify",
+          "price",
+          "pest control"
+        ]
+      }
+    },
+    "P1.03": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "quantities": {
+          "1k": 1000,
+          "1.5k": 1500,
+          "15k": 15000,
+          "1,000": 1000,
+          "2.345m": 2345000
+        },
+        "malformed": 12,
+        "protectedNames": 4,
+        "reviewedTypos": 2
+      }
+    },
+    "P1.04": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "embedded": 6,
+        "multiword": 4
+      }
+    },
+    "P1.05": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "approved": [
+          "item.spindle"
+        ],
+        "withheld": [
+          "location.newtown"
+        ],
+        "unsupported": 3
+      }
+    },
+    "P1.06": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "diff": {
+          "added": [],
+          "removed": [
+            "item.spool"
+          ],
+          "renamed": [
+            "item.spindle"
+          ],
+          "skipped": [
+            "item.spool"
+          ]
+        },
+        "invalidRejected": 3,
+        "concepts": 3360,
+        "forms": 36000,
+        "rebuilt": true,
+        "coverage": {
+          "entries": 36000,
+          "concepts": 3360,
+          "previous": 1974,
+          "unchangedSenses": 1974,
+          "newForms": 34026,
+          "channels": {
+            "public": 14953,
+            "private": 14953,
+            "clan": 14954,
+            "overhead": 14953
+          },
+          "inputOnly": 21046,
+          "typedPrompts": 20979,
+          "replyChoices": 2071,
+          "lookups": 36000,
+          "permissionChecks": 144000,
+          "bySource": {
+            "foundation": 1974,
+            "patterns": 23050,
+            "equipment": 6214,
+            "chatwords": 2169,
+            "activities": 2593
+          },
+          "byKind": {
+            "skill": 3649,
+            "activity": 1145,
+            "activity / talk": 1,
+            "location": 6539,
+            "item": 16896,
+            "resource": 16,
+            "creature": 2273,
+            "quest": 380,
+            "talk": 2469,
+            "concept": 403,
+            "action": 2229
+          },
+          "byUse": {
+            "term": 12949,
+            "doing": 384,
+            "eta": 230,
+            "training": 506,
+            "goal": 552,
+            "advice": 736,
+            "level": 828,
+            "why": 322,
+            "invite": 897,
+            "context": 1,
+            "meet": 794,
+            "directions": 1191,
+            "position": 1587,
+            "location": 1985,
+            "buy": 2980,
+            "sell": 2481,
+            "price": 4413,
+            "sighting": 1560,
+            "quest": 240,
+            "questing": 100,
+            "actionAdvice": 1264
+          },
+          "conceptsByKind": {
+            "skill": 24,
+            "activity": 91,
+            "location": 397,
+            "item": 1792,
+            "resource": 8,
+            "creature": 312,
+            "quest": 20,
+            "talk": 267,
+            "concept": 133,
+            "action": 316
+          },
+          "retiredBlocked": 1
+        }
+      }
+    },
+    "P1.07": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "matrix": {
+          "public": "hi",
+          "private": "hi",
+          "clan": "howdy",
+          "overhead": "hi"
+        },
+        "inputOnly": "lobz",
+        "retired": "hiyooo"
+      }
+    },
+    "P1.08": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "messages": 100000,
+        "distinct": 91738,
+        "score": {
+          "common": {
+            "total": 30000,
+            "hits": 30000,
+            "incorrect": 0,
+            "unknown": 0
+          },
+          "rare": {
+            "total": 40000,
+            "hits": 40000,
+            "incorrect": 0,
+            "unknown": 0
+          },
+          "misspelling": {
+            "total": 10000,
+            "hits": 10000,
+            "incorrect": 0,
+            "unknown": 0
+          },
+          "negative": {
+            "total": 20000,
+            "hits": 20000,
+            "incorrect": 0,
+            "unknown": 20000
+          }
+        }
+      }
+    },
+    "P2.01": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "subjects": [
+          "player",
+          "self"
+        ],
+        "visible": [
+          "cooking",
+          "fishing"
+        ],
+        "nonvisible": "uncertain"
+      }
+    },
+    "P2.02": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "price": "price/lobster//200",
+        "expired": "decline/quote/lobster",
+        "missing": "ask/price",
+        "afterGoal": "goal"
+      }
+    },
+    "P2.03": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "intents": [
+          "level",
+          "goal",
+          "why",
+          "eta"
+        ],
+        "meanings": [
+          "level/fishing/73",
+          "goal/fishing/76",
+          "reason/sharks",
+          "time/unknown"
+        ]
+      }
+    },
+    "P2.04": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "topicTrail": [
+          "cooking",
+          "whip",
+          "cooking"
+        ],
+        "unresolved": "clarify"
+      }
+    },
+    "P2.05": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "revisions": [
+          "buy/self/lobster//100/",
+          "buy/self/lobster/raw/100/",
+          "buy/self/lobster/raw/50/"
+        ],
+        "latest": "stock/raw/50"
+      }
+    },
+    "P2.06": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "recipients": [
+          [
+            "private",
+            "a",
+            "level/fishing/73"
+          ],
+          [
+            "public",
+            "b",
+            "level/cooking/52"
+          ]
+        ],
+        "retainedSubjects": 2
+      }
+    },
+    "P2.07": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "responses": [
+          "ask/activity",
+          "silent",
+          "silent"
+        ],
+        "unsupportedClaims": 0,
+        "expanded": {
+          "handwritten": 33,
+          "examples": {
+            "just got a level": "nice one!",
+            "pc rune scim": "it's 19033 each",
+            "sell me a rune scim": "i've got 2 spare",
+            "wtb 3 rune 2h swords": "i've got 3 spare",
+            "buying 50 raw sharks": "only got 16 raw spare",
+            "where can i find goblins?": "last saw one near lumbridge",
+            "which way to draynor bank?": "it's near draynor market",
+            "any advice on fly fishing?": "try feathers",
+            "what level do i need for fly fishing?": "not sure about that",
+            "u still there?": "yeah i'm here",
+            "are you on dragon slayer?": "no, i'm doing rune mysteries",
+            "brb": "take your time"
+          },
+          "invalidKnowledge": 7,
+          "quoteMismatches": 3,
+          "stockRechecked": true
+        }
+      }
+    },
+    "P2.08": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "first": "level/fishing/73",
+        "second": "level/cooking/52",
+        "superseded": 1
+      }
+    },
+    "P2.09": {
+      "suite": "lex",
+      "status": "Passed",
+      "metrics": {
+        "questions": 50000,
+        "uniqueQuestions": 40240,
+        "intentSubject": 50000,
+        "correctTopic": 50000,
+        "categoryResults": {
+          "level": {
+            "total": 10000,
+            "correct": 10000
+          },
+          "training": {
+            "total": 10000,
+            "correct": 10000
+          },
+          "goal": {
+            "total": 5000,
+            "correct": 5000
+          },
+          "price": {
+            "total": 5000,
+            "correct": 5000
+          },
+          "buy": {
+            "total": 5000,
+            "correct": 5000
+          },
+          "invite": {
+            "total": 5000,
+            "correct": 5000
+          },
+          "eta": {
+            "total": 5000,
+            "correct": 5000
+          },
+          "why": {
+            "total": 5000,
+            "correct": 5000
+          }
+        },
+        "topics": {
+          "fishing": {
+            "total": 25000,
+            "correct": 25000
+          },
+          "cooking": {
+            "total": 10000,
+            "correct": 10000
+          },
+          "lobster": {
+            "total": 10000,
+            "correct": 10000
+          },
+          "castle wars": {
+            "total": 5000,
+            "correct": 5000
+          }
+        },
+        "conversations": 50000,
+        "conversationFamilies": 5,
+        "uniqueTurnSequences": 50000,
+        "conversationTurns": 170000,
+        "evaluations": 220000,
+        "paths": {
+          "topic": {
+            "total": 40000,
+            "correct": 40000
+          },
+          "order": {
+            "total": 30000,
+            "correct": 30000
+          },
+          "closed": {
+            "total": 20000,
+            "correct": 20000
+          },
+          "ambiguity": {
+            "total": 20000,
+            "correct": 20000
+          },
+          "subject": {
+            "total": 20000,
+            "correct": 20000
+          },
+          "private": {
+            "total": 10000,
+            "correct": 10000
+          },
+          "repair": {
+            "total": 30000,
+            "correct": 30000
+          }
+        },
+        "checks": {
+          "direct": 50000,
+          "answer": 50000,
+          "silent": 30000,
+          "quiet": 30000,
+          "clarify": 10000,
+          "clarified": 10000,
+          "quantity": 5000,
+          "qtyCorrect": 5000,
+          "repairs": 10000,
+          "resolved": 10000
+        }
+      }
+    },
+    "P3.01": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "variants": [
+          "scripted",
+          "crowd",
+          "fast",
+          "empty",
+          "only-raw",
+          "cancel-due",
+          "late"
+        ],
+        "trace": "bank-pilot.json",
+        "withdrawingBeforeDelivery": true
+      }
+    },
+    "P5.01": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "inEarshot": 90,
+        "public": 1,
+        "named": [
+          {
+            "id": "2/r49/0",
+            "eventId": "2",
+            "speaker": "r49",
+            "recipient": "buyer",
+            "thread": "t",
+            "channel": "public",
+            "clan": null,
+            "text": "lvl 73",
+            "at": 20,
+            "part": 0,
+            "depth": 1,
+            "meaning": "level/fishing/73",
+            "frame": "level.label",
+            "support": [
+              "levels.fishing"
+            ]
+          }
+        ],
+        "private": [
+          {
+            "id": "3/r21/0",
+            "eventId": "3",
+            "speaker": "r21",
+            "recipient": "buyer",
+            "thread": "t",
+            "channel": "private",
+            "clan": null,
+            "text": "Not sure about that.",
+            "at": 20,
+            "part": 0,
+            "depth": 1,
+            "meaning": "uncertain/level",
+            "frame": "uncertain",
+            "support": []
+          }
+        ]
+      }
+    },
+    "P5.02": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "variants": 27,
+        "dueTickCovered": true,
+        "delayedRevisionsSuppressed": 12
+      }
+    },
+    "P5.03": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "counts": {
+          "move": 2500,
+          "combat": 2500,
+          "logout": 2500,
+          "clock": 2500,
+          "timeout": 2500,
+          "mute": 2500,
+          "correction": 2500,
+          "answered": 2500,
+          "optout": 2500,
+          "invalidate": 2500
+        },
+        "unsafe": 0,
+        "recovered": 25000
+      }
+    },
+    "P5.04": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "encounters": 10000,
+        "misroute": 0,
+        "dupes": 0,
+        "maxDepth": 4
+      }
+    },
+    "P5.05": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "afterCombat": "delivered when current",
+        "expired": 0
+      }
+    },
+    "P5.06": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "states": [
+          [
+            "requested",
+            "maybe"
+          ],
+          [
+            "accepted",
+            "after i bank"
+          ],
+          [
+            "declined",
+            "nah"
+          ],
+          [
+            "expired",
+            "nah"
+          ],
+          [
+            "completed",
+            "done"
+          ],
+          [
+            "absent",
+            "maybe"
+          ]
+        ],
+        "withdrawnPromiseSuppressed": true
+      }
+    },
+    "P5.07": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "revoked": 6,
+        "replays": 0
+      }
+    },
+    "P5.08": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "trialsPerSetting": 160,
+        "opened": {
+          "bank": 21,
+          "field": 0,
+          "quiet": 21,
+          "crowded": 8,
+          "routine": 0
+        }
+      }
+    },
+    "P5.09": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "repair": [
+          "73",
+          "lvl 50.",
+          "i'm at 73"
+        ]
+      }
+    },
+    "P5.10": {
+      "suite": "social",
+      "status": "Passed",
+      "metrics": {
+        "pair": [
+          {
+            "id": "2/mira/0",
+            "eventId": "2",
+            "speaker": "mira",
+            "recipient": "buyer",
+            "thread": "t",
+            "channel": "public",
+            "clan": null,
+            "text": "73",
+            "at": 18,
+            "part": 0,
+            "depth": 1,
+            "meaning": "level/fishing/73",
+            "frame": "number",
+            "support": [
+              "levels.fishing"
+            ]
+          },
+          {
+            "id": "3/mira/0",
+            "eventId": "3",
+            "speaker": "mira",
+            "recipient": "else",
+            "thread": "other",
+            "channel": "private",
+            "clan": null,
+            "text": "50",
+            "at": 18,
+            "part": 0,
+            "depth": 1,
+            "meaning": "level/cooking/50",
+            "frame": "number",
+            "support": [
+              "levels.cooking"
+            ]
+          }
+        ],
+        "pendingTrade": "unchanged"
+      }
+    },
+    "P4.01": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "restarts": 3,
+        "stableSeed": 20261226,
+        "recentFingerprints": 3
+      }
+    },
+    "P4.02": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "retired": "acct-73",
+        "newOwner": "acct-74",
+        "returned": "acct-73",
+        "retainedTokens": 1,
+        "replacementTokens": 0
+      }
+    },
+    "P4.03": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "residents": 2000,
+        "bands": [
+          309,
+          527,
+          591,
+          352,
+          182,
+          39
+        ],
+        "distinctProfiles": 2000,
+        "distinctGreetingSequences": 10,
+        "rangesMinMeanMax": {
+          "talk": [
+            0.0352,
+            0.3575,
+            0.9831
+          ],
+          "brief": [
+            0.1035,
+            0.5415,
+            0.9596
+          ],
+          "slang": [
+            0.0001,
+            0.4923,
+            0.9999
+          ],
+          "caps": [
+            0.0551,
+            0.5053,
+            0.9898
+          ],
+          "humor": [
+            0.0001,
+            0.509,
+            0.9993
+          ],
+          "patience": [
+            0.0004,
+            0.4845,
+            0.9999
+          ],
+          "privatePreference": [
+            0.0009,
+            0.5165,
+            0.9995
+          ],
+          "speed": [
+            2.504,
+            5.6966,
+            8.9922
+          ],
+          "punctuation": [
+            0.0428,
+            0.5062,
+            0.943
+          ],
+          "warm": [
+            0.0174,
+            0.4648,
+            0.966
+          ]
+        },
+        "correlations": {
+          "talkBrevity": -0.3825,
+          "slangCaps": -0.7951,
+          "warmTalk": 0.2259
+        }
+      }
+    },
+    "P4.04": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "matchedTriples": 2000,
+        "mutedDeliveries": 0,
+        "wordingChanges": 535,
+        "examples": [
+          {
+            "stranger": "Lvl 73.",
+            "friend": "I'm at 73.",
+            "muted": ""
+          },
+          {
+            "stranger": "73 fishing.",
+            "friend": "i'm at 73.",
+            "muted": ""
+          },
+          {
+            "stranger": "Level 73",
+            "friend": "73 fishing",
+            "muted": ""
+          }
+        ]
+      }
+    },
+    "P4.05": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "timeline": [
+          {
+            "kind": "reserved",
+            "history": [
+              {
+                "time": 3,
+                "mood": -1,
+                "talk": 0,
+                "humor": 0.2707
+              },
+              {
+                "time": 153,
+                "mood": -0.5,
+                "talk": 0,
+                "humor": 0.3557
+              },
+              {
+                "time": 303,
+                "mood": 0,
+                "talk": 0.0423,
+                "humor": 0.4407
+              },
+              {
+                "time": 400,
+                "mood": 1,
+                "talk": 0.1423,
+                "humor": 0.6107
+              },
+              {
+                "time": 700,
+                "mood": 0,
+                "talk": 0.0423,
+                "humor": 0.4407
+              }
+            ]
+          },
+          {
+            "kind": "playful",
+            "history": [
+              {
+                "time": 3,
+                "mood": -1,
+                "talk": 0.6743,
+                "humor": 0.82
+              },
+              {
+                "time": 153,
+                "mood": -0.5,
+                "talk": 0.7243,
+                "humor": 0.905
+              },
+              {
+                "time": 303,
+                "mood": 0,
+                "talk": 0.7743,
+                "humor": 0.99
+              },
+              {
+                "time": 400,
+                "mood": 1,
+                "talk": 0.8743,
+                "humor": 1
+              },
+              {
+                "time": 700,
+                "mood": 0,
+                "talk": 0.7743,
+                "humor": 0.99
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "P4.06": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "messages": 2000,
+        "protectedCases": 16000,
+        "slips": 16,
+        "fixes": [
+          {
+            "text": "hye",
+            "repair": "hey*"
+          },
+          {
+            "text": "hye",
+            "repair": "hey*"
+          }
+        ],
+        "meanSeconds": {
+          "short": 0.8524,
+          "long": 5.037
+        }
+      }
+    },
+    "P4.07": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "novice": 2000,
+        "expert": 2000,
+        "advice": [
+          {
+            "novice": "not sure about that.",
+            "experienced": "I've tried lobsters"
+          },
+          {
+            "novice": "not sure about that.",
+            "experienced": "Try lobsters"
+          }
+        ]
+      }
+    },
+    "P4.08": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "dates": [
+          1,
+          90,
+          365
+        ],
+        "identities": 2000,
+        "matchedDates": 6000,
+        "comparisons": 18000,
+        "spontaneousDrift": 0,
+        "transcripts": [
+          {
+            "id": "v0",
+            "sample": [
+              "73 fishing.",
+              "hi",
+              "I've tried lobsters"
+            ]
+          },
+          {
+            "id": "v425",
+            "sample": [
+              "i'm at 73",
+              "heya.",
+              "i've tried lobsters."
+            ]
+          },
+          {
+            "id": "v850",
+            "sample": [
+              "73 fishing",
+              "hey.",
+              "lobsters."
+            ]
+          },
+          {
+            "id": "v1275",
+            "sample": [
+              "i'm at 73",
+              "hey",
+              "I've tried lobsters"
+            ]
+          },
+          {
+            "id": "v1700",
+            "sample": [
+              "73 fishing.",
+              "yo",
+              "i've tried lobsters"
+            ]
+          }
+        ]
+      }
+    },
+    "P6.01": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "sessions": 30,
+        "observedWeights": [
+          0,
+          0,
+          0.06,
+          0.1193,
+          0.178,
+          0.236,
+          0.2934,
+          0.3
+        ],
+        "maxWeight": 0.3,
+        "tyOf1000": {
+          "active": 437,
+          "off": 203,
+          "base": 203
+        },
+        "adapterConfirmed": 6,
+        "deliveryFrame": "number.subject"
+      }
+    },
+    "P6.02": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "attempts": 480,
+        "poisonedEntries": 12,
+        "persisted": 0,
+        "retainedRawFields": 0,
+        "rejectedAdapterEvents": 30
+      }
+    },
+    "P6.03": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "clanA": [
+          "cw"
+        ],
+        "clanB": [
+          "ge"
+        ],
+        "privateNicknames": [
+          "chief",
+          "buddy"
+        ],
+        "restrictedAudiences": 5
+      }
+    },
+    "P6.04": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "bonusAtDays": [
+          [
+            13,
+            0.0622
+          ],
+          [
+            44,
+            0.0381
+          ],
+          [
+            144,
+            0
+          ]
+        ],
+        "retiredSelections": 0,
+        "filteredDraws": 100
+      }
+    },
+    "P6.05": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "capacity": {
+          "expressions": 64,
+          "contacts": 24,
+          "frames": 10
+        },
+        "bytes": 8668,
+        "malformedDropped": 1,
+        "unrelatedRetained": 63
+      }
+    },
+    "P6.06": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "duplicateSessionsRejected": 6,
+        "dayLimit": 4,
+        "version1Migrated": 2,
+        "unknownVersionPreserved": true,
+        "rollbackDelay": 0.91
+      }
+    },
+    "P6.07": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "friendships": 10000,
+        "disagreements": 2000,
+        "absences": 2000,
+        "returns": 2000,
+        "replacements": 2000,
+        "optouts": 2000,
+        "disclosures": 0
+      }
+    },
+    "P6.08": {
+      "suite": "voices",
+      "status": "Passed",
+      "metrics": {
+        "days": 365,
+        "residents": 125,
+        "observed": 43226,
+        "disabled": 43226,
+        "rejected": 45625,
+        "matchedPerCheckpoint": 1000,
+        "changedLines": 1156,
+        "snapshots": [
+          {
+            "day": 1,
+            "off": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "on": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "drop": 0,
+            "meanProfileBytes": 832,
+            "largest": 845
+          },
+          {
+            "day": 7,
+            "off": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "on": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "drop": 0,
+            "meanProfileBytes": 847,
+            "largest": 862
+          },
+          {
+            "day": 30,
+            "off": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "on": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 31
+            },
+            "drop": 0,
+            "meanProfileBytes": 1146,
+            "largest": 1188
+          },
+          {
+            "day": 90,
+            "off": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "on": {
+              "distinct": 72,
+              "leader": "Anytime",
+              "leaderCount": 30
+            },
+            "drop": -0.0141,
+            "meanProfileBytes": 1115,
+            "largest": 1128
+          },
+          {
+            "day": 180,
+            "off": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "on": {
+              "distinct": 72,
+              "leader": "Anytime",
+              "leaderCount": 31
+            },
+            "drop": -0.0141,
+            "meanProfileBytes": 1130,
+            "largest": 1143
+          },
+          {
+            "day": 365,
+            "off": {
+              "distinct": 71,
+              "leader": "Anytime",
+              "leaderCount": 33
+            },
+            "on": {
+              "distinct": 72,
+              "leader": "Anytime",
+              "leaderCount": 30
+            },
+            "drop": -0.0141,
+            "meanProfileBytes": 1140,
+            "largest": 1158
+          }
+        ]
+      }
+    },
+    "P3.02": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "seed": 15032026,
+        "track": [
+          {
+            "text": "i'm at 73",
+            "meaning": "level/fishing/73",
+            "support": [
+              "levels.fishing"
+            ]
+          },
+          {
+            "text": "nah, aiming for 76",
+            "meaning": "goal/fishing/76",
+            "support": [
+              "goal",
+              "skill",
+              "levels.fishing"
+            ]
+          },
+          {
+            "text": "for sharks",
+            "meaning": "reason/sharks",
+            "support": [
+              "reason",
+              "goal",
+              "skill"
+            ]
+          },
+          {
+            "text": "not sure how long",
+            "meaning": "time/unknown",
+            "support": []
+          }
+        ]
+      }
+    },
+    "P3.03": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "seed": 15032026,
+        "profiles": 96,
+        "distinct": 27,
+        "patterns": 5,
+        "samples": {
+          "stock.split": "only got 80 raw lobs\nthat work?",
+          "have": "Only got 80 raw",
+          "stock.full": "I've only got 80 raw lobs.",
+          "stock.amount": "got 80 raw if that works",
+          "stock.count": "80 raw lobs"
+        }
+      }
+    },
+    "P3.04": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "events": [
+          {
+            "kind": "trade",
+            "status": "pending",
+            "confirmed": false,
+            "text": "not yet"
+          },
+          {
+            "kind": "trade",
+            "status": "completed",
+            "confirmed": false,
+            "text": "not yet"
+          },
+          {
+            "kind": "cook",
+            "status": "burnt",
+            "confirmed": true,
+            "text": "burnt it"
+          },
+          {
+            "kind": "purchase",
+            "status": "failed",
+            "confirmed": true,
+            "text": "failed"
+          },
+          {
+            "kind": "purchase",
+            "status": "completed",
+            "confirmed": true,
+            "text": "done"
+          },
+          {
+            "kind": "trade",
+            "status": "completed",
+            "confirmed": true,
+            "text": "done"
+          }
+        ],
+        "inviteStates": 6,
+        "quoteRechecks": 6,
+        "unavailable": "none atm"
+      }
+    },
+    "P3.05": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "rejectedForms": 11,
+        "rejectedGoals": 5,
+        "malformedQuantities": 6,
+        "typedFallback": true
+      }
+    },
+    "P3.06": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "initial": "i'm at 73",
+        "repeated": "repeated-meaning",
+        "requested": "73 fishing",
+        "changed": "74 fishing",
+        "window": 10
+      }
+    },
+    "P3.07": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "outputs": 864,
+        "fit": 724,
+        "splits": 144,
+        "declined": 140,
+        "limits": [
+          1,
+          72
+        ],
+        "retainedAfterSimulatedCancellation": [
+          "only got 80 raw lobs"
+        ]
+      }
+    },
+    "P3.08": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "spoofAttempts": 100,
+        "unknownAndRejectedSuppressed": true,
+        "allRetired": true
+      }
+    },
+    "P3.09": {
+      "suite": "speech",
+      "status": "Passed",
+      "metrics": {
+        "seed": 1509343,
+        "epochs": 100,
+        "emitted": 1000000,
+        "checked": 1492222,
+        "candidates": 4459303,
+        "words": 3188212,
+        "longest": 34,
+        "silences": {
+          "ineligible": 119291,
+          "repeated-meaning": 372931
+        },
+        "facts": 1000000,
+        "repeatedFrames": 2796,
+        "repeatedMeanings": 0,
+        "denominator": 998000,
+        "channels": {
+          "public": 250000,
+          "private": 250000,
+          "clan": 250000,
+          "overhead": 250000
+        },
+        "styles": {
+          "0": {
+            "utterances": 145500,
+            "characters": 2177482,
+            "upperInitials": 59330
+          },
+          "1": {
+            "utterances": 260500,
+            "characters": 3973804,
+            "upperInitials": 111404
+          },
+          "2": {
+            "utterances": 288500,
+            "characters": 4583524,
+            "upperInitials": 128801
+          },
+          "3": {
+            "utterances": 184500,
+            "characters": 3073086,
+            "upperInitials": 83359
+          },
+          "4": {
+            "utterances": 98500,
+            "characters": 1681380,
+            "upperInitials": 44742
+          },
+          "5": {
+            "utterances": 22500,
+            "characters": 388598,
+            "upperInitials": 9387
+          }
+        },
+        "categories": {
+          "price": 50473,
+          "level": 178171,
+          "ask": 62059,
+          "training": 161258,
+          "motive": 46693,
+          "observation": 67767,
+          "stock": 127040,
+          "target": 102352,
+          "location": 89342,
+          "method": 37237,
+          "estimate": 46643,
+          "invite": 30965
+        },
+        "frames": {
+          "quote": 2967,
+          "at": 48700,
+          "question.need": 10691,
+          "working": 33440,
+          "unlock": 20607,
+          "doing.phrase.11": 4075,
+          "number.subject": 43745,
+          "observe.full": 25978,
+          "stock.amount": 33130,
+          "time.now": 22606,
+          "reach": 15256,
+          "position.phrase.0": 12258,
+          "suggest.personal": 7816,
+          "time.full": 31746,
+          "level.label": 37171,
+          "subject.number": 25048,
+          "rate": 28484,
+          "number": 20406,
+          "aim": 31892,
+          "stock.count": 34467,
+          "defer.full": 15301,
+          "time.compact": 14897,
+          "suggest.fish": 6060,
+          "doing.phrase.7": 3283,
+          "training": 27663,
+          "seems": 24867,
+          "stock.full": 29782,
+          "each": 12696,
+          "have": 29661,
+          "located": 25354,
+          "doing.phrase.0": 3788,
+          "instead": 16557,
+          "doing.phrase.14": 3895,
+          "go": 23288,
+          "position.phrase.1": 11617,
+          "question.prep": 19587,
+          "observe.compact": 16922,
+          "defer.compact": 15664,
+          "question.kind": 11315,
+          "doing.phrase.4": 3125,
+          "target.skill": 13240,
+          "motive": 7550,
+          "suggest.try": 17710,
+          "question.quantity": 20466,
+          "position.phrase.3": 8902,
+          "motive.goal": 11756,
+          "doing.phrase.3": 3626,
+          "doing.phrase.15": 2905,
+          "place": 6343,
+          "unlock.explain": 5646,
+          "doing.phrase.10": 3153,
+          "doing.phrase.2": 3632,
+          "position.phrase.2": 10174,
+          "doing.phrase.12": 3629,
+          "where": 13255,
+          "doing.phrase.9": 4210,
+          "working.up": 14796,
+          "doing.phrase.1": 3741,
+          "number.tail": 3101,
+          "doing.phrase.13": 3479,
+          "ge": 1439,
+          "doing.phrase.6": 3216,
+          "doing.phrase.8": 3636,
+          "doing.phrase.5": 3512,
+          "gp": 6234,
+          "suggest": 5651,
+          "activity": 5848,
+          "ea": 92,
+          "target": 2119,
+          "motive.short": 1134
+        },
+        "frameRate": 0.002801603206412826,
+        "redundancy": 0,
+        "actors": 2000,
+        "perActor": 500,
+        "rare": [
+          {
+            "frame": "ea",
+            "count": 92,
+            "actor": "scale3",
+            "channel": "overhead",
+            "text": "346 ea"
+          },
+          {
+            "frame": "motive.short",
+            "count": 1134,
+            "actor": "scale7",
+            "channel": "overhead",
+            "text": "sharks"
+          },
+          {
+            "frame": "ge",
+            "count": 1439,
+            "actor": "scale1",
+            "channel": "private",
+            "text": "At ge"
+          },
+          {
+            "frame": "target",
+            "count": 2119,
+            "actor": "scale3",
+            "channel": "overhead",
+            "text": "nah, 88"
+          },
+          {
+            "frame": "doing.phrase.15",
+            "count": 2905,
+            "actor": "scale0",
+            "channel": "public",
+            "text": "Just doing some prayer"
+          },
+          {
+            "frame": "quote",
+            "count": 2967,
+            "actor": "scale0",
+            "channel": "public",
+            "text": "71 gp a piece."
+          },
+          {
+            "frame": "number.tail",
+            "count": 3101,
+            "actor": "scale1",
+            "channel": "private",
+            "text": "68 lol"
+          },
+          {
+            "frame": "doing.phrase.4",
+            "count": 3125,
+            "actor": "scale0",
+            "channel": "public",
+            "text": "just doing some smithing"
+          }
+        ]
+      }
+    },
+    "P7.01": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "runtimes": [
+          "v24.24.0",
+          "Java 11 Nashorn"
+        ],
+        "identical": 120,
+        "emitted": 112,
+        "comparison": "bb9a86a34fcfeb37668ddb85993ad3b91387d08c130eea035171beef74971391",
+        "vocabularyTurns": 24,
+        "forms": 36000,
+        "expandedComparison": "099614b108a78a40b090748604f0dfcf25c9cf55151eceb8ea0e95d9f53a56fa"
+      }
+    },
+    "P7.02": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "population": [
+          500,
+          750,
+          1000,
+          1250,
+          1500,
+          1800,
+          2000
+        ],
+        "seeds": [
+          19,
+          83,
+          271
+        ],
+        "profilesExercised": 26400,
+        "requests": 63450,
+        "delivered": 61980,
+        "dropped": 1470,
+        "unaccounted": 0,
+        "detail": "population.json"
+      }
+    },
+    "P7.03": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "workloads": [
+          "idle",
+          "ordinary",
+          "gathering",
+          "crowded",
+          "burst"
+        ],
+        "maxQueue": 64,
+        "expired": 672,
+        "stale": 0,
+        "pendingAfterDrain": 0,
+        "drainInspectionSeconds": [
+          20,
+          26
+        ],
+        "latency": "per request, measured as incoming batch duration divided by count"
+      }
+    },
+    "P7.04": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "direct": 400,
+        "missed": 0,
+        "preempt": 600,
+        "violations": 0
+      }
+    },
+    "P7.05": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "runs": 21,
+        "days": [
+          1,
+          2,
+          30,
+          90,
+          365
+        ],
+        "restored": 14695,
+        "maxProfileBytes": 747,
+        "maxTierMs": 1128.898,
+        "sampledPeakRssMiB": 273.605,
+        "limits": {
+          "population": [
+            500,
+            750,
+            1000,
+            1250,
+            1500,
+            1800,
+            2000
+          ],
+          "seeds": [
+            19,
+            83,
+            271
+          ],
+          "maxQueue": 64,
+          "heapMiB": 256,
+          "rssMiB": 512,
+          "reserveMiB": 2048,
+          "maxTierSeconds": 180
+        },
+        "method": "Sequential five-day samples with fresh schedulers, not live server measurements"
+      }
+    },
+    "P7.06": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "scenarios": 240,
+        "baseMs": 50.717,
+        "lines": 240,
+        "ablation": {
+          "ranking": {
+            "changes": 33,
+            "lines": 240,
+            "ms": 35.151,
+            "review": "needs preference review"
+          },
+          "personal": {
+            "changes": 183,
+            "lines": 240,
+            "ms": 31.716,
+            "review": "needs preference review"
+          },
+          "learning": {
+            "changes": 30,
+            "lines": 240,
+            "ms": 32.489,
+            "review": "needs preference review"
+          },
+          "restraint": {
+            "changes": 240,
+            "lines": 720,
+            "ms": 65.079,
+            "review": "needs preference review"
+          }
+        }
+      }
+    },
+    "P7.07": {
+      "suite": "capacity",
+      "status": "Passed",
+      "metrics": {
+        "faults": {
+          "errors": {
+            "price": 1,
+            "recipient": 1,
+            "duplicate": 1,
+            "stale": 1,
+            "missing": 1
+          },
+          "direct": 12,
+          "answered": 11,
+          "quiet": 0,
+          "suppressed": 0,
+          "substantive": 12,
+          "frames": 9,
+          "redundant": 10
+        },
+        "synonymLoop": {
+          "errors": {},
+          "direct": 12,
+          "answered": 12,
+          "quiet": 0,
+          "suppressed": 0,
+          "substantive": 12,
+          "frames": 0,
+          "redundant": 11
+        },
+        "alwaysSilent": {
+          "errors": {
+            "missing": 12
+          },
+          "direct": 12,
+          "answered": 0,
+          "quiet": 0,
+          "suppressed": 0,
+          "substantive": 0,
+          "frames": 0,
+          "redundant": 0
+        }
+      }
+    },
+    "P7.08": {
+      "suite": "review",
+      "status": "Passed",
+      "metrics": {
+        "files": [
+          "review-1.html",
+          "review-2.html"
+        ],
+        "sums": {
+          "review-1.html": "9d480cebd6c7a2664a908c1a62184cb8e3168a8b8f2caae42eafec4014319da8",
+          "review-2.html": "46826d931fcda3c0e6504c65926042a67746c3c709ecb1f78eb8487534d06c31"
+        },
+        "pairedScenes": 120,
+        "areas": [
+          "Skilling",
+          "Trading",
+          "Combat",
+          "Minigames",
+          "Friends",
+          "Crowds"
+        ],
+        "perSetting": 20,
+        "blindPackets": 2,
+        "identicalPairsRetained": 18,
+        "silentMarkersAcrossBothRuns": 206,
+        "differentOrientations": 60,
+        "pairedInputsVerified": true,
+        "decodedViewsChecked": 240,
+        "unitScorer": "synthetic key only",
+        "humanVotes": 0,
+        "reviewStatus": "Pending"
+      }
+    },
+    "P7.10": {
+      "suite": "handoff",
+      "status": "Passed",
+      "metrics": {
+        "filesCompared": 44,
+        "cleanReplay": {
+          "build": "9c8171de4d3a9cb03b5fd750f48c4e58a4c1a1a30542e928e18f011d6d6c0dba",
+          "replay": "18501469156ef6dd3c1d0b021f03586807255234ca2baa1845e518dac83313ae",
+          "regressions": [
+            "delayed revision after cancellation",
+            "quote withdrawn before delivery",
+            "human before bot",
+            "cancelled second line",
+            "no false training reply to quest",
+            "food",
+            "check-in",
+            "acknowledgement",
+            "36k coverage and context",
+            "multiword price check",
+            "equipment digits and quantities",
+            "stock withdrawn",
+            "different team activity"
+          ]
+        },
+        "earlierChecks": 68,
+        "unrun": [
+          "P7.09",
+          "P8.01–P8.10"
+        ],
+        "scope": "Independent source and simulation only"
+      }
+    }
+  },
+  "suites": {
+    "isolation": 3514,
+    "lex": 11310,
+    "social": 20867,
+    "voices": 1948,
+    "speech": 30685,
+    "capacity": 34955,
+    "review": 548,
+    "handoff": 2460
+  },
+  "outcome": "Passed"
+}

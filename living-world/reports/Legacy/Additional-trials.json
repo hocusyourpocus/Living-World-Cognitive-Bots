@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Jade 1003",
+    "skill_id": 16,
+    "skill": "Agility",
+    "start_xp": 0,
+    "end_xp": 13034512,
+    "level": 99,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Agility.json",
+    "receipt": "8ba1134941458693c8676f07382b0bc25b2c1ea162f29a7c06dbc6b102949da5"
+  },
+  {
+    "name": "Jade 1004",
+    "skill_id": 21,
+    "skill": "Hunter",
+    "start_xp": 0,
+    "end_xp": 13034474.999975225,
+    "level": 99,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Hunter.json",
+    "receipt": "16d1bf867b6d816aef9802008e46d29119a2e8d2b0329627c21d4d650ee9e4fa"
+  },
+  {
+    "name": "Jade 1004",
+    "skill_id": 5,
+    "skill": "Prayer",
+    "start_xp": 0,
+    "end_xp": 13034434.5,
+    "level": 99,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Prayer.json",
+    "receipt": "d9c5a272490c0e5e58c3baf0ad6a2b6e5e3e99c70a1b1aaad24af461c4764bb0"
+  },
+  {
+    "name": "Jade 1002",
+    "skill_id": 17,
+    "skill": "Thieving",
+    "start_xp": 0,
+    "end_xp": 13034439,
+    "level": 99,
+    "xp1": 1,
+    "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+    "source": "Thieving.json",
+    "receipt": "c70064fbd3231d77b34375305612c9fae2428d93e9c033c918f2562f54ecdf30"
+  }
+]

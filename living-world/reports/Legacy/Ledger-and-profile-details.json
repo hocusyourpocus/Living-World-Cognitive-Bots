@@ -1,0 +1,110 @@
+{
+  "peer": {
+    "captures": 500000,
+    "lines": 665218,
+    "marketObservations": 150000,
+    "nativeDoubles": 260872,
+    "stats": {
+      "barters": 50000,
+      "cancelled": 10872,
+      "countered": 105435,
+      "errors": 0,
+      "expired": 38041,
+      "gifts": 50000,
+      "gp": 14500000,
+      "offered": 304348,
+      "paid": 150000,
+      "refused": 5435,
+      "units": 650000
+    },
+    "total": 375000,
+    "totals": {
+      "barter": 50000,
+      "barterMismatch": 5436,
+      "barterStale": 5436,
+      "capped": 5435,
+      "circle": 5436,
+      "cooldown": 5434,
+      "counter": 50000,
+      "deactivated": 5435,
+      "full": 5435,
+      "gift": 50000,
+      "interrupt": 5434,
+      "iron": 5435,
+      "lock": 5434,
+      "low": 5434,
+      "moved": 5434,
+      "noGift": 5434,
+      "outside": 5435,
+      "overflow": 5435,
+      "paid": 50000,
+      "partial": 5436,
+      "priority": 5435,
+      "refuse": 5435,
+      "reprice": 5434,
+      "reserve": 50000,
+      "stale": 5434,
+      "stranger": 5434,
+      "switched": 5434,
+      "tamper": 5436
+    },
+    "verified": true
+  },
+  "player": {
+    "bots": 500,
+    "maxWindow": 2,
+    "native": {
+      "closed": 256000,
+      "declined": 119468,
+      "errors": 0,
+      "opened": 256000,
+      "rejected": 51200,
+      "stage1": 187732,
+      "stage2": 136532
+    },
+    "peak": 16,
+    "players": 96,
+    "purchase": {
+      "bids": 34134,
+      "opened": 51201,
+      "rejected": 0,
+      "settled": 34134,
+      "spent": 7611882,
+      "withdrawals": 0
+    },
+    "simulatedSeconds": 172800,
+    "stats": {
+      "attempted": 256000,
+      "busyFail": 16000,
+      "changed": 17066,
+      "earlyCancel": 17067,
+      "interrupted": 17067,
+      "invalid": 17067,
+      "lateCancel": 34134,
+      "legacyFallback": 0,
+      "purchases": 34134,
+      "quotesIssued": 102400,
+      "sales": 102398,
+      "under": 17067
+    },
+    "tracker": {
+      "busy": 0,
+      "memories": 136532,
+      "peak": 0,
+      "pulses": 96000
+    }
+  },
+  "profiles": {
+    "simulatedWorldDays": 365,
+    "residents": 500,
+    "profileDays": 182500,
+    "contacts": 456000,
+    "reloads": 6000,
+    "peakContacts": 32,
+    "friends": 500,
+    "rivals": 500,
+    "meanBrainCharsDay60": 13021,
+    "meanBrainCharsFinal": 13431,
+    "largestBrainCharsObserved": 13452
+  }
+}

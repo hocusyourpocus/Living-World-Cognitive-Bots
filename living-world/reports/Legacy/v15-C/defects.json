@@ -1,0 +1,555 @@
+{
+  "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+  "passed": 20,
+  "tests": [
+    "1.3 personal memory and subject",
+    "verified goal and progress",
+    "quantity, preparation and quote slots",
+    "no orphaned quantity or consent",
+    "curriculum supersedes goal",
+    "current action overrides planned skill",
+    "level correction changes topic, preserves skill ownership",
+    "slang and uncertainty",
+    "stale name, session and moderation",
+    "no echo, no private or clan fallback",
+    "same speaker back-to-back revisions and rate guard",
+    "real time of delivery supplies current level",
+    "learning only confirmed, vetted public vocabulary",
+    "future version preserved and validated migration",
+    "thread expiry and separate people",
+    "vocabulary pinned and silent until delivery",
+    "font, fallback and memory bounds",
+    "repeated greetings and direct answers remain varied",
+    "terminal punctuation follows the skill and delays vary",
+    "dictionary cancellations preempt queued speech without stealing host controls"
+  ],
+  "failed": [],
+  "detail": {
+    "greetingForms": 5,
+    "delayTicks": [
+      4,
+      6,
+      8
+    ]
+  },
+  "counters": {
+    "count": 18,
+    "players": 4,
+    "elapsed": 23636,
+    "mode": "end",
+    "greetings": {
+      "Clove": 1,
+      "Holly": 0,
+      "Dill": 0,
+      "Rose": 0
+    },
+    "peerTargets": 18,
+    "meetings": 1172,
+    "exchanges": 0,
+    "peerSamples": 22,
+    "contacts": 19,
+    "replies": 71,
+    "expired": 9,
+    "overflow": 0,
+    "faults": 0
+  },
+  "responses": [
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, i am training fishing.",
+      "text": "Good luck with Fishing!",
+      "t": 208
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, what am i training?",
+      "text": "You said you were training Fishing.",
+      "t": 222
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, i like mining.",
+      "text": "Mining? Nice choice.",
+      "t": 236
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, what do i like training?",
+      "text": "You said you enjoy Mining.",
+      "t": 250
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, how long have we known each other?",
+      "text": "We met recently.",
+      "t": 264
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, what is your goal?",
+      "text": "Aiming for 7 prayer.",
+      "t": 278
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, why?",
+      "text": "trying to get better at prayer",
+      "t": 288
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, how close are you?",
+      "text": "1 prayer atm, going for 7",
+      "t": 306
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, anyone selling lobs?",
+      "text": "How many?",
+      "t": 320
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, 100",
+      "text": "Raw or cooked?",
+      "t": 332
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, raw btw",
+      "text": "3 raw lobsters",
+      "t": 346
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, how much?",
+      "text": "nothing priced yet",
+      "t": 362
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, got any raw lobs?",
+      "text": "no spare lobs right now",
+      "t": 376
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, wanna play castle wars?",
+      "text": "Maybe.",
+      "t": 404
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, ready yet?",
+      "text": "not yet",
+      "t": 418
+    },
+    {
+      "to": "Clove",
+      "from": "Res006",
+      "raw": "res006, what are you training?",
+      "text": "Just training fishing",
+      "t": 432
+    },
+    {
+      "to": "Clove",
+      "from": "Res006",
+      "raw": "res006, goal?",
+      "text": "Trying to get to 7 cooking.",
+      "t": 442
+    },
+    {
+      "to": "Clove",
+      "from": "Res009",
+      "raw": "res009, what are you doing?",
+      "text": "just fighting",
+      "t": 460
+    },
+    {
+      "to": "Clove",
+      "from": "Res009",
+      "raw": "res009, wyd?",
+      "text": "hoping to play Castle Wars",
+      "t": 470
+    },
+    {
+      "to": "Clove",
+      "from": "Res009",
+      "raw": "res009, wyd?",
+      "text": "queued for Castle Wars",
+      "t": 484
+    },
+    {
+      "to": "Clove",
+      "from": "Res009",
+      "raw": "res009, wyd?",
+      "text": "playing Castle Wars",
+      "t": 498
+    },
+    {
+      "to": "Clove",
+      "from": "Res007",
+      "raw": "res007, mining lvl?",
+      "text": "I'm at 31.",
+      "t": 516
+    },
+    {
+      "to": "Clove",
+      "from": "Res007",
+      "raw": "res007, i meant cooking",
+      "text": "cooking? 47",
+      "t": 528
+    },
+    {
+      "to": "Clove",
+      "from": "Res007",
+      "raw": "res007, fishing lvl?",
+      "text": "1 fishing.",
+      "t": 544
+    },
+    {
+      "to": "Clove",
+      "from": "Res007",
+      "raw": "res007, and cooking?",
+      "text": "cooking? 47",
+      "t": 556
+    },
+    {
+      "to": "Clove",
+      "from": "Res008",
+      "raw": "res008, wya?",
+      "text": "In varrock.",
+      "t": 570
+    },
+    {
+      "to": "Clove",
+      "from": "Res008",
+      "raw": "res008, rc lvl?",
+      "text": "1 runecrafting.",
+      "t": 582
+    },
+    {
+      "to": "Clove",
+      "from": "Res008",
+      "raw": "res008, u there?",
+      "text": "Yep.",
+      "t": 596
+    },
+    {
+      "to": "Clove",
+      "from": "Res008",
+      "raw": "res008, how long?",
+      "text": "Not sure",
+      "t": 610
+    },
+    {
+      "to": "Holly",
+      "from": "Res004",
+      "raw": "res004, i meant cooking",
+      "text": "51 cooking",
+      "t": 952
+    },
+    {
+      "to": "Holly",
+      "from": "Res004",
+      "raw": "res004, hello",
+      "text": "Heya",
+      "t": 970
+    },
+    {
+      "to": "Holly",
+      "from": "Res010",
+      "raw": "res010, firemaking lvl?",
+      "text": "lvl 67",
+      "t": 990
+    },
+    {
+      "to": "Clove",
+      "from": "Res011",
+      "raw": "res011, yo",
+      "text": "hi!",
+      "t": 1002
+    },
+    {
+      "to": "Clove",
+      "from": "Res011",
+      "raw": "res011, yo",
+      "text": "hey!",
+      "t": 1030
+    },
+    {
+      "to": "Clove",
+      "from": "Res011",
+      "raw": "res011, yo",
+      "text": "heya!",
+      "t": 1060
+    },
+    {
+      "to": "Clove",
+      "from": "Res011",
+      "raw": "res011, yo",
+      "text": "Hello!",
+      "t": 1088
+    },
+    {
+      "to": "Clove",
+      "from": "Res011",
+      "raw": "res011, yo",
+      "text": "Hello",
+      "t": 1114
+    },
+    {
+      "to": "Clove",
+      "from": "Res011",
+      "raw": "res011, yo",
+      "text": "hi!",
+      "t": 1142
+    },
+    {
+      "to": "Clove",
+      "from": "Res012",
+      "raw": "res012, hey",
+      "text": "HI",
+      "t": 1170
+    },
+    {
+      "to": "Clove",
+      "from": "Res012",
+      "raw": "res012, prayer lvl?",
+      "text": "Prayer is 1",
+      "t": 1188
+    },
+    {
+      "to": "Clove",
+      "from": "Res004",
+      "raw": "res004, anyone selling lobs?",
+      "text": "how many?",
+      "t": 1202
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya",
+      "t": 1260
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Yo.",
+      "t": 1272
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Hello",
+      "t": 1286
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Heya",
+      "t": 1302
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "yo",
+      "t": 1314
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Hey",
+      "t": 1330
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Yo.",
+      "t": 1342
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Hey",
+      "t": 1356
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "yo",
+      "t": 1370
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hi",
+      "t": 1384
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "yo.",
+      "t": 1398
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya",
+      "t": 1414
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Heya.",
+      "t": 1426
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hey.",
+      "t": 1440
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya",
+      "t": 1456
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "yo",
+      "t": 1468
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya",
+      "t": 1482
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya.",
+      "t": 1498
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hey",
+      "t": 1512
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hey.",
+      "t": 1524
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Hey.",
+      "t": 1538
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Hello",
+      "t": 1552
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Heya",
+      "t": 1568
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hey",
+      "t": 1580
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hi",
+      "t": 1596
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya",
+      "t": 1610
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Yo",
+      "t": 1624
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "hey.",
+      "t": 1636
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "Heya",
+      "t": 1652
+    },
+    {
+      "to": "Clove",
+      "from": "Res005",
+      "raw": "res005, hi",
+      "text": "heya",
+      "t": 1664
+    }
+  ]
+}

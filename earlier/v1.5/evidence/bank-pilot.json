@@ -1,0 +1,1560 @@
+{
+  "scripted": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?",
+          "to": "mira"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 1.44,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.quantity",
+          "meaning": "ask/quantity",
+          "support": [],
+          "expires": 25
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 4,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e0/mira/0",
+          "eventId": "e0",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "how many?",
+          "at": 4,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/quantity",
+          "frame": "question.quantity",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100",
+          "to": "mira"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 7.04,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.prep",
+          "meaning": "ask/prep",
+          "support": [],
+          "expires": 30
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 9,
+      "events": [],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 9,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e1/mira/0",
+          "eventId": "e1",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "Raw or cooked?",
+          "at": 9,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/prep",
+          "frame": "question.prep",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 10,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw",
+          "to": "mira"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 12.16,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "mismatch.compact",
+          "meaning": "stock/only/cooked",
+          "support": [
+            "inventory.raw",
+            "inventory.cooked"
+          ],
+          "expires": 35
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 21,
+      "events": [],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 21,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e2/mira/0",
+          "eventId": "e2",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "Mine are cooked",
+          "at": 21,
+          "part": 0,
+          "depth": 1,
+          "meaning": "stock/only/cooked",
+          "frame": "mismatch.compact",
+          "support": [
+            "inventory.raw",
+            "inventory.cooked"
+          ]
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 22,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some",
+          "to": "mira"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ],
+  "crowd": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 1.44,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.quantity",
+          "meaning": "ask/quantity",
+          "support": [],
+          "expires": 25
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 4,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e0/mira/0",
+          "eventId": "e0",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "how many?",
+          "at": 4,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/quantity",
+          "frame": "question.quantity",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 7.04,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.prep",
+          "meaning": "ask/prep",
+          "support": [],
+          "expires": 30
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 9,
+      "events": [],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 9,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e1/mira/0",
+          "eventId": "e1",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "Raw or cooked?",
+          "at": 9,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/prep",
+          "frame": "question.prep",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 10,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 12.16,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "mismatch.compact",
+          "meaning": "stock/only/cooked",
+          "support": [
+            "inventory.raw",
+            "inventory.cooked"
+          ],
+          "expires": 35
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 21,
+      "events": [],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 21,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e2/mira/0",
+          "eventId": "e2",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "Mine are cooked",
+          "at": 21,
+          "part": 0,
+          "depth": 1,
+          "meaning": "stock/only/cooked",
+          "frame": "mismatch.compact",
+          "support": [
+            "inventory.raw",
+            "inventory.cooked"
+          ]
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 22,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ],
+  "fast": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 1.44,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.quantity",
+          "meaning": "ask/quantity",
+          "support": [],
+          "expires": 25
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 4,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e0/mira/0",
+          "eventId": "e0",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "how many?",
+          "at": 4,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/quantity",
+          "frame": "question.quantity",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 7.04,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.prep",
+          "meaning": "ask/prep",
+          "support": [],
+          "expires": 30
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 5.2,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "mira",
+          "state": "dropped",
+          "reason": "revised"
+        },
+        {
+          "id": "e2",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 7.36,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "mismatch.compact",
+          "meaning": "stock/only/cooked",
+          "support": [
+            "inventory.raw",
+            "inventory.cooked"
+          ],
+          "expires": 30.2
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 5.3,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "speaker": "mira",
+          "state": "dropped",
+          "reason": "cancelled"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ],
+  "empty": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "state": "silent",
+          "reason": "no-eligible-reply"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "state": "silent",
+          "reason": "no-eligible-reply"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 9,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 10,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "state": "silent",
+          "reason": "no-eligible-reply"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 21,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 22,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ],
+  "only-raw": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "speaker": "kit",
+          "state": "queued",
+          "due": 3.32,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.quantity",
+          "meaning": "ask/quantity",
+          "support": [],
+          "expires": 25
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "delivered",
+          "speaker": "kit",
+          "at": 4,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e0/kit/0",
+          "eventId": "e0",
+          "speaker": "kit",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "how many?",
+          "at": 4,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/quantity",
+          "frame": "question.quantity",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "kit",
+          "state": "queued",
+          "due": 9.92,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.prep",
+          "meaning": "ask/prep",
+          "support": [],
+          "expires": 30
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 9,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 10,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "kit",
+          "state": "dropped",
+          "reason": "revised"
+        },
+        {
+          "id": "e2",
+          "speaker": "kit",
+          "state": "queued",
+          "due": 13.96,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "stock.count",
+          "meaning": "stock/raw/80",
+          "support": [
+            "inventory.raw"
+          ],
+          "expires": 35
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 21,
+      "events": [],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "delivered",
+          "speaker": "kit",
+          "at": 21,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e2/kit/0",
+          "eventId": "e2",
+          "speaker": "kit",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "80 raw lobs",
+          "at": 21,
+          "part": 0,
+          "depth": 1,
+          "meaning": "stock/raw/80",
+          "frame": "stock.count",
+          "support": [
+            "inventory.raw"
+          ]
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 22,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ],
+  "cancel-due": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 1.44,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.quantity",
+          "meaning": "ask/quantity",
+          "support": [],
+          "expires": 25
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 4,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e0/mira/0",
+          "eventId": "e0",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "how many?",
+          "at": 4,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/quantity",
+          "frame": "question.quantity",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 7.04,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.prep",
+          "meaning": "ask/prep",
+          "support": [],
+          "expires": 30
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 9,
+      "events": [],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 9,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e1/mira/0",
+          "eventId": "e1",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "Raw or cooked?",
+          "at": 9,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/prep",
+          "frame": "question.prep",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 10,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "speaker": "kit",
+          "state": "queued",
+          "due": 13.96,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "stock.count",
+          "meaning": "stock/raw/80",
+          "support": [
+            "inventory.raw"
+          ],
+          "expires": 35
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 13.96,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "speaker": "kit",
+          "state": "dropped",
+          "reason": "cancelled"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ],
+  "late": [
+    {
+      "now": 0,
+      "events": [
+        {
+          "id": "e0",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "anyone selling lobs?"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e0",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 1.44,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.quantity",
+          "meaning": "ask/quantity",
+          "support": [],
+          "expires": 25
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 4,
+      "events": [],
+      "trace": [
+        {
+          "id": "e0",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 4,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e0/mira/0",
+          "eventId": "e0",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "how many?",
+          "at": 4,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/quantity",
+          "frame": "question.quantity",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 5,
+      "events": [
+        {
+          "id": "e1",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "100"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e1",
+          "speaker": "mira",
+          "state": "queued",
+          "due": 7.04,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "question.prep",
+          "meaning": "ask/prep",
+          "support": [],
+          "expires": 30
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 9,
+      "events": [],
+      "trace": [
+        {
+          "id": "e1",
+          "state": "delivered",
+          "speaker": "mira",
+          "at": 9,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e1/mira/0",
+          "eventId": "e1",
+          "speaker": "mira",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "Raw or cooked?",
+          "at": 9,
+          "part": 0,
+          "depth": 1,
+          "meaning": "ask/prep",
+          "frame": "question.prep",
+          "support": []
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 10,
+      "events": [
+        {
+          "id": "e2",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "raw btw"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "parsed",
+          "intent": "buy",
+          "topic": "lobster",
+          "qty": 100,
+          "prep": "raw",
+          "subject": "self"
+        },
+        {
+          "id": "e2",
+          "speaker": "kit",
+          "state": "queued",
+          "due": 13.96,
+          "intent": "buy",
+          "topic": "lobster",
+          "frame": "stock.count",
+          "meaning": "stock/raw/80",
+          "support": [
+            "inventory.raw"
+          ],
+          "expires": 35
+        }
+      ],
+      "lines": [],
+      "pending": 1
+    },
+    {
+      "now": 21,
+      "events": [],
+      "trace": [
+        {
+          "id": "e2",
+          "state": "delivered",
+          "speaker": "kit",
+          "at": 21,
+          "part": 0
+        }
+      ],
+      "lines": [
+        {
+          "id": "e2/kit/0",
+          "eventId": "e2",
+          "speaker": "kit",
+          "recipient": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "clan": null,
+          "text": "80 raw lobs",
+          "at": 21,
+          "part": 0,
+          "depth": 1,
+          "meaning": "stock/raw/80",
+          "frame": "stock.count",
+          "support": [
+            "inventory.raw"
+          ]
+        }
+      ],
+      "pending": 0
+    },
+    {
+      "now": 22,
+      "events": [
+        {
+          "id": "e3",
+          "sender": "buyer",
+          "thread": "t",
+          "channel": "public",
+          "text": "nvm got some"
+        }
+      ],
+      "trace": [
+        {
+          "id": "e3",
+          "state": "parsed",
+          "intent": "cancel",
+          "topic": "",
+          "qty": 0,
+          "prep": "",
+          "subject": "self"
+        },
+        {
+          "id": "e3",
+          "state": "silent",
+          "reason": "closed"
+        }
+      ],
+      "lines": [],
+      "pending": 0
+    },
+    {
+      "now": 50,
+      "events": [],
+      "trace": [],
+      "lines": [],
+      "pending": 0
+    }
+  ]
+}

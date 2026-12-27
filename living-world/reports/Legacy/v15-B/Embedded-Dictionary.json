@@ -1,0 +1,15 @@
+{
+  "runtime": "11.0.33.1",
+  "script": "Autonomy11.js",
+  "readFromJar": true,
+  "disableProperty": true,
+  "forms": 36000,
+  "permissions": 144000,
+  "byChannel": {
+    "public": 14953,
+    "private": 14953,
+    "clan": 14954,
+    "overhead": 14953
+  },
+  "ambiguousPC": 2
+}

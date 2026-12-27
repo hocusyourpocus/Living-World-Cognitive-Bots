@@ -1,0 +1,14 @@
+{
+  "build": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+  "publicTurns": 300,
+  "hostRejectedPrefixInputs": 900,
+  "simultaneousRoomBatches": 1000,
+  "roomChannels": {
+    "public": 800,
+    "private": 600,
+    "clan": 800
+  },
+  "invalidations": 800,
+  "pending": 0,
+  "misdirected": 0
+}

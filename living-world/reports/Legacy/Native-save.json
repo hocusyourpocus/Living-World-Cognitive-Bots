@@ -1,0 +1,650 @@
+{
+  "A": {
+    "build": "baseline",
+    "stages": [
+      {
+        "mode": "baseline",
+        "stage": "exercise",
+        "status": true,
+        "elapsed": 141.56,
+        "jar": "7131da562f9693b730fa8e5fc5cfc4f0d1d8b416e07f6d561c70dce32abd80d5",
+        "script": "92095bf6e003cdc608f46c87a3a49da13ad42679c2446dd9fd52f68383102f19",
+        "invoked": 186,
+        "probe": "WYMDLAq9sQ/tDO1c2LQ0Hzq8Yf9elDMB0imwP2JxsKk=",
+        "checks": 0,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 693492,
+          "seconds": 5526,
+          "sections": {
+            "ids": "13dd19cf026d418885683b3f561e585d6705f3301edf00c67e6d5daac4e110b4",
+            "identity": "9cd3465a3048f37052c12c4f963e81cdf56062e4305bc342caf3c37708c1adcd",
+            "inventory": "97c64998a7f9eefd3dcf04b9781ee324eb5f3a9b7e370b6a5989d7127400e7d1",
+            "skills": "0b816f7f6413277d38a33cdd41c0aa1ef627424a4e1d8ea89d84e698e8340fd7",
+            "relationships": "2316a4791d1246b433804490567e3322cd469aa591bbd9029d8e7b3f0a6b3c4e",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "6eac169451818b0bd46b1edaf8e733f9303bddc06639d92cf274ebd7378dc7a4",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        }
+      },
+      {
+        "mode": "baseline",
+        "stage": "restart",
+        "status": true,
+        "elapsed": 81.48,
+        "jar": "7131da562f9693b730fa8e5fc5cfc4f0d1d8b416e07f6d561c70dce32abd80d5",
+        "script": "92095bf6e003cdc608f46c87a3a49da13ad42679c2446dd9fd52f68383102f19",
+        "invoked": 0,
+        "probe": "WYMDLAq9sQ/tDO1c2LQ0Hzq8Yf9elDMB0imwP2JxsKk=",
+        "checks": 4,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 693492,
+          "seconds": 5532,
+          "sections": {
+            "ids": "13dd19cf026d418885683b3f561e585d6705f3301edf00c67e6d5daac4e110b4",
+            "identity": "9cd3465a3048f37052c12c4f963e81cdf56062e4305bc342caf3c37708c1adcd",
+            "inventory": "97c64998a7f9eefd3dcf04b9781ee324eb5f3a9b7e370b6a5989d7127400e7d1",
+            "skills": "0b816f7f6413277d38a33cdd41c0aa1ef627424a4e1d8ea89d84e698e8340fd7",
+            "relationships": "2316a4791d1246b433804490567e3322cd469aa591bbd9029d8e7b3f0a6b3c4e",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "5fe3c6b9c27cbf049d9a1abec946f622f24da58920926152e11c7ea6d292295d",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        },
+        "afterTicks": {
+          "before": 557,
+          "after": 557,
+          "lost": 0,
+          "new": 0,
+          "changed": 0,
+          "sample": {},
+          "world": [
+            "seconds",
+            "lw5",
+            "frontier"
+          ],
+          "ambientChanges": 0,
+          "controlledProfiles": 502
+        }
+      }
+    ],
+    "committedProfiles": 502,
+    "socialLines": 42,
+    "comparisons": {
+      "legacyIdentitySkillInventory": "961696bf3ca126960126474fb55fb1baa3bc5b9b98cabb7fff3c2f74fcbfb9f0",
+      "relationships": "9c81b2b1d292ef9969c46929b900b2b040a59c2773b175e1fff091809d504a4f",
+      "purposes": "d0823910f4e00afa277ec47c7bb4f7dae424dc0a884cfde735aad85f81ee2c09",
+      "worldCommon": "6f975e15348bbde9bd94caec38266c77645892fddd0b3535d967986bc178c002",
+      "ambientTotals": {
+        "workers": {
+          "count": 40,
+          "totals": {
+            "cash": 2520000,
+            "xp": 0,
+            "trips": 0,
+            "sales": 0,
+            "gear": 0
+          }
+        },
+        "town": {
+          "count": 15,
+          "totals": {
+            "cash": 7500,
+            "xp": 0,
+            "trips": 0,
+            "sales": 0,
+            "gear": 0
+          }
+        }
+      },
+      "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+      "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197",
+      "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035"
+    }
+  },
+  "B": {
+    "build": "off",
+    "stages": [
+      {
+        "mode": "off",
+        "stage": "exercise",
+        "status": true,
+        "elapsed": 160.05,
+        "jar": "5bee51ac9ba687222b8534600fe9b5839812ddcda77009d3a5f46050fa05cede",
+        "script": "150f462f54bc6d0578ee5ce5e0d746b51d3e070a34e00a93ddbf42ba2b0d56bf",
+        "invoked": 188,
+        "probe": "HGfkrS+2vNJAAgZy+/Qi4L8gDnuXsEuSb1OYu1h9MaU=",
+        "checks": 0,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 693527,
+          "seconds": 5526,
+          "sections": {
+            "ids": "e587ae13bb40c1dde2ffa7ab1d0dbf82ebb22b666666021393625525abad3ac2",
+            "identity": "fbacad4b2842b105109edd9c7078ee2a217061df484cb0357d6c9ee118be0e7f",
+            "inventory": "2bc362278023ff73c47b4fdfbebfaaef956da2b835d13a7da097994b952fff2c",
+            "skills": "e7f27e1816baf52d183fc5a09dad7eaf13e9d3ca4b3c141555c2fd823c0a3d78",
+            "relationships": "0c6dd18fa1acddd46f40bb62a365afbaee0e52c36020aaef100f3e130b12516c",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "a5731f4e41fbdc528de5c8087a51792a7d3bb2c6bcbf487d9340f6a3a06d1f94",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        }
+      },
+      {
+        "mode": "off",
+        "stage": "restart",
+        "status": true,
+        "elapsed": 80.59,
+        "jar": "5bee51ac9ba687222b8534600fe9b5839812ddcda77009d3a5f46050fa05cede",
+        "script": "150f462f54bc6d0578ee5ce5e0d746b51d3e070a34e00a93ddbf42ba2b0d56bf",
+        "invoked": 0,
+        "probe": "HGfkrS+2vNJAAgZy+/Qi4L8gDnuXsEuSb1OYu1h9MaU=",
+        "checks": 4,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 693527,
+          "seconds": 5532,
+          "sections": {
+            "ids": "e587ae13bb40c1dde2ffa7ab1d0dbf82ebb22b666666021393625525abad3ac2",
+            "identity": "fbacad4b2842b105109edd9c7078ee2a217061df484cb0357d6c9ee118be0e7f",
+            "inventory": "2bc362278023ff73c47b4fdfbebfaaef956da2b835d13a7da097994b952fff2c",
+            "skills": "e7f27e1816baf52d183fc5a09dad7eaf13e9d3ca4b3c141555c2fd823c0a3d78",
+            "relationships": "0c6dd18fa1acddd46f40bb62a365afbaee0e52c36020aaef100f3e130b12516c",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "ad0ea8262f48337c222c94115e444ad056f8cce59deedaa1257464cfa03b306b",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        },
+        "afterTicks": {
+          "before": 557,
+          "after": 557,
+          "lost": 0,
+          "new": 0,
+          "changed": 0,
+          "sample": {},
+          "world": [
+            "seconds",
+            "lw5",
+            "frontier"
+          ],
+          "ambientChanges": 0,
+          "controlledProfiles": 502
+        }
+      }
+    ],
+    "committedProfiles": 502,
+    "socialLines": 42,
+    "comparisons": {
+      "legacyIdentitySkillInventory": "961696bf3ca126960126474fb55fb1baa3bc5b9b98cabb7fff3c2f74fcbfb9f0",
+      "relationships": "9c81b2b1d292ef9969c46929b900b2b040a59c2773b175e1fff091809d504a4f",
+      "purposes": "d0823910f4e00afa277ec47c7bb4f7dae424dc0a884cfde735aad85f81ee2c09",
+      "worldCommon": "6f975e15348bbde9bd94caec38266c77645892fddd0b3535d967986bc178c002",
+      "ambientTotals": {
+        "workers": {
+          "count": 40,
+          "totals": {
+            "cash": 2520000,
+            "xp": 0,
+            "trips": 0,
+            "sales": 0,
+            "gear": 0
+          }
+        },
+        "town": {
+          "count": 15,
+          "totals": {
+            "cash": 7500,
+            "xp": 0,
+            "trips": 0,
+            "sales": 0,
+            "gear": 0
+          }
+        }
+      },
+      "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+      "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197",
+      "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035"
+    }
+  },
+  "C": {
+    "build": "on",
+    "stages": [
+      {
+        "mode": "on",
+        "stage": "exercise",
+        "status": true,
+        "elapsed": 156.38,
+        "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+        "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+        "invoked": 218,
+        "probe": "+B3qBA6Kp6M0qZgdh4faPhbnxfQ7JtqzxzQfwfkAoi4=",
+        "checks": 0,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 723223,
+          "seconds": 5526,
+          "sections": {
+            "ids": "a29bddeb63c13e152edc5571829b02d4ca61d41d5c5cf8dd40e39cc1b1948c1c",
+            "identity": "23568221442701dfd864839fc21123480ce58ed01b5c7e5575c658fb357ea373",
+            "inventory": "f667e44855a06123d2c517646607beea7e56c37e036a3654db11f2d50303a850",
+            "skills": "5d497e6bb5ac404ee842dc9f94e947f3bf166d8b13608752f25104f4b8e10ba6",
+            "relationships": "f5110d60b997464f706db74b9c0603627e9f84f09325f326c29b990a0070cc42",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "9b14439bdf0d044d3e9130e88b8d2e122ef193807ff9e3e989ea3b604702697e",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        }
+      },
+      {
+        "mode": "on",
+        "stage": "restart",
+        "status": true,
+        "elapsed": 115.05,
+        "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+        "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+        "invoked": 0,
+        "probe": "+B3qBA6Kp6M0qZgdh4faPhbnxfQ7JtqzxzQfwfkAoi4=",
+        "checks": 4,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 723223,
+          "seconds": 5532,
+          "sections": {
+            "ids": "a29bddeb63c13e152edc5571829b02d4ca61d41d5c5cf8dd40e39cc1b1948c1c",
+            "identity": "23568221442701dfd864839fc21123480ce58ed01b5c7e5575c658fb357ea373",
+            "inventory": "f667e44855a06123d2c517646607beea7e56c37e036a3654db11f2d50303a850",
+            "skills": "5d497e6bb5ac404ee842dc9f94e947f3bf166d8b13608752f25104f4b8e10ba6",
+            "relationships": "f5110d60b997464f706db74b9c0603627e9f84f09325f326c29b990a0070cc42",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "e95b602c33dc5e486552c165ae32af9d24b104e44fa210714d9ee49a35e2c8d3",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        },
+        "afterTicks": {
+          "before": 557,
+          "after": 557,
+          "lost": 0,
+          "new": 0,
+          "changed": 0,
+          "sample": {},
+          "world": [
+            "seconds",
+            "lw5",
+            "frontier"
+          ],
+          "ambientChanges": 0,
+          "controlledProfiles": 502
+        }
+      },
+      {
+        "mode": "on",
+        "stage": "crash",
+        "status": true,
+        "elapsed": 85.27,
+        "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+        "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+        "invoked": 0,
+        "probe": "Z2ndJheJ/Kcpz1Ufz7gd3kLgWWN1a/PU3b93Un99eZo=",
+        "checks": 4,
+        "journalBytes": 30248,
+        "journalMagic": "d9d505f920a163d7",
+        "dirtyFile": true
+      },
+      {
+        "mode": "on",
+        "stage": "recovery",
+        "status": true,
+        "elapsed": 100.11,
+        "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+        "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+        "invoked": 0,
+        "probe": "Z2ndJheJ/Kcpz1Ufz7gd3kLgWWN1a/PU3b93Un99eZo=",
+        "checks": 4,
+        "snapshot": {
+          "profiles": 557,
+          "stateBytes": 742921,
+          "seconds": 5556,
+          "sections": {
+            "ids": "a29bddeb63c13e152edc5571829b02d4ca61d41d5c5cf8dd40e39cc1b1948c1c",
+            "identity": "23568221442701dfd864839fc21123480ce58ed01b5c7e5575c658fb357ea373",
+            "inventory": "456ee41b687bd3341ac96007ad49fadb4fb5a8ff94811fc349de570721bbe83a",
+            "skills": "7db941d814c2a1aabc9b5a5d597f8ba4ed791a900f125af1787b6188a05b2ccc",
+            "relationships": "f5110d60b997464f706db74b9c0603627e9f84f09325f326c29b990a0070cc42",
+            "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035",
+            "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+            "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197"
+          },
+          "all": "7238fe82672b91dfa09be0c32dab86fdd4702255de9943a5c03b0eefe6f3d9a1",
+          "settings": {
+            "pits": 12,
+            "duels": 10,
+            "trawl": 10,
+            "vets": 25,
+            "worldTarget": 1800,
+            "boats": 4,
+            "population": 40,
+            "chat": 2,
+            "industry": 1,
+            "cycle": 1,
+            "merchants": 1,
+            "reserve": 1,
+            "castle": 1,
+            "schedule": 1,
+            "demand": 1,
+            "cognitive13": 1,
+            "population13": 1,
+            "finite13": 1,
+            "trade13": 1,
+            "spotlight14": 1
+          }
+        },
+        "afterTicks": {
+          "before": 557,
+          "after": 557,
+          "lost": 0,
+          "new": 0,
+          "changed": 3,
+          "sample": {
+            "p_lab bot 0957": [
+              "role",
+              "seen",
+              "worldSkills14",
+              "pestPoints15",
+              "goals",
+              "warriorTokens15",
+              "progression15",
+              "spatial19",
+              "cognitive13",
+              "plan",
+              "observedLevels",
+              "trawlRolls15",
+              "bag",
+              "activity",
+              "pizazz15",
+              "combat",
+              "work",
+              "hp",
+              "questStamp",
+              "questPoints",
+              "goal",
+              "location",
+              "individual16",
+              "targetSkill",
+              "cash",
+              "gear",
+              "visits",
+              "levels",
+              "birth16",
+              "bankReady",
+              "curriculum12",
+              "residentSaved",
+              "planUntil",
+              "skills",
+              "intention19",
+              "quests"
+            ],
+            "p_lab bot 1958": [
+              "role",
+              "seen",
+              "worldSkills14",
+              "pestPoints15",
+              "goals",
+              "warriorTokens15",
+              "progression15",
+              "spatial19",
+              "cognitive13",
+              "plan",
+              "observedLevels",
+              "trawlRolls15",
+              "bag",
+              "activity",
+              "pizazz15",
+              "combat",
+              "work",
+              "hp",
+              "questStamp",
+              "questPoints",
+              "goal",
+              "location",
+              "individual16",
+              "targetSkill",
+              "cash",
+              "gear",
+              "visits",
+              "levels",
+              "birth16",
+              "bankReady",
+              "curriculum12",
+              "residentSaved",
+              "planUntil",
+              "skills",
+              "intention19",
+              "quests"
+            ],
+            "p_lab bot 1572": [
+              "role",
+              "seen",
+              "worldSkills14",
+              "pestPoints15",
+              "goals",
+              "warriorTokens15",
+              "progression15",
+              "spatial19",
+              "cognitive13",
+              "plan",
+              "observedLevels",
+              "trawlRolls15",
+              "bag",
+              "activity",
+              "pizazz15",
+              "combat",
+              "work",
+              "hp",
+              "questStamp",
+              "questPoints",
+              "goal",
+              "location",
+              "individual16",
+              "targetSkill",
+              "cash",
+              "gear",
+              "visits",
+              "levels",
+              "birth16",
+              "bankReady",
+              "curriculum12",
+              "residentSaved",
+              "planUntil",
+              "skills",
+              "intention19",
+              "quests"
+            ]
+          },
+          "world": [
+            "seconds",
+            "town",
+            "lw5",
+            "frontier",
+            "ai11"
+          ],
+          "ambientChanges": 3,
+          "controlledProfiles": 502
+        }
+      }
+    ],
+    "committedProfiles": 502,
+    "socialLines": 42,
+    "comparisons": {
+      "legacyIdentitySkillInventory": "961696bf3ca126960126474fb55fb1baa3bc5b9b98cabb7fff3c2f74fcbfb9f0",
+      "relationships": "9c81b2b1d292ef9969c46929b900b2b040a59c2773b175e1fff091809d504a4f",
+      "purposes": "d0823910f4e00afa277ec47c7bb4f7dae424dc0a884cfde735aad85f81ee2c09",
+      "worldCommon": "6f975e15348bbde9bd94caec38266c77645892fddd0b3535d967986bc178c002",
+      "ambientTotals": {
+        "workers": {
+          "count": 40,
+          "totals": {
+            "cash": 2520000,
+            "xp": 0,
+            "trips": 0,
+            "sales": 0,
+            "gear": 0
+          }
+        },
+        "town": {
+          "count": 15,
+          "totals": {
+            "cash": 7500,
+            "xp": 0,
+            "trips": 0,
+            "sales": 0,
+            "gear": 0
+          }
+        }
+      },
+      "economy": "a5894f86b0a0640b59538929d79b9127a93df2bf4de84aa9a03e52b978837537",
+      "book": "20bd8b44e4aa5197854d1219edaa9c7ab7228ba49420f3e65dc47d7ae1294197",
+      "greetings": "b38661ee5583ab4f1f6dcf717a872907a6854dc45104b4ade15648f79be66035"
+    }
+  }
+}

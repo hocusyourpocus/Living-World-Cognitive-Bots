@@ -1,0 +1,15 @@
+var probe=actor(201,new L(3182,3438,0));worktime(1,[probe]);
+fund(probe,{303:1,301:1,311:1,1351:1,590:1,1265:1,946:1});
+expect(probe.w.cash===431&&probe.r11.spent===69,'starter debit');
+probe.fish=JSON.parse(String(J('Earn').fish(probe.b,150000,12)));
+probe.r11.curriculum12={skill:7,until:age+300};
+expect(lw14Keep(probe.r11,383)===3,'protected shark reserve');
+probe.r11.produced=probe.r11.produced||{};
+probe.r11.produced[383]=probe.fish.kept;
+localGE(probe,function(){readyBank(probe)});
+var startSale=JSON.parse(JSON.stringify(snapshot(probe))), firstSold=probe.r11.earned/704;
+expect(firstSold===6&&probe.fish.kept===12,'first reserve');
+additionalCatch(probe,6);
+expect(probe.fish.retained===6&&probe.fish.sold===12&&probe.r11.earned===8448&&probe.w.cash===8879,'reserve receipt');
+print('RESERVE_REGRESSION',probe.i,firstSold,probe.fish.sold,probe.fish.retained,probe.w.cash);
+writeCase('reserve-regression.json',{id:probe.i,before:startSale,firstSold:firstSold,after:snapshot(probe)});

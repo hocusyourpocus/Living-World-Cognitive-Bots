@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "review": {
+    "perSetting": 20,
+    "reviewers": 2,
+    "win": 1,
+    "tie": 0.5,
+    "loss": 0,
+    "overall": 0.65,
+    "minimumSetting": 0.5,
+    "orderSeeds": [
+      52267,
+      20399
+    ]
+  },
+  "sampling": {
+    "population": [
+      500,
+      750,
+      1000,
+      1250,
+      1500,
+      1800,
+      2000
+    ],
+    "seeds": [
+      19,
+      83,
+      271
+    ],
+    "maxQueue": 64,
+    "heapMiB": 256,
+    "rssMiB": 512,
+    "reserveMiB": 2048,
+    "maxTierSeconds": 180
+  },
+  "accuracy": {
+    "supported": 0.97,
+    "falsePositive": 0.01,
+    "intent": 0.95,
+    "direct": 0.95,
+    "corrections": 0.95,
+    "silence": 0.95,
+    "repeatedFrames": 0.05,
+    "redundant": 0.02,
+    "critical": 0
+  },
+  "naturalness": "Each reviewer votes A, B or tie, rates both 1–5 and notes the first awkward line and reason. Count silence. Keep all judgments."
+}

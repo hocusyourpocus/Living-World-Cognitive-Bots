@@ -1,0 +1,29 @@
+{
+  "mode": "on",
+  "stage": "restart",
+  "status": true,
+  "elapsed": 93.22,
+  "jar": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "script": "40101870d3dcc439affa2f9716813df4912e686591d94fab80b3d72c4f96c18f",
+  "invoked": 0,
+  "probe": "+B3qBA6Kp6M0qZgdh4faPhbnxfQ7JtqzxzQfwfkAoi4=",
+  "checks": 4,
+  "idleSeconds": 518400,
+  "player": "9eea7a1ae73a8113f41065959c8068c1acc3d90a021fc0e2e4949abfb7524f51",
+  "preTick": "+B3qBA6Kp6M0qZgdh4faPhbnxfQ7JtqzxzQfwfkAoi4=",
+  "afterTicks": {
+    "before": 557,
+    "after": 557,
+    "lost": 0,
+    "new": 0,
+    "changed": 0,
+    "sample": {},
+    "world": [
+      "seconds",
+      "lw5",
+      "frontier"
+    ],
+    "ambientChanges": 0,
+    "controlledProfiles": 502
+  }
+}

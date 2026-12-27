@@ -1,0 +1,12 @@
+{
+  "integrity": "ok",
+  "jar_sha256": "10fb680145a075d1dda33d983a1d9c375c6c1f388d7a909500aed7788d557691",
+  "actor": "Jade 1004",
+  "isolated_fixture_uid": 0,
+  "counts": {
+    "5073": 2759617,
+    "5076": 49,
+    "5072": 136875
+  },
+  "stats_db_sha256": "8df843d127eddb509360d20b84a8c0b6f4d09f2f17d2a79bdda6bbf1cffb2501"
+}

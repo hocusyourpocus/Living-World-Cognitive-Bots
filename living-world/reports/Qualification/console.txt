@@ -1,0 +1,190 @@
+Independent work folder [isolated workspace]
+Session [isolated workspace] 
+Build e9da04d7e7234b52bf834f286802b318b89d7e8e4fa72b8350005272d4cfd863
+Running isolation
+  PASS P0.01
+  PASS P0.02
+  PASS P0.03
+  PASS P0.04
+  PASS P0.05
+  PASS P0.06
+Running mind
+  PASS P1.01
+  PASS P1.02
+  PASS P1.03
+  PASS P1.04
+  PASS P1.05
+  PASS P1.06
+  PASS P1.07
+  PASS P1.08
+Running pilot
+  PASS P2.01
+  PASS P2.02
+  PASS P2.03
+  PASS P2.04
+  PASS P2.05
+  PASS P2.09
+  PASS P2.10
+Running rhythm
+  PASS P3.01
+  PASS P3.02
+  PASS P3.03
+  PASS P3.04
+  PASS P3.05
+  PASS P3.06
+  PASS P3.07
+  PASS P3.08
+Running experience
+  PASS P4.01
+  PASS P4.02
+  PASS P4.03
+  PASS P4.04
+  PASS P4.05
+  PASS P4.06
+  PASS P4.07
+Running groups
+  PASS P5.01
+  PASS P5.02
+  PASS P5.03
+  PASS P5.04
+  PASS P5.05
+  PASS P5.06
+  PASS P5.07
+  PASS P5.08
+  PASS P5.09
+  PASS P5.10
+  PASS P5.11
+  PASS P5.12
+Running history
+  PASS P2.06
+  PASS P2.07
+  PASS P2.08
+  PASS P6.01
+  PASS P6.02
+  PASS P6.03
+  PASS P6.04
+  PASS P6.05
+  PASS P6.06
+  PASS P6.07
+  PASS P6.08
+Running gp
+  PASS GP.01
+  PASS GP.02
+  PASS GP.03
+  PASS GP.04
+  PASS GP.05
+  PASS GP.06
+Running scale
+  PASS P7.02
+  PASS P7.03
+  PASS P7.04
+  PASS P7.06
+  PASS P7.07
+  tier 500 complete 9 of 63
+  tier 750 complete 18 of 63
+  tier 1000 complete 27 of 63
+  tier 1250 complete 36 of 63
+  tier 1500 complete 45 of 63
+  tier 1800 complete 54 of 63
+  tier 2000 complete 63 of 63
+  PASS P7.01
+  PASS P7.05
+Running review
+  PASS P7.09
+Recorded 73 of 74 independent tests { peakRSS: 277569536, lowFreeMiB: 23553, pauses: 0 }
+Session [isolated workspace] 
+Build e9da04d7e7234b52bf834f286802b318b89d7e8e4fa72b8350005272d4cfd863
+Running isolation
+  PASS P0.01
+  PASS P0.02
+  PASS P0.03
+  PASS P0.04
+  PASS P0.05
+  PASS P0.06
+Running mind
+  PASS P1.01
+  PASS P1.02
+  PASS P1.03
+  PASS P1.04
+  PASS P1.05
+  PASS P1.06
+  PASS P1.07
+  PASS P1.08
+Running pilot
+  PASS P2.01
+  PASS P2.02
+  PASS P2.03
+  PASS P2.04
+  PASS P2.05
+  PASS P2.09
+  PASS P2.10
+Running rhythm
+  PASS P3.01
+  PASS P3.02
+  PASS P3.03
+  PASS P3.04
+  PASS P3.05
+  PASS P3.06
+  PASS P3.07
+  PASS P3.08
+Running experience
+  PASS P4.01
+  PASS P4.02
+  PASS P4.03
+  PASS P4.04
+  PASS P4.05
+  PASS P4.06
+  PASS P4.07
+Running groups
+  PASS P5.01
+  PASS P5.02
+  PASS P5.03
+  PASS P5.04
+  PASS P5.05
+  PASS P5.06
+  PASS P5.07
+  PASS P5.08
+  PASS P5.09
+  PASS P5.10
+  PASS P5.11
+  PASS P5.12
+Running history
+  PASS P2.06
+  PASS P2.07
+  PASS P2.08
+  PASS P6.01
+  PASS P6.02
+  PASS P6.03
+  PASS P6.04
+  PASS P6.05
+  PASS P6.06
+  PASS P6.07
+  PASS P6.08
+Running gp
+  PASS GP.01
+  PASS GP.02
+  PASS GP.03
+  PASS GP.04
+  PASS GP.05
+  PASS GP.06
+Running scale
+  PASS P7.02
+  PASS P7.03
+  PASS P7.04
+  PASS P7.06
+  PASS P7.07
+  tier 500 complete 9 of 63
+  tier 750 complete 18 of 63
+  tier 1000 complete 27 of 63
+  tier 1250 complete 36 of 63
+  tier 1500 complete 45 of 63
+  tier 1800 complete 54 of 63
+  tier 2000 complete 63 of 63
+  PASS P7.01
+  PASS P7.05
+Running review
+  PASS P7.09
+Running handoff
+  PASS P7.08
+Recorded 74 of 74 independent tests { peakRSS: 278609920, lowFreeMiB: 23330, pauses: 0 }
+Clean reproduction complete. Review both LW16-run folders in [isolated workspace]
