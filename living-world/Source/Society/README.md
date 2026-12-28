@@ -9,7 +9,7 @@ The input must already contain Cognitive Bots 1.7 and the natural wording fix. T
 
 After a rebuild, update the fast-forward's `$expectedJar`.
 
-**Switch off:** `-Dlivingworld.society18=off`. **Go back:** 1.7 loads the same world and ignores the extra notes.
+**Switch off:** `-Dlivingworld.society18=off`. **Go back:** 1.7 loads the same world, if it was closed normally, and ignores the extra notes.
 
 ## Fast-forward
 One changed line is inside the ranges the fast-forward reads: 2904. It gains `if(typeof lw18!=='undefined')o.utility+=lw18.run('pull',0,v.r11,k);`, which does nothing there because `lw18` does not exist. `ff.py` for 24 hours on the same saved world gave the same statistics with and without 1.8, kept the notes and clan, and the result loaded in the server. The Windows script itself was not run.

@@ -170,18 +170,28 @@ function held09(){
 function fresh(){var v={buyers:120000,v:2,seconds:0,cycles:0,gp:3000000,trades:0,reserves:0,items:{},workers:[]}
  jobs.forEach(function(j,i){v.workers.push(profile(i))})
  return v}
+var store18=eval(String(new java.lang.String(J('core.game.system.command.sets.LocalEconomy').class.getResourceAsStream('/local/livingworld/Save18.js').readAllBytes(),'UTF-8'))),closed18=false
 function load(){
  exec('CREATE TABLE IF NOT EXISTS hybrid_world_v2 (id INTEGER PRIMARY KEY, state TEXT NOT NULL)')
- S=null;query('SELECT state FROM hybrid_world_v2 WHERE id=1',function(r){S=JSON.parse(String(r.getString(1)))})
+ S=store18.load(db)
  if(!S){var old=false;query("SELECT name FROM sqlite_master WHERE type='table' AND name='hybrid_world_v1'",function(){old=true});if(old)query('SELECT state FROM hybrid_world_v1 WHERE id=1',function(r){S=JSON.parse(String(r.getString(1)))})}
  if(!S)S=fresh()
  if(S.buyers===undefined)S.buyers=120000;migrate();index09()
  Object.keys(spec).forEach(price);Object.keys(basics26).forEach(price);identities=S.native||{};delete S.native
 }
 function save(){
- var st=db.prepareStatement('INSERT OR REPLACE INTO hybrid_world_v2(id,state) VALUES(1,?)')
- try{S.native=identities;st.setString(1,v11.serialize());delete S.native;st.executeUpdate()}finally{st.close()}
+ check(!closed18,'The world is closing')
+ try{S.native=identities;v11.serialize(function(state,dirty){store18.save(db,state,dirty);return store18.stats})}finally{delete S.native}
 }
+// The last tick can still be running here. closed18 stops further saves, and the database lock waits
+// for one in progress, so this only ever reads a complete, committed world.
+GW.getShutdownListeners().add(new (Java.extend(J('core.api.ShutdownListener'),{shutdown:function(){
+ closed18=true
+ try{DB.run(new (Java.extend(J('kotlin.jvm.functions.Function1'),{invoke:function(c){
+  try{if(store18.merge(c))log('Economy saved as one record.')}catch(e){log('Economy kept as separate records: '+e)}
+  return UNIT
+ }}))())}catch(e){log('Economy kept as separate records: '+e)}
+}}))())
 function sync(){
  last=S
  Object.keys(S.items).forEach(function(id){var v=S.items[id];v.p=min(v.p,2147483647);prices.put(I.valueOf(+id),I.valueOf(v.p))})
@@ -5527,14 +5537,11 @@ var counter18=(function(){
   if(db||!S||S!==last)return false
   var wrote=false,problem=null
   var Writer=Java.extend(J('kotlin.jvm.functions.Function1'),{invoke:function(c){
-   var st=null
    try{
-    if(!c.getAutoCommit())throw Error('market busy')
-    var data
-    try{S.native=identities;data=JSON.stringify(S)}finally{delete S.native}
-    st=c.prepareStatement('UPDATE hybrid_world_v2 SET state=? WHERE id=1')
-    st.setString(1,data);wrote=st.executeUpdate()===1
-   }catch(e){problem=e}finally{if(st)try{st.close()}catch(ignored){}}
+    if(closed18||!c.getAutoCommit())throw Error('market busy')
+    c.setAutoCommit(false)
+    try{db=c;save();c.commit();wrote=true}catch(e){store18.forget();c.rollback();throw e}finally{db=null;c.setAutoCommit(true)}
+   }catch(e){problem=e}
    return UNIT
   }})
   try{DB.run(new Writer())}catch(e){problem=e}

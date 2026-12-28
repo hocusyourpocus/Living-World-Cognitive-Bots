@@ -2,7 +2,7 @@
 
 A resident with eight raw lobsters can sell them, cook them or interrupt the trip to join friends. A preference can change which destination looks attractive. The server still decides if the route is usable, whether a buyer exists and what the resident owns when asked later.
 
-The game now runs Cognitive Bots 1.8. Its scripts are in [Current](../living-world/Current), and [Source](../living-world/Source/README.md) lists what each version added. The walkthrough below follows the v1.6 decision code, which 1.7 and 1.8 build on.
+[Game 12.10](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-game-12.10) runs Cognitive Bots 1.8. Its scripts are in [Current](../living-world/Current), and [Source](../living-world/Source/README.md) lists what each version added. The walkthrough below follows the v1.6 decision code, which 1.7 and 1.8 build on.
 
 The [Living World V12.9 release](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-0.2.9-game-12.9) pairs Client V4 R3 with Cognitive Bots 1.6. This archive captures the **v1.6 C3 qualification source** and its earlier comparison builds. The original test reports describe the builds available during qualification. Check the game repository for current packaging and installation instructions.
 
@@ -49,7 +49,7 @@ Read the [scenario source](../living-world/Source/Integration/catherby.js) and [
 | 1.5 | Language, context, voice and controlled adaptation | [Dictionary builder](../earlier/v1.5/language/compile.cjs), [tests](../earlier/v1.5/tests) and [accepted baseline](../living-world/Source/Integration/A/Autonomy11.js) |
 | 1.6 | Individual decisions, learning, social experience, personal history and financial safeguards | [Portable sources](../living-world/Source/Integration/input/core), [complete enabled script](../living-world/Source/Integration/Autonomy11.js), [controller](../living-world/Source/Integration/controller.js) and [native money service](../living-world/Source/Integration/gp/MoneyPouch.java) |
 | 1.7 | Everyday conversation, dream items, reactions, habits, trade wording and a shared market | [Realism](../living-world/Source/Realism), [Wording](../living-world/Source/Wording) and [Market](../living-world/Source/Market) |
-| 1.8 | Gossip, memories of players, clans, money habits and shared activities | [Society](../living-world/Source/Society) |
+| 1.8 | Gossip, memories of players, clans, money habits, shared activities and earned income | [Society](../living-world/Source/Society) and [Income](../living-world/Source/Income) |
 
 The Java-side financial checks remain active when individuality is disabled. The inclusive ceiling of 100 trillion GP applies to combined balances and rights. Individual stacks and orders have their own limits. See [native accounting](../living-world/reports/Money/Native-GP.md).
 

@@ -59,8 +59,9 @@ if (process.argv.includes('--current')) {
     const text = fs.readFileSync(path.join(source,'input/core',file+'.js'));
     assert.ok(resident.indexOf(text) >= 0 && resident.indexOf(text) === resident.lastIndexOf(text), file);
   }
-  for (const name of ['Realism17','Society18']) assert.ok(resident.includes('/local/livingworld/'+name+'.js'), name);
-  assert.ok(fs.readFileSync(path.join(now,'Society18.js')).equals(fs.readFileSync(path.join(sources,'Society/Society18.js'))));
+  for (const name of ['Realism17','Society18','Income19']) assert.ok(resident.includes('/local/livingworld/'+name+'.js'), name);
+  for (const file of ['Society/Society18.js','Income/Income19.js'])
+    assert.ok(fs.readFileSync(path.join(now,path.basename(file))).equals(fs.readFileSync(path.join(sources,file))),file);
   const work = fs.mkdtempSync(path.join(os.tmpdir(),'current-'));
   for (const name of ['Autonomy11.js','controller.js','Realism17.js','Market17.js']) fs.copyFileSync(path.join(now,name),path.join(work,name));
   fs.copyFileSync(path.join(source,'host.cjs'),path.join(work,'host.cjs'));

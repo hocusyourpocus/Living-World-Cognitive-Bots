@@ -2,7 +2,7 @@
 
 **What happens when three characters see the same choices but remember different experiences?** This project started with residents who fish, trade, train together and answer questions in Living World. The same decision code also runs in a small space-station simulation you can take apart and adapt.
 
-**Current version: 1.8.** Residents now gossip, remember players, form clans, save for items and talk more like players. See [what changed](CHANGELOG.md).
+**Current version: 1.8.** Residents now gossip, remember players, form clans, save for items, earn their own GP and talk more like players. Play it in [game 12.10](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-game-12.10). See [what changed](CHANGELOG.md).
 
 [**Download the portable kit · 90 KiB ZIP**](https://github.com/hocusyourpocus/Living-World-Cognitive-Bots/raw/refs/heads/main/downloads/living-world-portable-1.6.zip) · [Adapt it to your game](portable/README.md) · [Explore the original integration](docs/LIVING-WORLD.md) · [Inspect the results](docs/TESTING.md)
 
@@ -20,7 +20,7 @@ The example needs no game client, API key, model download or package installatio
 | --- | --- | --- |
 | Version | **1.8** | **1.6** |
 | Decisions, goals, mood, history and groups | Yes | Yes, the same four modules |
-| Conversation, gossip, clans, dream items and market | Yes | No |
+| Conversation, gossip, clans, dream items, income and market | Yes | No |
 | Runs in | The game's Java server | Any browser or Node.js |
 
 Versions 1.7 and 1.8 did not change the four decision modules, so the kit stays at 1.6. The new behavior depends on the game server.
@@ -61,4 +61,4 @@ Could a colony remember who arrived to help? Could a shopkeeper change suppliers
 
 The **[portable kit](portable/)**, including its code, examples, tests and guide, is released under the [MIT License](portable/LICENSE). The standalone ZIP contains just that kit. Keep the license notice with copies. The grant is limited to the portable kit.
 
-The current game scripts and the 1.7 and 1.8 source run inside the 2009Scape-based server and use its classes. The `Current`, `Market`, `Realism`, `Wording`, `Society` and `Lab` folders are provided under the [GNU AGPL v3](living-world/LICENSE), like the [game source](https://github.com/hocusyourpocus/2009Scape-Living-World/tree/main/source). The older Living World files, historical packages, test records and third-party material are outside both grants.
+The current game scripts and the 1.7 and 1.8 source run inside the 2009Scape-based server and use its classes. The `Current`, `Market`, `Realism`, `Wording`, `Society`, `Income` and `Lab` folders are provided under the [GNU AGPL v3](living-world/LICENSE), like the [game source](https://github.com/hocusyourpocus/2009Scape-Living-World/tree/main/source). The older Living World files, historical packages, test records and third-party material are outside both grants.

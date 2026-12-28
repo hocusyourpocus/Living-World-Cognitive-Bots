@@ -4,22 +4,25 @@
 
 `node tools/check.cjs --current` checks the [current scripts](../living-world/Current) without a game. It verifies the fingerprints, confirms that the four v1.6 decision modules are still embedded unchanged, and runs 12 conversation and habit tests and 15 market tests.
 
-The live scenarios in [Lab](../living-world/Source/Lab) ran on 28 December 2026 on the server recorded in [manifest.json](../living-world/Current/manifest.json), under Linux and Java 11, with 20 residents, a synthetic player and 20 ms ticks.
+The live scenarios in [Lab](../living-world/Source/Lab) ran on 28 December 2026 on the published [game 12.10](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-game-12.10) server, under Linux and Java 11, with 20 residents, a synthetic player and 20 ms ticks.
 
 | Scenario | Ticks | Passed | Failed |
 | --- | ---: | ---: | ---: |
-| `society` | 1500 | 48 | 0 |
+| `society` | 1500 | 48 | 0 in two of four runs |
+| `society`, shopping only | 700 | 21 | 0 |
 | `acts` | 900 | 11 | 0 |
 | `persist`, then `restart` | 100 each | 2, then 4 | 0 |
 | `older`, v1.8 switched off | 100 | 7 | 0 |
 | `older`, on a server without v1.8 | 100 | 6 | 0 |
+| `income` | 900 | 11 | 0 |
+| `save19`, then `restart` | 100 each | 4, then 5 | 0 |
 | `dream` | 900 | 22 | 0 |
 | `wording` | 900 | 16 | 0 |
-| `steps` | 900 | 6 | 0 in three of four runs |
+| `steps` | 900 | 6 | 0 |
 
-The fourth `steps` run saw no "gz" in five tries. That reaction is random.
+The other two `society` runs each missed one step. In one, no resident was free for a minigame in time. In the other, the test resident bought nothing before the step ended. `steps` can miss its random "gz" in the same way.
 
-An earlier v1.8 build was compared with the same server without v1.8, with 500 residents over 400 ticks. It was not repeated on the current build.
+An earlier v1.8 build was compared with the same server without v1.8, with 500 residents over 400 ticks. It was not repeated on this server.
 
 | 500 residents | Without 1.8 | With 1.8 |
 | --- | ---: | ---: |

@@ -6314,7 +6314,7 @@ function planObservation20(r,b,kind,value){
   if(kind==='kill'||kind==='death'||kind==='damage'||kind==='resource'||kind==='xp'){
    cognition13.event(r,kind,value,now,hazardKey13(b))
   }
-  planner19.observe(r,kind,value,now,place);if(typeof lw16!=='undefined'){lw16.run('action',null,r,b,kind,value);}if(typeof lw17!=='undefined'){lw17.run('event',null,r,b,kind,value);}if(typeof lw18!=='undefined'){lw18.run('event',null,r,b,kind,value);}if(typeof lw15Enabled==='function'&&lw15Enabled())lw15Mood(r,kind);if(lw14Enabled()&&kind==='death'&&r.role==='resident')LW14Journey.death(r,now,hazardKey13(b));
+  planner19.observe(r,kind,value,now,place);if(typeof lw16!=='undefined'){lw16.run('action',null,r,b,kind,value);}if(typeof lw17!=='undefined'){lw17.run('event',null,r,b,kind,value);}if(typeof lw18!=='undefined'){lw18.run('event',null,r,b,kind,value);}if(typeof lw19!=='undefined'){lw19.run('event',null,r,b,kind);}if(typeof lw15Enabled==='function'&&lw15Enabled())lw15Mood(r,kind);if(lw14Enabled()&&kind==='death'&&r.role==='resident')LW14Journey.death(r,now,hazardKey13(b));
   if(kind==='xp')spatial19.earned(r,value,l.getX(),l.getY(),l.getZ(),now);
   if(kind==='death'||kind==='damage'&&value>=.2)spatial19.threat(r,l.getX(),l.getY(),l.getZ(),now);
   if(place)cognition13.visit(r,place,now);
@@ -7227,7 +7227,7 @@ function meet20(){
  }
 }
 function socialLoop20(){
- try{socialPulse20();meet20();visit32();if(typeof lw16!=='undefined'){lw16.run('organize',null);}if(typeof lw17!=='undefined'){lw17.run('pulse',null);}if(typeof lw18!=='undefined'){lw18.run('pulse',null);}}catch(e){socialPending13=null;fault20('social',e)}
+ try{socialPulse20();meet20();visit32();if(typeof lw16!=='undefined'){lw16.run('organize',null);}if(typeof lw17!=='undefined'){lw17.run('pulse',null);}if(typeof lw18!=='undefined'){lw18.run('pulse',null);}if(typeof lw19!=='undefined'){lw19.run('pulse',null);}}catch(e){socialPending13=null;fault20('social',e)}
 }
 
 
@@ -9491,7 +9491,7 @@ function bankHandle(v,bank){
   if(!vault.add(item,false)||vault.getAmount(id)!==before+n){var delta=vault.getAmount(id)-before;if(delta>0)vault.remove(new Item(id,delta),false);bag.add(original,false);return}
   }r.vault[id]=(lw14Enabled()?tradeUnits21(r.vault[id]):r.vault[id]||0)+n;r.produced[k]-=n;stored+=n
  });
- if(stored){r.bankTrips=(r.bankTrips||0)+1;if(typeof lw16!=='undefined'){lw16.run('bank',null,v,bank);}v.w.trips++;v.w.sales=v.w.trips;actionMetrics.bank+=stored;r.goal='Sell gathered supplies'}
+ if(typeof lw19!=='undefined'){stored+=lw19.run('bank',0,v);}if(stored){r.bankTrips=(r.bankTrips||0)+1;if(typeof lw16!=='undefined'){lw16.run('bank',null,v,bank);}v.w.trips++;v.w.sales=v.w.trips;actionMetrics.bank+=stored;r.goal='Sell gathered supplies'}
  reserveBank15(v);r.atBank=age;r.bankReady=true;v.next=age+12;capture(b,r,true);return true
 }
 function countGoods(b,r){
@@ -9547,7 +9547,7 @@ function requestTool(v,id){var r=v.r11;if(!r.want&&v.w.cash>300){r.want=id;r.wan
 function autonomous(v,i){
  var b=v.b;if(v.r11&&v.wear14&&v.wear14.length&&b&&b.isActive())if(typeof lw16!=='undefined'){var pendingWear16=v.wear14[v.wear14.length-1];lw16.run('wear',null,v,pendingWear16.id,pendingWear16.slot);}if(!activeWorker(v)){try{var hm=HunterMgr126.getInstance(b);if(hm&&!hm.getTraps().isEmpty())hm.logout(b)}catch(e){}residents[i]=null;return}
  if(!v.r11)v.r11=record(b,v.w,'resident');
- var r=v.r11;if(counter18.waiting(v)||age<v.next||b.getWalkingQueue().hasPath()||b.getLocks().isInteractionLocked())return;if(typeof lw18!=='undefined'&&lw18.run('hold',false,v))return;if(typeof lw17!=='undefined'&&lw17.run('pause',false,v))return;mark11(r);strategy(b,r,v.w,"resident");if(r.rcAbyss127&&abyssInside127(b.getLocation())&&b.inCombat()){if(abyssTrip127(v))return}if(b.inCombat()){combatDecision(v);return}if(observeOutcome12(v))return;if(lw14Enabled()&&LW14Journey.recover(v))return;
+ var r=v.r11;if(counter18.waiting(v)||age<v.next||b.getWalkingQueue().hasPath()||b.getLocks().isInteractionLocked())return;if(typeof lw18!=='undefined'&&lw18.run('hold',false,v))return;if(typeof lw19!=='undefined'&&lw19.run('hold',false,v))return;if(typeof lw17!=='undefined'&&lw17.run('pause',false,v))return;mark11(r);strategy(b,r,v.w,"resident");if(r.rcAbyss127&&abyssInside127(b.getLocation())&&b.inCombat()){if(abyssTrip127(v))return}if(b.inCombat()){combatDecision(v);return}if(observeOutcome12(v))return;if(lw14Enabled()&&LW14Journey.recover(v))return;
  if(r.rcAbyss127){if(abyssTrip127(v))return}
  if(r.essenceTrip127||inEssence127(b.getLocation())){if(essenceTrip127(v))return}
  if(r.farmTrip25&&farmTripCheck25(v))return;if(farmLockerReturn25(v))return;if(lw14Enabled()&&v.studyTrip16&&(!questAllows20(b,v.studyTrip16.s)||
@@ -9593,7 +9593,7 @@ function transactResident(v){
  if(lw14Enabled()&&v&&(v.pending12||v.before11||v.nativeTrade14||v.activity14||v.b&&v.b.inCombat()))return;
  if(!v||!activeWorker(v)||!v.r11)return;
  var w=v.w,r=v.r11,b=v.b,bag=b.getInventory();
- if(r.want||r.bankReady||r.want12)mark11(r);if(r.want12&&!v.pending12&&!v.before11)shop12(v);if(typeof lw17!=='undefined'){lw17.run('shop',null,v);}if(typeof lw18!=='undefined'){lw18.run('shop',null,v);}
+ if(r.want||r.bankReady||r.want12)mark11(r);if(r.want12&&!v.pending12&&!v.before11)shop12(v);if(typeof lw17!=='undefined'){lw17.run('shop',null,v);}if(typeof lw18!=='undefined'){lw18.run('shop',null,v);}if(typeof lw19!=='undefined'){lw19.run('shop',null,v);}
  // Login loadout or a real banking stop. Funds are debited at the quoted price.
  if(r.want&&(age-v.created11<120||r.bankReady&&age-(r.atBank||age)<50)){
   var id=r.want,q=price(id),cost=Math.max(1,q.p);
@@ -9678,7 +9678,7 @@ function combatTarget(b){
   var d=dist(b.getLocation(),n.getLocation()),cb=n.getDefinition().getCombatLevel();
   if(d<nearest&&cb<=Math.max(3,Math.floor(level*.7))&&n.getSkills().getLifepoints()>0&&!n.inCombat()&&option(n,'attack')){nearest=d;best=n}
  }
- return best
+ return typeof lw19!=='undefined'?lw19.run('target',best,b,best):best
 }
 function hazardKey13(b){var l=b.getLocation();return Math.floor(l.getX()/16)+'/'+Math.floor(l.getY()/16)+'/'+l.getZ()}
 function combatDecision(v){
@@ -11535,9 +11535,9 @@ function cleanHooks(){
 
 // Keep the existing single-transaction database format. Re-encode only changed
 // profiles; serialize the ordinary economy state as before, and include all profiles.
-var lw17=eval(String(new java.lang.String(J('core.game.system.command.sets.LocalEconomy').class.getResourceAsStream('/local/livingworld/Realism17.js').readAllBytes(),'UTF-8')));var lw18=eval(String(new java.lang.String(J('core.game.system.command.sets.LocalEconomy').class.getResourceAsStream('/local/livingworld/Society18.js').readAllBytes(),'UTF-8')));var jsonOwner11=null,jsonCache11={},jsonDirty11={},saveMetrics11={writes:0,maxMS:0,averageMS:0};
+var lw17=eval(String(new java.lang.String(J('core.game.system.command.sets.LocalEconomy').class.getResourceAsStream('/local/livingworld/Realism17.js').readAllBytes(),'UTF-8')));var lw18=eval(String(new java.lang.String(J('core.game.system.command.sets.LocalEconomy').class.getResourceAsStream('/local/livingworld/Society18.js').readAllBytes(),'UTF-8')));var lw19=eval(String(new java.lang.String(J('core.game.system.command.sets.LocalEconomy').class.getResourceAsStream('/local/livingworld/Income19.js').readAllBytes(),'UTF-8')));var jsonOwner11=null,jsonCache11={},jsonDirty11={},saveMetrics11={writes:0,maxMS:0,averageMS:0};
 function mark11(r){if(r&&r.name)jsonDirty11['p_'+String(r.name).toLowerCase()]=true}
-function serialize(){
+function serialize(save){if(save){saveMetrics11=save(S,jsonDirty11);jsonDirty11={};return}
  var begin=java.lang.System.nanoTime(),a=S.ai11;
  if(!a||!a.profiles)return JSON.stringify(S);
  var p=a.profiles,keys=Object.keys(p),parts=[];

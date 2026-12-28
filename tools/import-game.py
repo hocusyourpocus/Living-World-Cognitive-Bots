@@ -13,7 +13,7 @@ def main(jar,version):
  jar=Path(jar);out=root/'living-world/Current'
  with zipfile.ZipFile(jar) as j:
   files={'Autonomy11.js':j.read(auto),'controller.js':controller(j.read(ctl))}
-  for name in ('Realism17.js','Society18.js','Market17.js'):files[name]=j.read('local/livingworld/'+name)
+  for name in ('Realism17.js','Society18.js','Income19.js','Market17.js'):files[name]=j.read('local/livingworld/'+name)
  for name,data in files.items():(out/name).write_bytes(data)
  record={'version':version,'server':sha(jar.read_bytes()),'files':{n:sha(b) for n,b in files.items()}}
  (out/'manifest.json').write_text(json.dumps(record,indent=1)+'\n',encoding='utf8',newline='\n')
