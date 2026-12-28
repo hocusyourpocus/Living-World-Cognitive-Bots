@@ -1,6 +1,8 @@
 # Living World Cognitive Bots
 
-**What happens when three characters see the same choices but remember different experiences?** This project started with residents who fish, trade, train together and answer questions in Living World. The same decision code now runs in a small space-station simulation you can take apart and adapt.
+**What happens when three characters see the same choices but remember different experiences?** This project started with residents who fish, trade, train together and answer questions in Living World. The same decision code also runs in a small space-station simulation you can take apart and adapt.
+
+**Current version: 1.8.** Residents now gossip, remember players, form clans, save for items and talk more like players. See [what changed](CHANGELOG.md).
 
 [**Download the portable kit · 90 KiB ZIP**](https://github.com/hocusyourpocus/Living-World-Cognitive-Bots/raw/refs/heads/main/downloads/living-world-portable-1.6.zip) · [Adapt it to your game](portable/README.md) · [Explore the original integration](docs/LIVING-WORLD.md) · [Inspect the results](docs/TESTING.md)
 
@@ -12,6 +14,17 @@
 
 The example needs no game client, API key, model download or package installation. To embed the engine, copy [living-world.js](portable/living-world.js) and [its license](portable/LICENSE). Use [relay.js](portable/relay.js) as a working example of how to supply actions and record outcomes.
 
+## What runs where
+
+| | Living World game | Portable kit |
+| --- | --- | --- |
+| Version | **1.8** | **1.6** |
+| Decisions, goals, mood, history and groups | Yes | Yes, the same four modules |
+| Conversation, gossip, clans, dream items and market | Yes | No |
+| Runs in | The game's Java server | Any browser or Node.js |
+
+Versions 1.7 and 1.8 did not change the four decision modules, so the kit stays at 1.6. The new behavior depends on the game server.
+
 ## How the bots make decisions
 
 The host supplies the legal actions and a snapshot of the world. Each resident has stable motives, a short list of goals, changing moods and a limited memory. The engine rejects unsafe, unavailable or unaffordable options, then scores the remaining choices. It returns a proposal with reasons. The host checks again, executes an action and supplies a verified result.
@@ -22,11 +35,14 @@ A failed trip can discourage a route. A successful collaboration can affect a la
 | --- | --- |
 | Add decisions to my own simulation | [Portable API, fields and event examples](portable/README.md) |
 | See how social behavior and dialogue work | [Game integration walkthrough](docs/LIVING-WORLD.md) and [language source](earlier/v1.5/core) |
+| Read the current game scripts | [Current scripts](living-world/Current) and [source by version](living-world/Source/README.md) |
 | Inspect the exact v1.6 build | [Original modules](living-world/Source/Integration/input/core), [host adapters and server scripts](living-world/Source/Integration) |
 | Verify a claim or repeat a comparison | [Testing guide](docs/TESTING.md), [92-row register](living-world/Test%20register.csv) and [recorded outputs](living-world/reports) |
 | Play Living World | [Game and launcher repository](https://github.com/hocusyourpocus/2009Scape-Living-World) |
 
 ## What the tests found
+
+These are v1.6 results. Versions 1.7 and 1.8 have [their own tests](docs/TESTING.md#versions-17-and-18). The recognition tests have not been repeated on them.
 
 | Measurement | Recorded result |
 | --- | --- |
@@ -43,4 +59,6 @@ Could a colony remember who arrived to help? Could a shopkeeper change suppliers
 
 ## Reuse
 
-The **[portable kit](portable/)**, including its code, examples, tests and guide, is released under the [MIT License](portable/LICENSE). The standalone ZIP contains just that kit. Keep the license notice with copies. The grant is limited to the portable kit. The archived Living World implementation, historical packages, test records and third-party material are outside that grant.
+The **[portable kit](portable/)**, including its code, examples, tests and guide, is released under the [MIT License](portable/LICENSE). The standalone ZIP contains just that kit. Keep the license notice with copies. The grant is limited to the portable kit.
+
+The current game scripts and the 1.7 and 1.8 source run inside the 2009Scape-based server and use its classes. The `Current`, `Market`, `Realism`, `Wording`, `Society` and `Lab` folders are provided under the [GNU AGPL v3](living-world/LICENSE), like the [game source](https://github.com/hocusyourpocus/2009Scape-Living-World/tree/main/source). The older Living World files, historical packages, test records and third-party material are outside both grants.

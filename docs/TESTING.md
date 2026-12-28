@@ -1,8 +1,40 @@
 # Test results and reproduction
 
+## Versions 1.7 and 1.8
+
+`node tools/check.cjs --current` checks the [current scripts](../living-world/Current) without a game. It verifies the fingerprints, confirms that the four v1.6 decision modules are still embedded unchanged, and runs 12 conversation and habit tests and 15 market tests.
+
+The live scenarios in [Lab](../living-world/Source/Lab) ran on 28 December 2026 on the server recorded in [manifest.json](../living-world/Current/manifest.json), under Linux and Java 11, with 20 residents, a synthetic player and 20 ms ticks.
+
+| Scenario | Ticks | Passed | Failed |
+| --- | ---: | ---: | ---: |
+| `society` | 1500 | 48 | 0 |
+| `acts` | 900 | 11 | 0 |
+| `persist`, then `restart` | 100 each | 2, then 4 | 0 |
+| `older`, v1.8 switched off | 100 | 7 | 0 |
+| `older`, on a server without v1.8 | 100 | 6 | 0 |
+| `dream` | 900 | 22 | 0 |
+| `wording` | 900 | 16 | 0 |
+| `steps` | 900 | 6 | 0 in three of four runs |
+
+The fourth `steps` run saw no "gz" in five tries. That reaction is random.
+
+An earlier v1.8 build was compared with the same server without v1.8, with 500 residents over 400 ticks. It was not repeated on the current build.
+
+| 500 residents | Without 1.8 | With 1.8 |
+| --- | ---: | ---: |
+| Memory after collection | 1270 MB | 1281 MB |
+| Script time per tick, median | 12.3 ms | 13.8 ms |
+| 95th percentile | 36.4 ms | 46.9 ms |
+| Worst single tick | 297 ms | 674 ms |
+
+A normal tick lasts 600 ms. The worst tick came soon after a cold start and was not traced to one cause. Play lasting hours, thousands of residents and human ratings have not been tested for 1.8.
+
+## Version 1.6
+
 These records describe the Cognitive Bots v1.6 C3 qualification build. The [original report](../living-world/Testing%20results.md), [CSV register](../living-world/Test%20register.csv) and [defect history](../living-world/Defects.md) preserve the evidence and release assessment from that time. The rows overlap. Adding assertions, scenarios and acceptance criteria would double count work.
 
-## Reproduce from a clean checkout
+### Reproduce from a clean checkout
 
 Use Node.js 24 with no package installation. Run the commands below from the repository root. Use a local machine with more than 4 GiB of free memory for the larger comparisons. The script tests use synthetic actors and write new reports to temporary folders.
 
@@ -28,7 +60,7 @@ At publication, the original source passed 73 checks locally without the final J
 
 To regenerate the single-file distribution from the unmodified archived modules, run `node tools/build.cjs --write`. To rebuild the standalone ZIP, run `python tools/package.py` using Python 3. The [packaging script](../tools/package.py) includes only the seven portable files and checks every entry.
 
-## How distinctive are the residents?
+### How distinctive are the residents?
 
 **Skill choices in the integrated script.** [matching.cjs](../living-world/Source/Integration/matching.cjs) puts residents in groups of five. Each gets two sessions of twelve choices, common starting interests and matched skill exclusions. For each later session, the program picks the closest earlier profile by skill frequencies and switching rate. It cannot see dialogue, names, location or gear. It shuffles slots to break ties.
 
@@ -43,7 +75,7 @@ That is a **52.1 percentage point increase** on the same task. [Anonymous per-ca
 
 These are automated identification tasks. A distinctive, repetitive agent could be easy to identify and still be unconvincing to a player. Neither percentage is a human rating.
 
-## What else was tested?
+### What else was tested?
 
 | Area | Recorded observation | Evidence |
 | --- | --- | --- |
@@ -56,7 +88,7 @@ These are automated identification tasks. A distinctive, repetitive agent could 
 | Earned progression | All 100 controlled residents earned some XP in each of 24 skills. Across separate trials, 508 of 2,400 distinct resident/skill pairs reached level 99. No single resident completed all 24 to 99. | [Individual rows](../living-world/reports/Legacy/progression-100x24.csv), [method](../living-world/reports/Legacy/Native-progression.md) |
 | Native currency | 106/106 assertions, including recovery and the 100 trillion GP ceiling. The portable ledger is a separate fixture. | [Java results](../living-world/reports/Money/GP-native.json) |
 
-## Capacity and outstanding checks
+### Capacity and outstanding checks
 
 The independent scale run used seven tiers from 500 to 2,000, three seeds and three conditions. The separate 2,000-actor script fixture answered 72 of 72 ordinary prompts and 39 of 72 burst prompts. **33 overflowed** during the deliberate burst. [Queue measurements](../living-world/reports/Integration/ladder-C.json) and native server timings cover different workloads.
 
@@ -69,6 +101,6 @@ These short fixed-occupancy runs used staged admissions, some deferred autonomou
 
 The 92-item register contains **86 passed, four partial and two pending**. Partial checks cover continuous travel and invitations (P8.04), unassisted progression (P8.06), physical clients and simultaneous recipients (P8.08), and representative live load (P8.09). Human review rounds P7.10 and P8.12 are pending in this record. No human scores are claimed.
 
-## Build identity
+### Build identity
 
 The original integrated ZIP had SHA-256 `8ba5b2d98268c9edd7cf969982cc2386a4ca0e68b03c1fe29308c78c5f7efd3b`. The [frozen build record](../living-world/Source/Integration/freeze.json) identifies the embedded modules, controllers and host scripts. The [development record](../living-world/Development.md) explains their relationship to earlier packages. Historical references to installers, full manifests and private review files describe the original package and may point outside this public subset.

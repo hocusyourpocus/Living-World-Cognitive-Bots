@@ -47,6 +47,29 @@ for (const [run,count,p95,slow] of [['occupied-C',50,137.9,2],['large-C',500,443
   assert.equal(Math.round(value*10)/10,p95);
 }
 console.log('Archived comparison, capacity, language, finance and qualification figures verified.');
+if (process.argv.includes('--current')) {
+  // The scripts taken from the current game build, checked without a server.
+  const now = path.join(root,'living-world/Current');
+  const sources = path.join(root,'living-world/Source');
+  const manifest = JSON.parse(fs.readFileSync(path.join(now,'manifest.json'),'utf8'));
+  const sha = b => require('node:crypto').createHash('sha256').update(b).digest('hex');
+  for (const [name,hash] of Object.entries(manifest.files)) assert.equal(sha(fs.readFileSync(path.join(now,name))),hash,name);
+  const resident = fs.readFileSync(path.join(now,'Autonomy11.js'));
+  for (const file of ['gp','groups','history','mind']) {
+    const text = fs.readFileSync(path.join(source,'input/core',file+'.js'));
+    assert.ok(resident.indexOf(text) >= 0 && resident.indexOf(text) === resident.lastIndexOf(text), file);
+  }
+  for (const name of ['Realism17','Society18']) assert.ok(resident.includes('/local/livingworld/'+name+'.js'), name);
+  assert.ok(fs.readFileSync(path.join(now,'Society18.js')).equals(fs.readFileSync(path.join(sources,'Society/Society18.js'))));
+  const work = fs.mkdtempSync(path.join(os.tmpdir(),'current-'));
+  for (const name of ['Autonomy11.js','controller.js','Realism17.js','Market17.js']) fs.copyFileSync(path.join(now,name),path.join(work,name));
+  fs.copyFileSync(path.join(source,'host.cjs'),path.join(work,'host.cjs'));
+  fs.cpSync(path.join(source,'fixtures'),path.join(work,'fixtures'),{recursive:true});
+  fs.copyFileSync(path.join(sources,'Market/test.cjs'),path.join(work,'market.cjs'));
+  node(work,path.join(sources,'Realism/test.cjs'),work);
+  node(work,'market.cjs');
+  console.log(manifest.version+' scripts verified. The four decision modules are unchanged since 1.6.');
+}
 if (process.argv.includes('--core')) {
   node(path.join(source,'input'),'--max-old-space-size=256','--single-threaded','--expose-gc',
     'test.cjs','--suite','isolation,mind,pilot,rhythm,experience,groups,history,gp,scale');

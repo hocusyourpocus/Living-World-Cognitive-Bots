@@ -1,0 +1,11 @@
+{
+ "version": "Cognitive Bots 1.8",
+ "server": "e0bbde4fb22cd380bf87f901201d3125cce5fc125944079f57f19a20022fff81",
+ "files": {
+  "Autonomy11.js": "f6cea813c359d78f2a2e008f016ea7543a6ec5f2d9ce10c2367130766761ab6c",
+  "controller.js": "22dd2da934d5a5edd0d7bca4062f90812d8d5072be8da681cedb96f5381bf10a",
+  "Realism17.js": "89f88da611b13d564ff4005fac7e99c2e020ae12de6e4157d8bd3586c77b100f",
+  "Society18.js": "e5695747814741b532a19a7847d4814da0e8a6d86775f30eee16be96993f3607",
+  "Market17.js": "b104a093960284886606fb7a20fc643f99a60d370a0dbf7d32b90c01190d13b2"
+ }
+}
