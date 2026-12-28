@@ -2,9 +2,9 @@
 
 A resident with eight raw lobsters can sell them, cook them or interrupt the trip to join friends. A preference can change which destination looks attractive. The server still decides if the route is usable, whether a buyer exists and what the resident owns when asked later.
 
-[Game 12.10](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-game-12.10) runs Cognitive Bots 1.8. Its scripts are in [Current](../living-world/Current), and [Source](../living-world/Source/README.md) lists what each version added. The walkthrough below follows the v1.6 decision code, which 1.7 and 1.8 build on.
+[Game 12.10](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-game-12.10) runs Cognitive Bots 1.8. Its scripts are in [engine/current](../engine/current), and the [engine guide](../engine/README.md) lists what each version added. The walkthrough below follows the v1.6 decision code, which 1.7 and 1.8 build on.
 
-The [Living World V12.9 release](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-0.2.9-game-12.9) pairs Client V4 R3 with Cognitive Bots 1.6. This archive captures the **v1.6 C3 qualification source** and its earlier comparison builds. The original test reports describe the builds available during qualification. Check the game repository for current packaging and installation instructions.
+The [Living World V12.9 release](https://github.com/hocusyourpocus/2009Scape-Living-World/releases/tag/lw-0.2.9-game-12.9) pairs Client V4 R3 with Cognitive Bots 1.6. The [archive](../archive/README.md) captures the **v1.6 C3 qualification source** and its earlier comparison builds. The original test reports describe the builds available during qualification. Check the game repository for current packaging and installation instructions.
 
 ## Follow one choice through the code
 
@@ -22,11 +22,11 @@ flowchart TD
   G --> I[Check facts before speaking]
 ```
 
-1. **Build the choice set.** In [build.py](../living-world/Source/Integration/build.py), look for the hook just before `LW14Skills.pick`. It passes the eligible skills and existing choice into `lw16.run('pick', ...)`. [mind-host.js](../living-world/Source/Integration/mind-host.js) preserves active team or race commitments and checks health, supply pressure and remaining session time. It can favor gathering when cash is low.
-2. **Score alternatives.** In [mind.js](../living-world/Source/Integration/input/core/mind.js), `reason` eliminates invalid choices. `factors` adds base utility, preference, goals, mood, experience, history, cost and other context. `rank` returns a proposal. `check` rejects a stale or changed decision. A protected current action can outrank a higher-scoring interruption. The older skill planner keeps its fairness and eligibility rules.
-3. **Let the world act.** [outing-host.js](../living-world/Source/Integration/outing-host.js) handles outing preferences and returns. [social-host.js](../living-world/Source/Integration/social-host.js) connects directed trust, invitations, groups and equipment. The server owns travel, queues, inventory and rewards. Acceptance alone grants neither attendance nor a prize.
+1. **Build the choice set.** In [build.py](../archive/v1.6/Source/Integration/build.py), look for the hook just before `LW14Skills.pick`. It passes the eligible skills and existing choice into `lw16.run('pick', ...)`. [mind-host.js](../archive/v1.6/Source/Integration/mind-host.js) preserves active team or race commitments and checks health, supply pressure and remaining session time. It can favor gathering when cash is low.
+2. **Score alternatives.** In [mind.js](../engine/decisions/mind.js), `reason` eliminates invalid choices. `factors` adds base utility, preference, goals, mood, experience, history, cost and other context. `rank` returns a proposal. `check` rejects a stale or changed decision. A protected current action can outrank a higher-scoring interruption. The older skill planner keeps its fairness and eligibility rules.
+3. **Let the world act.** [outing-host.js](../archive/v1.6/Source/Integration/outing-host.js) handles outing preferences and returns. [social-host.js](../archive/v1.6/Source/Integration/social-host.js) connects directed trust, invitations, groups and equipment. The server owns travel, queues, inventory and rewards. Acceptance alone grants neither attendance nor a prize.
 4. **Learn from results.** The host records observed gains, trade settlement, travel success and failed attempts. A recent blocked route can fall out of consideration. Knowledge fades with active play. Stored preferences, goals, bounded history and counters survive a valid save. Time spent with the world closed gives no progress.
-5. **Answer from evidence.** [voice-host.js](../living-world/Source/Integration/voice-host.js) turns validated facts into inputs to the existing dialogue system. It checks inventory, bank and equipment before describing possession. The [v1.5 language code](../earlier/v1.5/core) and [dictionary](../earlier/v1.5/language/SOURCES.md) handle phrasing and channel rules. An unanswered question is possible. There is no remote model or free-form language service.
+5. **Answer from evidence.** [voice-host.js](../archive/v1.6/Source/Integration/voice-host.js) turns validated facts into inputs to the existing dialogue system. It checks inventory, bank and equipment before describing possession. The [v1.5 language code](../engine/language) and [dictionary](../archive/v1.5/language/SOURCES.md) handle phrasing and channel rules. An unanswered question is possible. There is no remote model or free-form language service.
 
 ## What happened in Catherby
 
@@ -38,20 +38,20 @@ Three staged agents each caught eight lobsters and earned 720 Fishing XP. The te
 | Mira | One Cooking action consumed one raw fish. An interruption left seven raw fish and one output. Cooking resumed. | A partial result survives interruption. |
 | Rowan | Favored Castle Wars. A separate queue exercise used the existing portal and exit handlers. | Preference, invitation, queue entry and rewards have different requirements. |
 
-Read the [scenario source](../living-world/Source/Integration/catherby.js) and [native capture](../living-world/reports/Native16/Catherby.json). This was a staged exercise with a synthetic player. Continuous travel and play by a human still require separate observation.
+Read the [scenario source](../archive/v1.6/Source/Integration/catherby.js) and [native capture](../archive/v1.6/reports/Native16/Catherby.json). This was a staged exercise with a synthetic player. Continuous travel and play by a human still require separate observation.
 
 ## Where each layer came from
 
 | Version | Role | Starting point |
 | --- | --- | --- |
-| 1.3 | Existing friendships, rivals, conversations and permissions | [Social results](../earlier/v1.3/integration/Test-Results.txt) and [feature map](../living-world/reports/Legacy/P8.06-coverage.csv) |
-| 1.4 | Activities, finite supplies, markets, travel, skill selection and community schedules | [Six source modules](../earlier/v1.4/src) and [independent run](../earlier/v1.4/reports/verified-run.txt) |
-| 1.5 | Language, context, voice and controlled adaptation | [Dictionary builder](../earlier/v1.5/language/compile.cjs), [tests](../earlier/v1.5/tests) and [accepted baseline](../living-world/Source/Integration/A/Autonomy11.js) |
-| 1.6 | Individual decisions, learning, social experience, personal history and financial safeguards | [Portable sources](../living-world/Source/Integration/input/core), [complete enabled script](../living-world/Source/Integration/Autonomy11.js), [controller](../living-world/Source/Integration/controller.js) and [native money service](../living-world/Source/Integration/gp/MoneyPouch.java) |
-| 1.7 | Everyday conversation, dream items, reactions, habits, trade wording and a shared market | [Realism](../living-world/Source/Realism), [Wording](../living-world/Source/Wording) and [Market](../living-world/Source/Market) |
-| 1.8 | Gossip, memories of players, clans, money habits, shared activities and earned income | [Society](../living-world/Source/Society) and [Income](../living-world/Source/Income) |
+| 1.3 | Existing friendships, rivals, conversations and permissions | [Social results](../archive/v1.3/integration/Test-Results.txt) and [feature map](../archive/v1.6/reports/Legacy/P8.06-coverage.csv) |
+| 1.4 | Activities, finite supplies, markets, travel, skill selection and community schedules | [Six source modules](../archive/v1.4/src) and [independent run](../archive/v1.4/reports/verified-run.txt) |
+| 1.5 | Language, context, voice and controlled adaptation | [Dictionary builder](../archive/v1.5/language/compile.cjs), [tests](../archive/v1.5/tests) and [accepted baseline](../archive/v1.6/Source/Integration/A/Autonomy11.js) |
+| 1.6 | Individual decisions, learning, social experience, personal history and financial safeguards | [Portable sources](../engine/decisions), [complete enabled script](../archive/v1.6/Source/Integration/Autonomy11.js), [controller](../archive/v1.6/Source/Integration/controller.js) and [native money service](../archive/v1.6/Source/Integration/gp/MoneyPouch.java) |
+| 1.7 | Everyday conversation, dream items, reactions, habits, trade wording and a shared market | [Realism](../engine/realism), [Wording](../engine/wording) and [Market](../engine/market) |
+| 1.8 | Gossip, memories of players, clans, money habits, shared activities and earned income | [Society](../engine/society) and [Income](../engine/income) |
 
-The Java-side financial checks remain active when individuality is disabled. The inclusive ceiling of 100 trillion GP applies to combined balances and rights. Individual stacks and orders have their own limits. See [native accounting](../living-world/reports/Money/Native-GP.md).
+The Java-side financial checks remain active when individuality is disabled. The inclusive ceiling of 100 trillion GP applies to combined balances and rights. Individual stacks and orders have their own limits. See [native accounting](../archive/v1.6/reports/Money/Native-GP.md).
 
 ## Scope of this source archive
 

@@ -17,11 +17,11 @@ Every GP movement comes from an existing balance and respects the 100 trillion G
 
 ## Build and test
 
-The game later adds early 2009 prices and a fixed supply of discontinued items to this file. [Current/Market17.js](../../Current/Market17.js) includes them.
+The game later adds early 2009 prices and a fixed supply of discontinued items to this file. [current/Market17.js](../current/Market17.js) includes them.
 
 ```
-node test.cjs
-python -B build.py path/to/V12.9/server.jar path/to/new/server.jar
+node tests/market.cjs engine/market/Market17.js
+python -B engine/market/build.py path/to/V12.9/server.jar path/to/new/server.jar
 ```
 
 `build.py` only reads the source JAR and refuses any other build. It changes three entries, adds one, and checks that every other entry is identical. After changing `Market17.js`, rebuild and put the new JAR hash in `$expectedJar` in `Living-World-Fast-Forward.cmd`.

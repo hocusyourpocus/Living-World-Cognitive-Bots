@@ -5,7 +5,7 @@ __pycache__/
 *.sqlite*
 *.db
 .env
-living-world/Source/Integration/B/
-living-world/Source/Integration/O/
-living-world/Source/Integration/bridge-results.json
-living-world/Source/Integration/matching.json
+archive/v1.6/Source/Integration/B/
+archive/v1.6/Source/Integration/O/
+archive/v1.6/Source/Integration/bridge-results.json
+archive/v1.6/Source/Integration/matching.json

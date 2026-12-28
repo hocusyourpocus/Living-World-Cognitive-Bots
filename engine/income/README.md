@@ -15,7 +15,7 @@ python3 -B build.py path/to/server.jar path/to/output.jar
 python3 -B build.py --fast-forward path/to/fast-forward.cmd path/to/output.cmd path/to/output.jar
 ```
 
-The server must already contain Cognitive Bots 1.8. The build stops if any line it edits is not found exactly once. `rates.py` refreshes the drop averages from a log of the `rates` scenario in [Lab](../Lab).
+The server must already contain Cognitive Bots 1.8. The build stops if any line it edits is not found exactly once. `rates.py` refreshes the drop averages from a log of the `rates` scenario in [tests/live](../../tests/live).
 
 ## Simulated year
 

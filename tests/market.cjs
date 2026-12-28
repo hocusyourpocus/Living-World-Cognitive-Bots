@@ -1,7 +1,7 @@
-// Rules tests for Market17.js. Run: node test.cjs
+// Rules tests for Market17.js. Usage: node tests/market.cjs [path/to/Market17.js]
 'use strict';
 const assert=require('assert'),fs=require('fs'),path=require('path');
-const load=()=>eval(fs.readFileSync(path.join(__dirname,'Market17.js'),'utf8'));
+const load=()=>eval(fs.readFileSync(process.argv[2]||path.join(__dirname,'../engine/current/Market17.js'),'utf8'));
 const m=load(),CAP=1e14;
 function world(edit){
  const items={},stock={},made={},used={};

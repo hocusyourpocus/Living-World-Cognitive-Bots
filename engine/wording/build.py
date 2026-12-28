@@ -7,10 +7,8 @@ Edits stay on their original lines, because the fast-forward reads Autonomy11.js
 from pathlib import Path
 import hashlib,struct,sys,zipfile
 D=Path(__file__).resolve().parent
-for p in (D.parent/'Integration'/'gp',D):
- if (p/'build.py').exists() and p!=D:sys.path.insert(0,str(p));from build import controller,parts,ctl;break
-else:
- from ctlbuild import controller,parts,ctl
+sys.path.insert(0,str(D.parent))
+from jar import controller,parts,ctl
 AUTO='local/livingworld/Autonomy11.js'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def require(ok,why):
