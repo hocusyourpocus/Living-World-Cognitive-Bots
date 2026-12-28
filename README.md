@@ -34,11 +34,22 @@ A failed trip can discourage a route. A successful collaboration can affect a la
 | I want to… | Start here |
 | --- | --- |
 | Add decisions to my own simulation | [Portable API, fields and event examples](portable/README.md) |
-| See how social behavior and dialogue work | [Game integration walkthrough](docs/LIVING-WORLD.md) and [language source](earlier/v1.5/core) |
-| Read the current game scripts | [Current scripts](living-world/Current) and [source by version](living-world/Source/README.md) |
-| Inspect the exact v1.6 build | [Original modules](living-world/Source/Integration/input/core), [host adapters and server scripts](living-world/Source/Integration) |
-| Verify a claim or repeat a comparison | [Testing guide](docs/TESTING.md), [92-row register](living-world/Test%20register.csv) and [recorded outputs](living-world/reports) |
+| See how social behavior and dialogue work | [Game integration walkthrough](docs/LIVING-WORLD.md) and [language source](engine/language) |
+| Read the current game scripts | [Current scripts](engine/current) and [source by version](engine/README.md) |
+| Inspect the exact v1.6 build | [Original modules](archive/v1.6/Source/Integration/input/core), [host adapters and server scripts](archive/v1.6/Source/Integration) |
+| Verify a claim or repeat a comparison | [Testing guide](docs/TESTING.md), [92-row register](archive/v1.6/Test%20register.csv) and [recorded outputs](archive/v1.6/reports) |
 | Play Living World | [Game and launcher repository](https://github.com/hocusyourpocus/2009Scape-Living-World) |
+
+## Folders
+
+| Folder | What it holds |
+| --- | --- |
+| [engine](engine/README.md) | The bots the game runs now, with the source of each feature |
+| [portable](portable/README.md) | The kit for your own project |
+| [tests](tests/README.md) | Every current test, offline and in a live server |
+| [docs](docs) | How the bots work, test results and limits |
+| [archive](archive/README.md) | Versions 1.3 to 1.6 as they were, with their original reports |
+| `tools` | Checks, and the scripts that build the kit and refresh `engine/current` |
 
 ## What the tests found
 
@@ -61,4 +72,6 @@ Could a colony remember who arrived to help? Could a shopkeeper change suppliers
 
 The **[portable kit](portable/)**, including its code, examples, tests and guide, is released under the [MIT License](portable/LICENSE). The standalone ZIP contains just that kit. Keep the license notice with copies. The grant is limited to the portable kit.
 
-The current game scripts and the 1.7 and 1.8 source run inside the 2009Scape-based server and use its classes. The `Current`, `Market`, `Realism`, `Wording`, `Society`, `Income` and `Lab` folders are provided under the [GNU AGPL v3](living-world/LICENSE), like the [game source](https://github.com/hocusyourpocus/2009Scape-Living-World/tree/main/source). The older Living World files, historical packages, test records and third-party material are outside both grants.
+The game scripts run inside the 2009Scape-based server and use its classes. The code in `engine`, `tests`, `tools` and `archive`, including the older versions, is provided under the [GNU AGPL v3](LICENSE), like the [game source](https://github.com/hocusyourpocus/2009Scape-Living-World/tree/main/source). The four decision modules are also available under MIT, as part of the portable kit.
+
+Neither license covers RuneScape names, trademarks or game assets, which belong to Jagex, or other third-party material.

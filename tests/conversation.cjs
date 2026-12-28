@@ -1,8 +1,8 @@
-// Usage: node test.cjs folder-from-prepare.py
+// Usage: node tests/conversation.cjs [folder of scripts from tools/import-game.py]
 // Runs the real chat, planner and skill scripts with stand-in players. No game or save files.
 'use strict';
 const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('node:assert/strict');
-const dir=path.resolve(process.argv[2]||'.'),engine=require(path.join(dir,'host.cjs'))('C');
+const dir=path.resolve(process.argv[2]||path.join(__dirname,'../engine/current')),engine=require('./support/host.cjs')('C',dir);
 const code=fs.readFileSync(path.join(dir,'Realism17.js'),'utf8');
 const PRICE={4151:72001,4587:60000,1333:15360,1712:10575,1725:1215,1050:96,1038:1};
 let done=0;

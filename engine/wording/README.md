@@ -9,6 +9,6 @@ Residents, market workers and duel opponents no longer explain the interface ("R
 
 `python -B build.py server.jar new-server.jar`
 
-It applies to V12.9, bots v1.7, or a later build in which every old line still occurs once, and stops without writing otherwise. It changes `LocalEconomy.class` and `Autonomy11.js`. No line in `Autonomy11.js` moves. It uses `Integration/gp/build.py` to read and rebuild the controller. The fast-forward's `$expectedJar` needs the new hash.
+It applies to V12.9, bots v1.7, or a later build in which every old line still occurs once, and stops without writing otherwise. It changes `LocalEconomy.class` and `Autonomy11.js`. No line in `Autonomy11.js` moves. It uses `engine/jar.py` to read the controller. The fast-forward's `$expectedJar` needs the new hash.
 
-Test: the `wording` scenario in [Lab](../Lab), 16 checks.
+Test: the `wording` scenario in [tests/live](../../tests/live), 16 checks.

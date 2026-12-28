@@ -10,10 +10,10 @@ In [game 12.10](https://github.com/hocusyourpocus/2009Scape-Living-World/release
 - **Memories of players.** Each resident keeps notes on up to three players, two facts each.
 - **Together.** Residents can follow, wait, train, join a nearby minigame, or help in a fight where several players may attack.
 - **Clans and money habits.** Residents form clans, and differ in how they save and spend.
-- **Income.** Residents pick up loot, use High Alchemy and sell to shops. This is slow in live play and shows mostly over long fast-forwards. [Source and limits](living-world/Source/Income)
+- **Income.** Residents pick up loot, use High Alchemy and sell to shops. This is slow in live play and shows mostly over long fast-forwards. [Source and limits](engine/income)
 - **Words match actions.** "brb" and "gtg" are followed by a break or a logout.
 
-Notes are limited to 900 bytes per resident. `-Dlivingworld.society18=off` turns off everything except income, which has its own switch, `-Dlivingworld.income19=off`. 1.7 can load a world that was closed normally. [Source and limits](living-world/Source/Society)
+Notes are limited to 900 bytes per resident. `-Dlivingworld.society18=off` turns off everything except income, which has its own switch, `-Dlivingworld.income19=off`. 1.7 can load a world that was closed normally. [Source and limits](engine/society)
 
 ## 1.7
 
@@ -25,7 +25,7 @@ Also first released in game 12.10.
 - **Trade wording.** Residents no longer explain menus and commands.
 - **Shared market.** Off-screen workers supply the Grand Exchange, customers have limited money, and prices settle.
 
-It is limited to 1,000 bytes per resident. `-Dlivingworld.realism17=off` turns the conversation and habit changes off. [Source by version](living-world/Source/README.md)
+It is limited to 1,000 bytes per resident. `-Dlivingworld.realism17=off` turns the conversation and habit changes off. [Source by version](engine/README.md)
 
 ## 1.6
 
@@ -33,4 +33,4 @@ Individual decisions, learning, social experience, personal history and money sa
 
 ## 1.3 to 1.5
 
-Friendships and conversation (1.3), activities, markets and travel (1.4), and the language engine (1.5) are in [earlier](earlier) and [living-world](living-world).
+Friendships and conversation (1.3), activities, markets and travel (1.4), and the language engine (1.5) are in the [archive](archive/README.md).

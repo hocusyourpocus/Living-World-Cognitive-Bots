@@ -22,11 +22,10 @@ This change makes residents talk and behave more like players. It uses local rul
 ## Build and test
 
 ```
-python -B build.py path/to/server.jar path/to/new/server.jar
-python -B prepare.py path/to/new/server.jar path/to/empty/folder
-node test.cjs path/to/empty/folder
+python -B engine/realism/build.py path/to/server.jar path/to/new/server.jar
+node tests/conversation.cjs
 ```
 
-To run the same tests on the current scripts without a server, use `node tools/check.cjs --current` from the repository root. Live scenarios are in [Lab](../Lab).
+The tests read the scripts in [engine/current](../current). To test another server, copy its scripts into an empty folder with `tools/import-game.py` and pass that folder to the test. Live scenarios are in [tests/live](../../tests/live).
 
 `build.py` accepts V12.9 and V12.9 with the Grand Exchange fix. Every hook stays on its original line, because the fast-forward reads `Autonomy11.js` by line number. A new JAR still needs its hash in `$expectedJar` in `Living-World-Fast-Forward.cmd`.

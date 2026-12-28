@@ -6,8 +6,8 @@ const fs = require('node:fs');
 const os = require('node:os');
 const cp = require('node:child_process');
 const root = path.resolve(__dirname, '..');
-const source = path.join(root, 'living-world/Source/Integration');
-const results = path.join(root, 'living-world/reports');
+const source = path.join(root, 'archive/v1.6/Source/Integration');
+const results = path.join(root, 'archive/v1.6/reports');
 const read = p => JSON.parse(fs.readFileSync(path.join(results,p),'utf8'));
 function node(cwd,...args) {
   cp.execFileSync(process.execPath,args,{cwd,stdio:'inherit'});
@@ -16,7 +16,7 @@ require('./build.cjs');
 node(root,'--test','portable/test.cjs');
 const script = fs.readFileSync(path.join(source,'Autonomy11.js'));
 for (const file of ['core/adapt.js','core/chat.js','core/parse.js','core/speech.js','core/voice.js','language/lex.js']) {
-  const text = fs.readFileSync(path.join(root,'earlier/v1.5',file));
+  const text = fs.readFileSync(path.join(root,'archive/v1.5',file));
   assert.ok(script.indexOf(text) >= 0 && script.indexOf(text) === script.lastIndexOf(text));
 }
 const q = read('Qualification/rebuild/results.json').checks;
@@ -49,27 +49,24 @@ for (const [run,count,p95,slow] of [['occupied-C',50,137.9,2],['large-C',500,443
 console.log('Archived comparison, capacity, language, finance and qualification figures verified.');
 if (process.argv.includes('--current')) {
   // The scripts taken from the current game build, checked without a server.
-  const now = path.join(root,'living-world/Current');
-  const sources = path.join(root,'living-world/Source');
+  const engine = path.join(root,'engine');
+  const now = path.join(engine,'current');
   const manifest = JSON.parse(fs.readFileSync(path.join(now,'manifest.json'),'utf8'));
   const sha = b => require('node:crypto').createHash('sha256').update(b).digest('hex');
   for (const [name,hash] of Object.entries(manifest.files)) assert.equal(sha(fs.readFileSync(path.join(now,name))),hash,name);
   const resident = fs.readFileSync(path.join(now,'Autonomy11.js'));
-  for (const file of ['gp','groups','history','mind']) {
-    const text = fs.readFileSync(path.join(source,'input/core',file+'.js'));
+  const parts = ['decisions','language'].flatMap(dir => fs.readdirSync(path.join(engine,dir)).filter(f => f.endsWith('.js')).map(f => path.join(dir,f)));
+  assert.equal(parts.length,9);
+  for (const file of parts) {
+    const text = fs.readFileSync(path.join(engine,file));
     assert.ok(resident.indexOf(text) >= 0 && resident.indexOf(text) === resident.lastIndexOf(text), file);
   }
   for (const name of ['Realism17','Society18','Income19']) assert.ok(resident.includes('/local/livingworld/'+name+'.js'), name);
-  for (const file of ['Society/Society18.js','Income/Income19.js'])
-    assert.ok(fs.readFileSync(path.join(now,path.basename(file))).equals(fs.readFileSync(path.join(sources,file))),file);
-  const work = fs.mkdtempSync(path.join(os.tmpdir(),'current-'));
-  for (const name of ['Autonomy11.js','controller.js','Realism17.js','Market17.js']) fs.copyFileSync(path.join(now,name),path.join(work,name));
-  fs.copyFileSync(path.join(source,'host.cjs'),path.join(work,'host.cjs'));
-  fs.cpSync(path.join(source,'fixtures'),path.join(work,'fixtures'),{recursive:true});
-  fs.copyFileSync(path.join(sources,'Market/test.cjs'),path.join(work,'market.cjs'));
-  node(work,path.join(sources,'Realism/test.cjs'),work);
-  node(work,'market.cjs');
-  console.log(manifest.version+' scripts verified. The four decision modules are unchanged since 1.6.');
+  for (const file of ['society/Society18.js','income/Income19.js'])
+    assert.ok(fs.readFileSync(path.join(now,path.basename(file))).equals(fs.readFileSync(path.join(engine,file))),file);
+  node(root,'tests/conversation.cjs');
+  node(root,'tests/market.cjs');
+  console.log(manifest.version+' scripts verified. Decision and language modules match the ones inside them.');
 }
 if (process.argv.includes('--core')) {
   node(path.join(source,'input'),'--max-old-space-size=256','--single-threaded','--expose-gc',

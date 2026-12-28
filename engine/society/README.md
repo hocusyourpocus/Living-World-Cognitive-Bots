@@ -19,7 +19,7 @@ One changed line is inside the ranges the fast-forward reads: 2904. It gains `if
 - `last.ai11.town18`: up to 40 clans of 25, 8 news items, 19 watched prices.
 
 ## Tests
-Live scenarios are in [Lab](../Lab). Results, performance and what is still untested are in the [testing guide](../../../docs/TESTING.md#versions-17-and-18).
+Live scenarios are in [tests/live](../../tests/live). Results, performance and what is still untested are in the [testing guide](../../docs/TESTING.md#versions-17-and-18).
 
 ## Limits
 - "Fight a boss" means a bot walks with you and helps only where several players may attack the same monster. It will not enter the Wilderness, and it does not travel to a far boss by itself.

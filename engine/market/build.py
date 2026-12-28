@@ -5,8 +5,8 @@ Run it on a copy. The source JAR is only read, and the output must not exist."""
 from pathlib import Path
 import hashlib,struct,sys,zipfile
 D=Path(__file__).resolve().parent
-sys.path.insert(0,str(D.parent/'Integration'/'gp'))
-from build import controller,parts,apply,require,ctl,auto
+sys.path.insert(0,str(D.parent))
+from jar import controller,parts,apply,require,ctl,auto
 BASE='81281c4ee3d149d6d5dbb30e9e0594f91c882a556af7aa49668ee1b137e8ef4a'
 RESOURCE='local/livingworld/Market17.js'
 STATS='core/game/ge/GrandExchange$Companion.class'

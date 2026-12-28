@@ -4,13 +4,13 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const assert = require('node:assert/strict');
-const host = path.resolve(__dirname, '../living-world/Source/Integration');
+const host = path.resolve(__dirname, '../archive/v1.6/Source/Integration');
 const manifest = JSON.parse(fs.readFileSync(path.join(host, 'freeze.json'), 'utf8')).C;
 const digest = b => crypto.createHash('sha256').update(b).digest('hex');
 const integrated = fs.readFileSync(path.join(host, 'Autonomy11.js'));
 assert.equal(digest(integrated), manifest.script);
 const sources = ['gp.js', 'groups.js', 'history.js', 'mind.js'].map(name => {
-  const data = fs.readFileSync(path.join(host, 'input/core', name));
+  const data = fs.readFileSync(path.join(__dirname, '../engine/decisions', name));
   assert.equal(digest(data), manifest.modules[name], name);
   assert.ok(integrated.indexOf(data) >= 0 && integrated.indexOf(data) === integrated.lastIndexOf(data), name);
   return data.toString('utf8');

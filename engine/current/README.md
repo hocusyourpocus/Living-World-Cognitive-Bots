@@ -11,7 +11,7 @@ These are the scripts as they are inside `server.jar` in [game 12.10](https://gi
 | `Market17.js` | Grand Exchange catalogue, recipes, stock and prices |
 | `controller.js` | Economy and activities, extracted from the server's `LocalEconomy.class` |
 
-Do not edit these copies. Change the parts in [Source](../Source), build a server, then take a new copy:
+Do not edit these copies. Change the parts in [engine](../README.md), build a server, then take a new copy:
 
 ```sh
 python -B tools/import-game.py path/to/server.jar "Cognitive Bots 1.8"
